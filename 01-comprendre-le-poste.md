@@ -1,4 +1,4 @@
-# Module 1 - Comprendre le poste (20 min)
+# Module 1 - Comprendre le poste
 
 ## Objectif de ce module
 Avant de préparer une seule réponse, il faut que tu aies une image claire et stable de la situation en tête. Tout le reste de ta préparation s'appuie là-dessus.

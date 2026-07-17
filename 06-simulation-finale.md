@@ -1,4 +1,4 @@
-# Module 6 - Simulation complète (1 h)
+# Module 6 - Simulation complète
 
 ## Comment utiliser ce module
 Ce module se fait **en dernier**, une fois les modules 1 à 5 relus au moins une fois. L'idée : passer en conditions réelles, sans regarder tes notes.

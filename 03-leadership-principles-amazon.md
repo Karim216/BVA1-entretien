@@ -1,4 +1,4 @@
-# Module 3 - Leadership Principles Amazon (1 h)
+# Module 3 - Leadership Principles Amazon
 
 ## Pourquoi ce module compte autant
 Amazon structure une bonne partie de ses entretiens (RH compris) autour de ses Leadership Principles (LP). Tu n'as pas besoin de connaître les 16 - concentre-toi sur les **8 les plus probables** vu le poste. Pour chacun, tu dois avoir : une définition simple, ce qu'ils cherchent à vérifier concrètement, et un exemple d'histoire mobilisable.

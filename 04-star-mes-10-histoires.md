@@ -1,4 +1,4 @@
-# Module 4 - Méthode STAR : tes 10 histoires (1 h 30)
+# Module 4 - Méthode STAR : tes 10 histoires
 
 ## Pourquoi ce module est LE plus important
 Ces 10 histoires, bien préparées, répondront à environ **80 % des questions** des deux entretiens (RH et IT). Tu ne les inventes pas sur le moment - tu les prépares maintenant, une bonne fois, et tu les réutilises intelligemment.

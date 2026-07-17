@@ -1,4 +1,4 @@
-# Module 2 - Entretien RH (1 h 30)
+# Module 2 - Entretien RH
 
 ## Ce que le RH évalue réellement
 Le RH ne va (presque) jamais tester tes connaissances techniques. Il cherche :

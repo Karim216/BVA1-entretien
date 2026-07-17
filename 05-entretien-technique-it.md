@@ -1,4 +1,4 @@
-# Module 5 - Entretien technique IT (2 h)
+# Module 5 - Entretien technique IT
 
 ## Ce qu'ils testent vraiment
 Rassure-toi tout de suite : **ils ne testent pas ton niveau d'expert.** Pour un poste d'IT Helper, ce qui compte c'est :

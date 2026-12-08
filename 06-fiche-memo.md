@@ -1,5 +1,13 @@
 # PARTIE 6 - Fiches mémo
 
+## Sommaire
+
+- [6.1 Commandes Windows et réseau](#61-commandes-windows-et-réseau)
+- [6.2 Câblage et physique](#62-câblage-et-physique)
+- [6.3 Check-lists de dépannage](#63-check-lists-de-dépannage)
+- [6.4 Récapitulatif ITIL](#64-récapitulatif-itil)
+- [6.5 Flash-cards (à réviser en boucle)](#65-flash-cards-à-réviser-en-boucle)
+
 ## 6.1 Commandes Windows et réseau
 
 | Commande | À quoi ça sert |

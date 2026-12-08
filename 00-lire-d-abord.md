@@ -1,5 +1,13 @@
 # PARTIE 0 - À lire d'abord
 
+## Sommaire
+
+- [0.1 Mode d'emploi](#01-mode-demploi)
+- [0.2 Déroulé probable (non confirmé)](#02-déroulé-probable-non-confirmé)
+- [0.4 Les 10 règles d'or](#04-les-10-règles-dor)
+- [0.5 Méthode de réponse technique](#05-méthode-de-réponse-technique-à-appliquer-partout)
+- [0.6 Méthode universelle de dépannage](#06-méthode-universelle-de-dépannage-ta-réponse-passepartout)
+
 ## 0.1 Mode d'emploi
 
 - Chaque question a une **réponse modèle** (en citation) formulée comme tu pourrais la dire à l'oral : **30 à 90 secondes**. Ne l'apprends pas par cœur : comprends la logique, puis reformule avec tes mots.

@@ -29,35 +29,41 @@
 
 > **Bonne réponse** : « Les **deux**, sur le **port 53**. **UDP** pour les requêtes classiques (rapide, léger) ; **TCP** quand la réponse est **trop grande** (réponse tronquée), pour les **transferts de zone** et dans certaines configurations. » *(voir Q1.4)*
 
-### P4 - « Le Wi-Fi est connecté, donc l'application devrait marcher ? » ⭐⭐
+### P4 - « Un manager vient vous voir parce qu’il n’arrive pas à se connecter au Wi-Fi du site. Que faites-vous ? » ⭐⭐⭐
+
+❌ *« Je lui donne un autre mot de passe »* ou *« je redémarre le point d’accès »* sans avoir diagnostiqué le problème.
+
+> **Bonne réponse** : « Je commence par clarifier la situation : quel appareil et quel SSID, dans quelle zone, depuis quand, quel message d’erreur, et est-ce que d’autres personnes sont touchées ? Je vérifie que l’appareil est autorisé, que le Wi-Fi est activé, qu’il s’agit du bon réseau et que le signal est suffisant. Je ne demande pas au manager de me communiquer son mot de passe et je ne contourne pas les règles d’accès. Selon mes droits, je vérifie ensuite l’authentification (compte ou certificat), puis l’adresse IP, la passerelle et le DNS si l’appareil est connecté mais n’accède pas au réseau. Je compare avec un autre appareil autorisé au même endroit pour isoler un problème d’appareil, de compte ou de couverture. Si plusieurs personnes sont touchées ou si je soupçonne un problème d’infrastructure, je transmets un ticket à l’équipe réseau avec l’heure, la zone, le SSID, le message d’erreur et les tests effectués. Je ne modifie pas le point d’accès sans autorisation. Enfin, je vérifie avec le manager qu’il peut accéder au service attendu et je documente l’intervention. »
+
+### P5 - « Le Wi-Fi est connecté, donc l'application devrait marcher ? » ⭐⭐
 
 ❌ *« Oui, il est connecté. »*
 
 > **Bonne réponse** : « Être associé au Wi-Fi ne prouve que la **couche liaison**. Il faut ensuite une **adresse IP valide**, une **passerelle**, un **DNS**, une **authentification**, parfois un **proxy** ou un **portail captif**, et une règle de pare-feu qui autorise l'application. Je vérifie **étape par étape**, en commençant par l'IP. » *(voir Q2.20)*
 
-### P5 - « Les VLAN, c'est de la sécurité ? » ⭐⭐
+### P6 - « Les VLAN, c'est de la sécurité ? » ⭐⭐
 
 ❌ *« Oui, ça isole les réseaux. »*
 
 > **Bonne réponse** : « Un VLAN est d'abord une **segmentation** : il sépare les **domaines de diffusion** et organise le réseau. Ça **réduit** l'exposition, mais **ce n'est pas à lui seul une protection** : il faut des **règles de filtrage** (ACL, pare-feu) entre VLAN, et une **bonne configuration des ports** (ports access explicites, pas de négociation automatique de trunk) pour éviter des attaques comme le *VLAN hopping*. » *(voir Q1.7)*
 
-### P6 - « J'ai redémarré et ça remarche : problème résolu ? » ⭐⭐
+### P7 - « J'ai redémarré et ça remarche : problème résolu ? » ⭐⭐
 
 ❌ *« Oui, c'est réparé. »*
 
 > **Bonne réponse** : « Le **service est rétabli**, mais la **cause** n'est pas connue. Je note l'incident, ce que j'ai observé **avant** de redémarrer (journaux, message), et si l'incident **revient**, j'ouvre un **ticket « problème »** pour chercher la cause racine. Redémarrer sans rien noter, c'est **perdre les indices**. » *(voir Q2.8, Q2.53)*
 
-### P7 - « Un utilisateur dit : *Internet est lent*. Que fais-tu ? » ⭐⭐
+### P8 - « Un utilisateur dit : *Internet est lent*. Que fais-tu ? » ⭐⭐
 
 > **Bonne réponse** : « Je **pose des questions** pour qualifier : tous les sites ou un seul ? en Wi-Fi ou câble ? depuis quand ? d'autres personnes sont touchées ? Puis je **mesure** : latence et pertes (`ping`), temps de résolution DNS, test de débit, signal Wi-Fi, charge du poste. Je **compare** avec un autre poste. Si c'est général, j'**escalade** à l'équipe réseau avec mes mesures. Je ne me contente pas de « redémarrer la box ». »
 
-### P8 - « Le disque est plein à 100 % : tu supprimes quoi ? » ⭐
+### P9 - « Le disque est plein à 100 % : tu supprimes quoi ? » ⭐
 
 ❌ *« Je supprime des fichiers au hasard. »*
 
 > **Bonne réponse** : « Je **regarde d'abord ce qui occupe la place** (outil d'analyse de l'espace, nettoyage de disque), puis je nettoie ce qui est **sans risque** : fichiers temporaires, corbeille, caches de mises à jour, anciens journaux. Je ne supprime **jamais** des **documents de l'utilisateur** ni des fichiers système à la main sans son accord ; je propose l'archivage. Si le disque est trop petit pour l'usage, je propose un remplacement. »
 
-### P9 - « Je ne connais pas la réponse à ta question » ⭐⭐⭐
+### P10 - « Je ne connais pas la réponse à ta question » ⭐⭐⭐
 
 > **Bonne réponse** : « Je ne l'ai pas pratiqué directement. **Voici comment je raisonnerais** : 🧩 *[logique à voix haute]*. Et pour confirmer, je consulterais la **documentation** ou je demanderais à 🧩 *[équipe / collègue]*. » Puis donne un point **proche** que tu maîtrises.
 
@@ -65,7 +71,7 @@
 
 ## 4.2 Pièges d'intégrité et de procédure
 
-### P10 - « Un manager te demande d'activer un accès / un droit sans passer par la procédure, c'est urgent » ⭐⭐⭐
+### P11 - « Un manager te demande d'activer un accès / un droit sans passer par la procédure, c'est urgent » ⭐⭐⭐
 
 ❌ *« Pas de problème, je le fais tout de suite. »* ❌ *« Non, c'est la procédure. »* (sec)
 
@@ -73,31 +79,31 @@
 
 *(LP : Insist on the Highest Standards, Have Backbone, Earn Trust.)*
 
-### P11 - « On te demande une modification de switch / VLAN que tu ne maîtrises pas ou qui n'est pas approuvée » ⭐⭐
+### P12 - « On te demande une modification de switch / VLAN que tu ne maîtrises pas ou qui n'est pas approuvée » ⭐⭐
 
 > **Bonne réponse** : « Je ne la fais pas **sans approbation et sans avoir compris l'impact**. J'implique l'**équipe réseau**, je prépare un **ticket complet** avec le besoin, la zone, le risque, et je m'**instruis** pour pouvoir le faire la prochaine fois. » *(voir Q2.69)*
 
-### P12 - « Ton SLA va être dépassé : tu fermes le ticket ? » ⭐⭐⭐
+### P13 - « Ton SLA va être dépassé : tu fermes le ticket ? » ⭐⭐⭐
 
 > **Bonne réponse** : « Non. Un ticket ne se ferme que lorsque le **service est vraiment rétabli**. Si l'échéance est menacée, je **préviens tôt**, je demande de l'aide, j'utilise le **statut prévu** (par ex. attente de pièce) et j'explique pourquoi. Un indicateur truqué cache le vrai problème. » *(voir Q2.58, Q2.59)*
 
-### P13 - « Un utilisateur te demande d'installer un logiciel non autorisé » ⭐⭐
+### P14 - « Un utilisateur te demande d'installer un logiciel non autorisé » ⭐⭐
 
 > **Bonne réponse** : « Je ne l'installe pas sans **validation**. Je comprends d'abord son **besoin réel**, je regarde s'il existe un **outil autorisé** qui y répond, sinon j'ouvre une **demande formelle** pour évaluation par la sécurité. Je lui explique clairement pourquoi : risque de sécurité, licences, support. »
 
-### P14 - « Tu écris 100 % de résolution : comment est-ce possible ? » ⭐⭐⭐
+### P15 - « Tu écris 100 % de résolution : comment est-ce possible ? » ⭐⭐⭐
 
 > **Bonne réponse** : « Sur mon périmètre - les tickets qui m'étaient **assignés** - 🧩 *[définition précise : résolus ou escaladés avec suivi jusqu'à clôture]*. Les cas hors de ma portée, je les ai **escaladés** et suivis. Je ne prétends pas qu'aucun incident n'est jamais revenu, mais je n'ai laissé **aucun ticket sans suite**. » *(voir M1)*
 
 ⚠️ Si tu **ne peux pas** le justifier, **retire** « 100 % » du discours.
 
-### P15 - « Un collègue ne respecte pas une consigne de sécurité » ⭐⭐
+### P16 - « Un collègue ne respecte pas une consigne de sécurité » ⭐⭐
 
 > **Bonne réponse** : « Si c'est **dangereux**, j'**arrête** la situation tout de suite et je préviens le responsable de zone. Sinon, j'en parle **directement et calmement** au collègue, avec des faits, sans l'accuser. Si ça se répète, je préviens notre manager. La sécurité passe avant la bonne ambiance. »
 
 ## 4.3 Pièges personnels et de motivation
 
-### P16 - « Évalue-toi sur 10 en réseau / en Windows » ⭐⭐⭐
+### P17 - « Évalue-toi sur 10 en réseau / en Windows » ⭐⭐⭐
 
 ❌ *« 10/10 »* ou *« 3/10 »*
 
@@ -105,20 +111,20 @@
 
 ⚠️ Attends-toi à **être testé au niveau que tu annonces**. Choisis un chiffre que tu peux défendre.
 
-### P17 - « Quelle est ta plus grande faiblesse ? » ⭐⭐⭐
+### P18 - « Quelle est ta plus grande faiblesse ? » ⭐⭐⭐
 
 > **Structure** : **faiblesse réelle mais non fatale** → **son effet** → **ce que tu fais pour la corriger** → **progrès constaté**.
 > **Exemple** : « Je peux passer trop de temps à vouloir tout vérifier avant de clore un ticket. J'ai appris à **fixer un critère de fin** (tests faits, confirmation utilisateur) et à **demander une relecture rapide** plutôt que de revérifier seul. »
 
 ⚠️ Pas de faiblesse **centrale** pour le poste (« je communique mal ») ni de faux défaut (« je suis trop perfectionniste, je travaille trop »). 🧩 *[Choisis la tienne.]*
 
-### P18 - « Parle-moi d'un échec ou d'une erreur » ⭐⭐⭐
+### P19 - « Parle-moi d'un échec ou d'une erreur » ⭐⭐⭐
 
 > **Structure** : **une vraie erreur** (je l'assume avec « **j'** ») → **conséquence** → **ce que j'ai fait pour la réparer** → **ce que j'ai changé durablement**. Exemples de pistes : une vérification oubliée avant un remplacement, un message de communication trop tardif, un équipement mal configuré. 🧩 *[Raconte la tienne.]*
 
 ⚠️ Ne cache pas l'erreur derrière « nous ». Ne choisis pas une erreur **sans importance** : ça sonne faux.
 
-### P19 - « Tu as un profil développeur : pourquoi un poste Systèmes et Réseaux ? » ⭐⭐⭐
+### P20 - « Tu as un profil développeur : pourquoi un poste Systèmes et Réseaux ? » ⭐⭐⭐
 
 *(L'interviewer cherche à savoir si tu vas **rester** et **t'investir** sur ce poste.)*
 
@@ -126,25 +132,25 @@
 
 ⚠️ Sois **honnête** : si tu veux évoluer vers l'automatisation / le DevOps, présente-le comme **« infrastructure + automatisation »** et montre que tu veux **réussir sur ce poste d'abord**.
 
-### P20 - « Tu dis *nous* : qu'as-tu fait, toi ? » ⭐⭐⭐
+### P21 - « Tu dis *nous* : qu'as-tu fait, toi ? » ⭐⭐⭐
 
 > **Bonne réponse** : « Nous étions 🧩 *[n]*. **Mon rôle** : 🧩 *[…]*. **Personnellement**, j'ai 🧩 *[action précise, avec un détail technique]*. » *(voir 3.1)*
 
 Un détail technique concret **prouve** que tu y étais.
 
-### P21 - « Qu'as-tu appris de nouveau récemment ? » ⭐⭐
+### P22 - « Qu'as-tu appris de nouveau récemment ? » ⭐⭐
 
 > **Réponse** : cite **une** chose vraie : Fully Kiosk et Remote Admin, un concept réseau (VLAN Access), PowerShell, un outil de ticketing… et dis **comment** tu l'as appris et **où tu l'as appliqué**. 🧩
 
-### P22 - « Pourquoi te choisir, toi, plutôt qu'un candidat externe plus diplômé ? » ⭐⭐
+### P23 - « Pourquoi te choisir, toi, plutôt qu'un candidat externe plus diplômé ? » ⭐⭐
 
 > **Bonne réponse** : « Je connais déjà le **site, les process et les équipements**, et les équipes me connaissent : je suis **opérationnel dès le premier jour**. J'ai déjà **livré** : +250 incidents traités, 250 scanners remplacés, 72 stations recâblées, l'ouverture de XLI4 dans les délais. Je maîtrise les **standards Amazon** (sécurité, qualité). Et là où j'ai encore à apprendre, **j'apprends vite** : par exemple 🧩 *[exemple]*. » *(Ne rabaisse jamais les autres candidats.)*
 
-### P23 - « Et si tu n'es pas retenu ? » ⭐⭐
+### P24 - « Et si tu n'es pas retenu ? » ⭐⭐
 
 > **Bonne réponse** : « Je **demanderai un retour précis**, je travaillerai les points faibles - par exemple 🧩 *[réseau avancé, certification]* - et je **continuerai à apporter de la valeur** là où je suis, pour me représenter dans de bonnes conditions. » Reste positif, sans amertume.
 
-### P24 - « Disponibilité, horaires, mobilité » ⭐⭐
+### P25 - « Disponibilité, horaires, mobilité » ⭐⭐
 
 *(L'offre exige un **permis de conduire valide** et cite des **sites distants**.)*
 

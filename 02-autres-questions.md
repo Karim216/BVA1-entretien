@@ -2,6 +2,17 @@
 
 > ⚠️ Ces questions sont **formulées par moi** à partir de l'offre (installation / maintenance / support matériel, parc et stocks, fournisseurs, maintenance préventive, KPI/SLA, tests, documentation) et de ton parcours. Elles sont *probables*, pas confirmées. Pour chaque scénario, applique la **méthode 0.6**.
 
+## Sommaire
+
+- [2.1 Dépannage terrain en entrepôt](#21-dépannage-terrain-en-entrepôt)
+- [2.2 Réseau](#22-réseau)
+- [2.3 Windows, comptes et applications](#23-windows-comptes-et-applications)
+- [2.4 Matériel, maintenance préventive et déploiement](#24-matériel-maintenance-préventive-et-déploiement)
+- [2.5 Parc, stocks et fournisseurs](#25-parc-stocks-et-fournisseurs)
+- [2.6 Tickets, priorités, sécurité et communication](#26-tickets-priorités-sécurité-et-communication)
+- [2.7 PowerShell, scripts et gestion du changement](#27-powershell-scripts-et-gestion-du-changement)
+- [2.8 Documentation, amélioration continue et tests](#28-documentation-amélioration-continue-et-tests)
+
 ## 2.1 Dépannage terrain en entrepôt
 
 ### Q2.1 - « Une station de pack est en panne : que fais-tu ? » ⭐⭐⭐

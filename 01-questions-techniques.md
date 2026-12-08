@@ -2,6 +2,24 @@
 
 > Ces thèmes reviennent dans les témoignages de candidats Amazon IT Support : **OSI, DHCP (+ DORA), DNS, ports TCP/UDP, VLAN, STP/routage, « un utilisateur ne peut pas se connecter », Windows / Linux / Active Directory, Excel, SQL.** Plusieurs candidats précisent : *les questions techniques sont « faciles » si tu connais les bases, mais ne récite pas une définition - explique en profondeur et donne un exemple.*
 
+## Sommaire
+
+- [Q1.1 - Explique-moi le modèle OSI ⭐⭐⭐](#q11---explique-moi-le-modèle-osi-)
+- [Q1.2 - Modèle TCP/IP, TCP vs UDP ⭐⭐⭐](#q12---modèle-tcpip-tcp-vs-udp-)
+- [Q1.3 - C'est quoi DHCP ? Comment ça marche (DORA) ? ⭐⭐⭐](#q13---cest-quoi-dhcp--comment-ça-marche-dora--)
+- [Q1.4 - C'est quoi DNS ? Comment ça marche ? ⭐⭐⭐](#q14---cest-quoi-dns--comment-ça-marche--)
+- [Q1.5 - Cite des ports courants (TCP ou UDP ?) ⭐⭐⭐](#q15---cite-des-ports-courants-tcp-ou-udp--)
+- [Q1.6 - Adressage IP, masque, passerelle, sous-réseaux ⭐⭐⭐ (le « TCP/IP stuff » rapporté)](#q16---adressage-ip-masque-passerelle-sous-réseaux--le--tcpip-stuff--rapporté)
+- [Q1.7 - C'est quoi un VLAN ? Quels avantages ? ⭐⭐⭐](#q17---cest-quoi-un-vlan--quels-avantages--)
+- [Q1.8 - C'est quoi le Spanning Tree (STP) ? ⭐⭐](#q18---cest-quoi-le-spanning-tree-stp--)
+- [Q1.9 - Routage : statique, dynamique, OSPF / RIP / BGP ⭐](#q19---routage--statique-dynamique-ospf--rip--bgp-)
+- [Q1.10 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? » ⭐⭐⭐](#q110----un-utilisateur-ne-peut-pas-se-connecter--comment-tu-identifies-le-problème---)
+- [Q1.11 - Active Directory et GPO : c'est quoi ? ⭐⭐](#q111---active-directory-et-gpo--cest-quoi--)
+- [Q1.12 - Linux : quelques commandes de base ⭐⭐](#q112---linux--quelques-commandes-de-base-)
+- [Q1.13 - Excel : quel est ton niveau ? ⭐⭐](#q113---excel--quel-est-ton-niveau--)
+- [Q1.14 - SQL : les commandes de base ⭐⭐](#q114---sql--les-commandes-de-base-)
+- [Q1.15 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? » ⭐⭐](#q115----que-se-passe-t-il-quand-je-tape-amazonfr-dans-mon-navigateur---)
+
 ## Q1.1 - Explique-moi le modèle OSI ⭐⭐⭐
 
 > **Réponse modèle** : « Le modèle OSI décrit en 7 couches comment les données circulent d'une application à une autre à travers un réseau. De haut en bas : **7 Application** (HTTP, DNS, SMTP…), **6 Présentation** (format, chiffrement, compression), **5 Session** (ouverture et maintien du dialogue), **4 Transport** (TCP/UDP, ports, fiabilité), **3 Réseau** (adresses IP, routage), **2 Liaison de données** (adresses MAC, trames, switchs, VLAN) et **1 Physique** (câbles, signaux, prises). Chaque couche encapsule les données de la couche du dessus. Pour moi, il sert surtout à **dépanner** : je pars du bas. Le câble est-il branché et le voyant allumé (couche 1) ? Le port est-il dans le bon VLAN (couche 2) ? IP, masque et passerelle sont-ils corrects (couche 3) ? Le port n'est-il pas bloqué (couche 4) ? L'application répond-elle (couche 7) ? »

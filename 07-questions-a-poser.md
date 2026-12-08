@@ -1,5 +1,12 @@
 # PARTIE 7 - Questions à poser à l'interviewer
 
+## Sommaire
+
+- [7.1 Principes](#71-principes)
+- [7.2 Les questions (à dire presque telles quelles)](#72-les-questions-à-dire-presque-telles-quelles)
+- [7.3 À ne pas faire](#73-à-ne-pas-faire)
+- [7.4 Ta conclusion (30 secondes) et le message de remerciement](#74-ta-conclusion-30-secondes-et-le-message-de-remerciement)
+
 ## 7.1 Principes
 
 - **Prépare 4 ou 5 questions, n'en pose que 2 ou 3** (le temps est souvent court). Ne dis jamais « Je n'ai pas de question » : si tout a été couvert, dis-le et pose quand même la n° 8.

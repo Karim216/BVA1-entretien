@@ -1,5 +1,14 @@
 # PARTIE 3 - Tes missions : fiches STAR et relances probables
 
+## Sommaire
+
+- [3.1 Comment utiliser cette partie](#31-comment-utiliser-cette-partie)
+- [3.2 Glossaire de tes termes (à pouvoir expliquer en une phrase)](#32-glossaire-de-tes-termes-à-pouvoir-expliquer-en-une-phrase)
+- [3.3 Les 8 relances à préparer pour CHAQUE mission](#33-les-8-relances-à-préparer-pour-chaque-mission)
+- [3.4 Tes fiches STAR](#34-tes-fiches-star)
+- [3.5 Autres missions que tu as citées (fiches à remplir)](#35-autres-missions-que-tu-as-citées-fiches-à-remplir)
+- [3.6 Tableau de synthèse (à relire la veille)](#36-tableau-de-synthèse-à-relire-la-veille)
+
 ## 3.1 Comment utiliser cette partie
 
 - Chez Amazon, une grande partie de l'entretien porte sur **ce que tu as réellement fait** : « Parle-moi d'une fois où… ». Chaque réponse suit la méthode **STAR** : **S**ituation → **T**âche → **A**ction → **R**ésultat. Consacre **60 à 70 % de ton temps à l'Action**, en disant **« je »**.

@@ -2,6 +2,13 @@
 
 **Pourquoi des pièges ?** Ils testent ta **rigueur** (une réponse « presque juste » ne suffit pas), ton **intégrité** (procédure contre pression), ta **profondeur** (« Dive Deep ») et ton **engagement**. La règle commune : **rester honnête, raisonner à voix haute, ne jamais bluffer.**
 
+## Sommaire
+
+- [4.1 Pièges techniques](#41-pièges-techniques)
+- [4.2 Pièges d'intégrité et de procédure](#42-pièges-dintégrité-et-de-procédure)
+- [4.3 Pièges personnels et de motivation](#43-pièges-personnels-et-de-motivation)
+- [4.4 Phrases de secours (à garder en tête)](#44-phrases-de-secours-à-garder-en-tête)
+
 ## 4.1 Pièges techniques
 
 ### P1 - « Le ping échoue : le réseau est donc en panne ? » ⭐⭐⭐

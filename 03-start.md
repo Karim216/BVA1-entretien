@@ -58,12 +58,9 @@
 
 ## 3.4 Tes fiches STAR
 
-
-### Questions complémentaires - 9 histoires à raconter en STAR
-
 Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot pour mot. **S** = contexte, **T** = ton objectif, **A** = ce que tu as personnellement fait, **R** = résultat et apprentissage. Passe rapidement sur S et T et développe surtout tes actions. Les passages 🧩 sont à compléter avec tes faits : **ne présente pas une hypothèse comme un souvenir**. Si le résultat manque, dis honnêtement ce que tu sais et prépare la suite avant l'entretien.
 
-#### Q1 - Incident complexe / plus grande réussite : Pack Single 2
+### M1 - Incident complexe / plus grande réussite : Pack Single 2
 
 **Question** : « Parlez-moi d'un incident informatique complexe que vous avez diagnostiqué et résolu. » / « Raconte ta plus grande réussite en tant qu'IT Helper. »
 
@@ -81,7 +78,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : explique **pourquoi c'était complexe**, ce que chaque test t'a appris et ce que tu as fait toi-même. Prépare le numéro du ticket, le nombre de stations, la durée et la manière dont tu sais que la productivité a augmenté. Sans ces détails, tu ne peux pas encore raconter le diagnostic ni défendre le résultat.
 
-#### Q2 - Client mécontent après une réparation : tablette à la cage IT
+### M2 - Client mécontent après une réparation : tablette à la cage IT
 
 **Question** : « Raconte un cas où tu as résolu un ticket mais où le client interne n'était pas content. Comment as-tu réagi ? »
 
@@ -99,7 +96,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : assume l'oubli sans accuser l'employé, puis insiste sur les **actions concrètes** que tu as prises après son retour. Si tu n'as pas redéployé la tablette toi-même, dis qui l'a fait ou où le suivi s'est arrêté ; n'invente pas sa satisfaction.
 
-#### Q3 - Tâche que tu n'as pas pu réaliser : SSD de la station AR 1136
+### M3 - Tâche que tu n'as pas pu réaliser : SSD de la station AR 1136
 
 **Question** : « Raconte une tâche que tu n'as pas pu faire et explique comment tu as géré la situation. »
 
@@ -117,7 +114,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : distingue ce qui était **écrit dans le ticket** de ce que tu as personnellement vérifié : ne présente pas le diagnostic du SSD comme confirmé si tu ne l'as pas confirmé. Prépare la raison du blocage et le devenir du ticket ; sans ces éléments, l'histoire n'est pas encore complète.
 
-#### Q4 - Simplifier un processus : documentation pour imager un TC
+### M4 - Simplifier un processus : documentation pour imager un TC
 
 **Question** : « Racontez une situation où vous avez simplifié un processus informatique. »
 
@@ -135,7 +132,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : cite 🧩 *[une ou deux étapes réelles de ta documentation]* et explique en quoi elles rendent le prochain traitement plus simple. Ne prétends pas que toute l'équipe l'a utilisée ou qu'elle a réduit le temps de traitement sans preuve.
 
-#### Q5 - Aller au-delà de la demande : prioriser le recâblage KO
+### M5 - Aller au-delà de la demande : prioriser le recâblage KO
 
 **Question** : « Parle-moi d'une idée ambitieuse que tu as proposée au-delà de la demande initiale. Comment as-tu convaincu ton manager ? »
 
@@ -153,7 +150,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : « ambitieux » ne veut pas forcément dire une idée spectaculaire : montre **en quoi tu as dépassé ta tâche initiale** et sur quelles données tu t'es appuyé. Ne dis pas que tu as convaincu le manager ou terminé KO en avance si ce n'est pas confirmé.
 
-#### Q6 - Retard et SLA dépassé : déconnexions PCNS et Pack Single
+### M6 - Retard et SLA dépassé : déconnexions PCNS et Pack Single
 
 **Question** : « Raconte une tâche qui a pris du retard. Comment as-tu réagi et expliqué la situation à l'équipe ? »
 
@@ -171,7 +168,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : prépare **la raison réelle du dépassement de SLA**, sa durée et ce que tu as dit à l'équipe. Distingue clairement ton redémarrage initial, la résolution spontanée du deuxième épisode et le travail de Networking ; ne devine pas la cause réseau ni la personne qui a fermé le ticket.
 
-#### Q7 - Contribution importante à l'équipe : imprimantes PCNS avant Q4
+### M7 - Contribution importante à l'équipe : imprimantes PCNS avant Q4
 
 **Question** : « Parle-moi de quelque chose d'important que tu as fait et explique en quoi cela a aidé ton équipe. »
 
@@ -189,7 +186,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : relie chaque action au besoin des opérations et distingue **prévention d'un risque** et **incident réellement évité**. Ne promets pas zéro interruption si tu ne peux pas le démontrer.
 
-#### Q8 - En anglais : gérer plusieurs demandes sous pression après la migration SoC
+### M8 - En anglais : gérer plusieurs demandes sous pression après la migration SoC
 
 **Question** : “Tell me about a time when you had to handle several IT support requests at the same time under pressure. How did you decide what to tackle first?”
 
@@ -207,7 +204,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : explique ton **ordre réel** et ton critère : impact sur l'activité, nombre de personnes touchées ou urgence, selon ce que tu as effectivement évalué. Cinq COW peuvent suggérer un problème commun, mais ne dis pas que c'était la même cause ou que tu les as traités en premier sans le confirmer. 🧩 *[Prépare aussi ce que tu as fait si une demande ne pouvait pas attendre.]*
 
-#### Q9 - En anglais : résoudre un problème récurrent d'imprimante au PCNS 2
+### M9 - En anglais : résoudre un problème récurrent d'imprimante au PCNS 2
 
 **Question** : “Describe a situation where you noticed a recurring IT issue and put a long-term fix in place.”
 
@@ -225,7 +222,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : tu peux dire que le remplacement a **supprimé la récurrence observée**, mais ne prétends pas avoir identifié la pièce ou la cause exacte de la panne si tu ne l'as pas fait. Prépare 🧩 *[le symptôme d'impression, le nombre de retours et la façon dont tu as vérifié la nouvelle imprimante]*.
 
-### M4 - Ouverture de XLI4 avant Q4
+### M10 - Ouverture de XLI4 avant Q4
 
 **Ta ligne** : « Pour l'ouverture de XLI4 avant Q4, j'ai participé au déploiement des COWs, MC33, TC655, scanners RS5100, radios et imprimantes ZT/ZD, livrés à temps »
 **Questions probables** : « Parle-moi d'une fois où tu as travaillé sous une échéance serrée » · « Comment gères-tu un déploiement multi-équipements ? »
@@ -240,7 +237,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Relances probables** : « Combien de personnes ? » · « Comment as-tu priorisé ? » · « Qu'est-ce qui a failli mal tourner ? » · « Tu as dû te déplacer ? » 🧩 *(si oui, c'est un atout : l'offre mentionne les « sites distants soutenus par vous et votre équipe »)* · « Comment testais-tu chaque type d'équipement ? » (Q2.42).
 
-### M6 - Migration SoC Phase 2
+### M11 - Migration SoC Phase 2
 
 **Ta ligne** : « J'ai participé à la migration SoC Phase 2 : communication (managers, lead, PG, RH), exécution des MCM (VLAN Access), mise à jour des User URL, redémarrage des Thin Clients aux Dock Doors et suivi post-migration OPS »
 **Questions probables** : « Parle-moi d'un changement réseau auquel tu as participé » · « Comment as-tu limité l'impact sur la production ? » · « Qu'est-ce qui pouvait mal tourner ? »
@@ -261,7 +258,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 - « Un poste n'a plus de réseau après la migration : que fais-tu ? » → *Ping en échelle (Q2.15), vérifier l'adresse (169.254 = pas de DHCP, Q2.19), vérifier le VLAN du port (Q2.21), câble et port.*
 - « Plan de retour arrière ? » → Q2.68 · « Comment as-tu communiqué ? » → *Message court : quoi, quand, impact attendu, qui contacter.*
 
-### M9 - Ton parcours : du poste Pack au support IT
+### M12 - Ton parcours : du poste Pack au support IT
 
 **Questions probables** : « Pourquoi veux-tu passer de l'opérationnel à l'IT ? » · « Comment es-tu arrivé aux missions IT ? » · « Qu'est-ce que ton expérience Pack t'apporte ? »
 **LP** : Learn and Be Curious · Bias for Action · Ownership
@@ -296,6 +293,6 @@ Questions techniques possibles + réponses :
 
 | # | Mission | Chiffre-clé | Compétence montrée | LP principaux |
 |---|---|---|---|---|
-| M4 | Ouverture XLI4 | **Avant Q4** · à temps | Déploiement, délai | Deliver Results, Bias for Action |
-| M6 | Migration SoC Phase 2 | VLAN Access, OPS | Réseau, changement, communication | Earn Trust, Dive Deep |
-| M9 | Parcours Pack → IT | - | Apprentissage, motivation | Learn and Be Curious |
+| M10 | Ouverture XLI4 | **Avant Q4** · à temps | Déploiement, délai | Deliver Results, Bias for Action |
+| M11 | Migration SoC Phase 2 | VLAN Access, OPS | Réseau, changement, communication | Earn Trust, Dive Deep |
+| M12 | Parcours Pack → IT | - | Apprentissage, motivation | Learn and Be Curious |

@@ -206,6 +206,172 @@
 
 **Relances** : « Comment prouves-tu le 100 % ? » → *Liste par bureau et par écran (n° de série, version avant / après) cochée à chaque intervention.* · « Pourquoi mettre à jour le firmware d'un écran ? » → 🧩 *[raison réelle, ne rien affirmer au hasard]* · « Que fais-tu si un écran est bloqué en pleine mise à jour ? » → Q2.40.
 
+### Questions complémentaires - 9 histoires à raconter en STAR
+
+Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot pour mot. **S** = contexte, **T** = ton objectif, **A** = ce que tu as personnellement fait, **R** = résultat et apprentissage. Passe rapidement sur S et T et développe surtout tes actions. Les passages 🧩 sont à compléter avec tes faits : **ne présente pas une hypothèse comme un souvenir**. Si le résultat manque, dis honnêtement ce que tu sais et prépare la suite avant l'entretien.
+
+#### Q1 - Incident complexe / plus grande réussite : Pack Single 2
+
+**Question** : « Parlez-moi d'un incident informatique complexe que vous avez diagnostiqué et résolu. » / « Raconte ta plus grande réussite en tant qu'IT Helper. »
+
+**Leadership Principle principal : Dive Deep** — comprendre l'incident et trouver sa cause plutôt que traiter seulement le symptôme. **Aussi : Deliver Results**, si tu peux expliquer le résultat.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « Au Pack Single 2, côté pair, j'ai pris en charge un ticket concernant 🧩 *[symptôme précis]*, qui affectait 🧩 *[nombre réel de stations ou périmètre exact]*. Cela avait un impact sur 🧩 *[ce que les opérateurs ne pouvaient plus faire]*.
+>
+> **T** — Mon objectif était de comprendre l'origine du problème et de rétablir les stations pour aider l'équipe à retrouver sa productivité.
+>
+> **A** — J'ai commencé par 🧩 *[comment tu as constaté et délimité le problème]*. Pour identifier la cause, j'ai vérifié 🧩 *[tests et résultats réels, dans l'ordre]*. J'ai ensuite identifié 🧩 *[cause confirmée ou hypothèse retenue]* et j'ai personnellement 🧩 *[action de correction]*. Pour vérifier le rétablissement, j'ai 🧩 *[test réel et personnes associées]*.
+>
+> **R** — L'intervention a permis 🧩 *[résultat observé sur toute la ligne côté pair, si confirmé]* et a contribué à améliorer la productivité. 🧩 *[Indique un chiffre ou une comparaison uniquement si tu peux le justifier.]* Ce que j'en retiens, c'est 🧩 *[ton apprentissage réel]*. »
+
+**Pour bien répondre** : explique **pourquoi c'était complexe**, ce que chaque test t'a appris et ce que tu as fait toi-même. Prépare le numéro du ticket, le nombre de stations, la durée et la manière dont tu sais que la productivité a augmenté. Sans ces détails, tu ne peux pas encore raconter le diagnostic ni défendre le résultat.
+
+#### Q2 - Client mécontent après une réparation : tablette à la cage IT
+
+**Question** : « Raconte un cas où tu as résolu un ticket mais où le client interne n'était pas content. Comment as-tu réagi ? »
+
+**Leadership Principle principal : Customer Obsession** — une réparation technique ne suffit pas si l'employé ne récupère pas un service utilisable. **Aussi : Earn Trust**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « Un employé Amazon avait une tablette défectueuse. Je l'ai réparée à la cage IT, mais je ne l'ai pas redéployée après la réparation. 🧩 *[Explique comment et quand l'employé a exprimé son mécontentement.]*
+>
+> **T** — Je devais non seulement réparer la tablette, mais aussi m'assurer que l'employé pouvait la récupérer et l'utiliser.
+>
+> **A** — J'ai d'abord 🧩 *[comment tu as écouté et compris son besoin]*. J'ai reconnu 🧩 *[ce que tu lui as réellement dit au sujet de l'oubli]*, puis j'ai 🧩 *[actions réelles : reprise du suivi, redéploiement ou coordination, communication]*. J'ai vérifié 🧩 *[comment tu as confirmé que la tablette répondait à son besoin]*.
+>
+> **R** — 🧩 *[Résultat réel : appareil récupéré ou non, réaction de l'employé, état du ticket.]* J'ai appris que résoudre la panne ne suffit pas : il faut aussi assurer le retour de l'équipement et communiquer jusqu'au bout. »
+
+**Pour bien répondre** : assume l'oubli sans accuser l'employé, puis insiste sur les **actions concrètes** que tu as prises après son retour. Si tu n'as pas redéployé la tablette toi-même, dis qui l'a fait ou où le suivi s'est arrêté ; n'invente pas sa satisfaction.
+
+#### Q3 - Tâche que tu n'as pas pu réaliser : SSD de la station AR 1136
+
+**Question** : « Raconte une tâche que tu n'as pas pu faire et explique comment tu as géré la situation. »
+
+**Leadership Principle principal : Ownership** — rester responsable du suivi même quand tu ne peux pas réaliser toi-même la réparation. **Aussi : Learn and Be Curious**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « J'ai pris un ticket Afoka indiquant que le SSD de la station AR 1136 était défectueux et demandant son remplacement.
+>
+> **T** — Je devais prendre en charge la demande et chercher une solution pour remettre la station en service, dans les limites de mes compétences et des procédures.
+>
+> **A** — Je n'ai pas pu effectuer cette tâche parce que 🧩 *[raison exacte : ce qui t'a réellement bloqué]*. Avant de conclure, j'ai 🧩 *[vérifications et recherches réellement faites]*. J'ai ensuite 🧩 *[personne ou équipe contactée, informations transmises et suivi effectué]*.
+>
+> **R** — 🧩 *[Ce qui s'est réellement passé pour le SSD et la station, et état final du ticket.]* J'ai appris 🧩 *[leçon réelle et ce que tu ferais différemment]*. »
+
+**Pour bien répondre** : distingue ce qui était **écrit dans le ticket** de ce que tu as personnellement vérifié : ne présente pas le diagnostic du SSD comme confirmé si tu ne l'as pas confirmé. Prépare la raison du blocage et le devenir du ticket ; sans ces éléments, l'histoire n'est pas encore complète.
+
+#### Q4 - Simplifier un processus : documentation pour imager un TC
+
+**Question** : « Racontez une situation où vous avez simplifié un processus informatique. »
+
+**Leadership Principle principal : Invent and Simplify** — transformer une difficulté répétable en documentation utile à l'équipe. **Aussi : Learn and Be Curious**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « La première fois que j'ai imagé un TC, j'ai négligé de documenter les étapes et les configurations, notamment la configuration Taka. Quand on m'a confié un autre TC à imager, je ne me souvenais plus clairement de la procédure.
+>
+> **T** — Je devais finaliser ce TC correctement, puis éviter de me retrouver à nouveau bloqué sur la même tâche.
+>
+> **A** — J'ai consulté Quick et le wiki et j'ai réussi à avancer sur une partie du processus. Comme je voulais être sûr de la suite, j'ai expliqué à 🧩 *[personne ou rôle]* ce que j'avais déjà fait et ce qui me manquait. Après ses explications, j'ai finalisé le TC. Ensuite, j'ai rédigé une documentation détaillée et je l'ai déposée dans le dossier IT Helper sur SharePoint.
+>
+> **R** — Le TC a été finalisé et une documentation est désormais disponible pour les IT Helpers. 🧩 *[Si tu le sais : comment a-t-elle été utilisée ou quel temps a-t-elle fait gagner ?]* J'ai appris à documenter les étapes importantes dès le début et à demander une vérification quand j'ai un doute. »
+
+**Pour bien répondre** : cite 🧩 *[une ou deux étapes réelles de ta documentation]* et explique en quoi elles rendent le prochain traitement plus simple. Ne prétends pas que toute l'équipe l'a utilisée ou qu'elle a réduit le temps de traitement sans preuve.
+
+#### Q5 - Aller au-delà de la demande : prioriser le recâblage KO
+
+**Question** : « Parle-moi d'une idée ambitieuse que tu as proposée au-delà de la demande initiale. Comment as-tu convaincu ton manager ? »
+
+**Leadership Principle principal : Have Backbone; Disagree and Commit** — proposer un autre ordre de priorité avec des arguments, puis soutenir la décision prise. **Aussi : Think Big**, si tu peux montrer l'impact recherché à l'échelle du projet.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « Nous travaillions sur le recâblage des stations au Pack Single, au PCNS et au KO. 🧩 *[Explique le planning initial et l'état d'avancement de chaque zone.]*
+>
+> **T** — En plus de ma tâche de recâblage, je voulais proposer une meilleure priorité pour l'ensemble du projet.
+>
+> **A** — J'ai proposé à mon manager de suspendre temporairement le recâblage au Pack Single et au PCNS pour finaliser d'abord les stations KO. Mon raisonnement était 🧩 *[besoin réel du KO, urgence et avantages attendus]*. Pour soutenir ma proposition, je lui ai expliqué 🧩 *[arguments ou faits réellement présentés]*, en tenant compte de 🧩 *[contraintes et risques discutés]*.
+>
+> **R** — 🧩 *[Réaction et décision réelle du manager : proposition acceptée, adaptée ou refusée ; ce qui a été fait ensuite.]* Le résultat a été 🧩 *[effet réellement observé]*. J'ai retenu 🧩 *[ce que cette discussion t'a appris]*. »
+
+**Pour bien répondre** : « ambitieux » ne veut pas forcément dire une idée spectaculaire : montre **en quoi tu as dépassé ta tâche initiale** et sur quelles données tu t'es appuyé. Ne dis pas que tu as convaincu le manager ou terminé KO en avance si ce n'est pas confirmé.
+
+#### Q6 - Retard et SLA dépassé : déconnexions PCNS et Pack Single
+
+**Question** : « Raconte une tâche qui a pris du retard. Comment as-tu réagi et expliqué la situation à l'équipe ? »
+
+**Leadership Principle principal : Ownership** — prendre en charge la communication et le suivi jusqu'à la résolution, même lorsque d'autres équipes interviennent. **Aussi : Earn Trust**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « J'ai pris un ticket au PCNS pour une station déconnectée. Le délai SLA a été dépassé et des déconnexions fréquentes ont ensuite touché aussi Pack Single 1 et 2.
+>
+> **T** — Je devais aider à rétablir le service, faire remonter l'impact sur les opérations et suivre le problème jusqu'à sa résolution.
+>
+> **A** — La première fois, le ticket était en SEV5 : j'ai redémarré la station et la connexion est revenue. Lors d'un deuxième épisode en SEV3, le problème s'est résolu sans intervention de ma part. Au troisième épisode, en SEV2, le manager de l'équipe du matin au Pack Single m'a expliqué les difficultés et m'a demandé ce que nous comptions faire. J'ai pris note de son retour et j'ai immédiatement informé l'équipe IT. L'équipe s'est mobilisée et une escalade a été faite à l'équipe Networking. Antoine m'a partagé un ticket pour suivre l'évolution, que j'ai utilisé pour 🧩 *[suivi et communications réellement effectués]*.
+>
+> **R** — Le ticket a été fermé après la résolution du problème et, à ma connaissance, celui-ci n'est pas revenu. Je n'ai pas résolu seul la cause réseau : mon rôle a été d'écouter, de transmettre et de suivre. Avec le recul, 🧩 *[explique comment tu identifierais plus tôt la récurrence ou communiquerais le dépassement de SLA]*. »
+
+**Pour bien répondre** : prépare **la raison réelle du dépassement de SLA**, sa durée et ce que tu as dit à l'équipe. Distingue clairement ton redémarrage initial, la résolution spontanée du deuxième épisode et le travail de Networking ; ne devine pas la cause réseau ni la personne qui a fermé le ticket.
+
+#### Q7 - Contribution importante à l'équipe : imprimantes PCNS avant Q4
+
+**Question** : « Parle-moi de quelque chose d'important que tu as fait et explique en quoi cela a aidé ton équipe. »
+
+**Leadership Principle principal : Ownership** — anticiper les besoins du terrain et prendre en charge la préparation du matériel. **Aussi : Bias for Action**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « Avant Q4, nous avons étudié comment éviter les interruptions des opérations au PCNS pendant la période de pic.
+>
+> **T** — Pour aider l'équipe à se préparer, je me suis occupé de contrôler l'état des imprimantes et du stock disponible.
+>
+> **A** — J'ai contrôlé les ZT411 au PCNS 1 et 2. J'ai remplacé les ZT411 défectueuses et les ZT410 en place par des ZT411. J'ai aussi testé toutes les ZT411 en stock, réparé celles qui pouvaient l'être et désossé les ZT410 ainsi que deux ZT411 impossibles à réparer. 🧩 *[Précise les tests, les réparations et la procédure suivie pour les pièces, selon ce que tu as réellement fait.]*
+>
+> **R** — Les imprimantes défectueuses identifiées ont été traitées et le stock de ZT411 a été vérifié en préparation de Q4. Cela aidait l'équipe à disposer de matériel contrôlé pour les opérations et les remplacements. 🧩 *[Ajoute le nombre d'imprimantes contrôlées ou remplacées et l'impact observé si tu les connais.]* »
+
+**Pour bien répondre** : relie chaque action au besoin des opérations et distingue **prévention d'un risque** et **incident réellement évité**. Ne promets pas zéro interruption si tu ne peux pas le démontrer.
+
+#### Q8 - En anglais : gérer plusieurs demandes sous pression après la migration SoC
+
+**Question** : “Tell me about a time when you had to handle several IT support requests at the same time under pressure. How did you decide what to tackle first?”
+
+**Leadership Principle principal : Customer Obsession** — comprendre l'impact de chaque demande et organiser le support pour les clients internes. **Aussi : Bias for Action**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — “On the Monday after the SoC migration, I arrived at the IT cage and found eight people waiting for support. Five had XLI4 COWs they could not log in to. One had a printer issue, another had a VPN issue, and one had been sent by a manager because they could not configure a YubiKey.
+>
+> **T** — I needed to understand the impact of each request and decide how to help everyone as efficiently as possible.
+>
+> **A** — I first 🧩 *[say how you actually assessed the requests and communicated with the people waiting]*. I chose to handle 🧩 *[actual first request or group]* first because 🧩 *[actual business impact or urgency]*. Then I 🧩 *[describe what you personally did for the other requests, including any help or escalation]*. I kept people informed by 🧩 *[what you actually told them]*.
+>
+> **R** — 🧩 *[state what was actually resolved, what was escalated, and any known waiting time or outcome]*. I learned 🧩 *[your real lesson about prioritization and communication]*.”
+
+**Pour bien répondre** : explique ton **ordre réel** et ton critère : impact sur l'activité, nombre de personnes touchées ou urgence, selon ce que tu as effectivement évalué. Cinq COW peuvent suggérer un problème commun, mais ne dis pas que c'était la même cause ou que tu les as traités en premier sans le confirmer. 🧩 *[Prépare aussi ce que tu as fait si une demande ne pouvait pas attendre.]*
+
+#### Q9 - En anglais : résoudre un problème récurrent d'imprimante au PCNS 2
+
+**Question** : “Describe a situation where you noticed a recurring IT issue and put a long-term fix in place.”
+
+**Leadership Principle principal : Dive Deep** — reconnaître qu'un redémarrage répété traite le symptôme sans nécessairement régler le problème durablement. **Aussi : Ownership**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — “At the beginning of my IT Helper assignment, an issue with a printer at PCNS 2 kept coming back over three days.
+>
+> **T** — I needed to restore printing and find a more lasting solution instead of repeating the same temporary fix.
+>
+> **A** — Each time, restarting the printer restored service, but the ticket came back several times. I noticed the pattern and decided to replace the printer rather than rely on another restart. 🧩 *[Add any checks, approval and replacement steps you actually performed.]*
+>
+> **R** — After I replaced the printer, the problem did not come back, as far as I know. 🧩 *[Say for how long you observed it, if known.]* I learned to look for recurring issues and not confuse a temporary workaround with a lasting fix.”
+
+**Pour bien répondre** : tu peux dire que le remplacement a **supprimé la récurrence observée**, mais ne prétends pas avoir identifié la pièce ou la cause exacte de la panne si tu ne l'as pas fait. Prépare 🧩 *[le symptôme d'impression, le nombre de retours et la façon dont tu as vérifié la nouvelle imprimante]*.
+
 ### M9 - Ton parcours : du poste Pack au support IT
 
 **Questions probables** : « Pourquoi veux-tu passer de l'opérationnel à l'IT ? » · « Comment es-tu arrivé aux missions IT ? » · « Qu'est-ce que ton expérience Pack t'apporte ? »

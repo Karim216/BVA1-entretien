@@ -11,7 +11,6 @@
 - [2.5 Parc, stocks et fournisseurs](#25-parc-stocks-et-fournisseurs)
 - [2.6 Tickets, priorités, sécurité et communication](#26-tickets-priorités-sécurité-et-communication)
 - [2.7 PowerShell, scripts et gestion du changement](#27-powershell-scripts-et-gestion-du-changement)
-- [2.8 Documentation, amélioration continue et tests](#28-documentation-amélioration-continue-et-tests)
 
 ## 2.1 Dépannage terrain en entrepôt
 
@@ -27,56 +26,15 @@
 
 > **Réponse modèle** : « Je regarde d'abord le **voyant de l'écran** : éteint → alimentation (prise, câble secteur, bouton) ; allumé ou orange/clignotant → l'écran est alimenté mais **ne reçoit pas de signal**. Je vérifie la **source d'entrée** (HDMI, DisplayPort, VGA) et je reconnecte le câble vidéo des deux côtés. Je regarde ensuite si le **thin client / PC est allumé** (voyant, ventilateur, bip). Pour isoler : un autre câble, puis **un autre écran** sur la même station, puis le même écran sur une station qui fonctionne. Écran HS → je le remplace ; thin client qui ne démarre pas → alimentation puis remplacement. Je fais valider l'affichage par l'opérateur et je note le n° de série de l'équipement remplacé. »
 
-### Q2.4 - « Une imprimante Zebra est allumée mais n'imprime pas » ⭐⭐⭐
-
-> **Réponse modèle** : « Je sépare le problème **imprimante** du problème **communication**. D'abord l'imprimante elle-même : voyants et messages (pause, tête ouverte, fin de ruban ou d'étiquettes), capot bien fermé, étiquettes et ruban correctement chargés, **calibration** du média. Puis j'imprime une **étiquette de test / de configuration directement depuis l'imprimante** (selon le modèle). Si le test sort bien, l'imprimante est saine : je cherche côté liaison - câble USB ou réseau, IP de l'imprimante (`ping`), **file d'impression bloquée** (annuler les travaux, redémarrer le spooler), mauvaise imprimante ou mauvais pilote sélectionné, mauvais port (impression brute sur le port TCP **9100**). Si le test ne sort pas : nettoyage de la tête, vérification du média, puis remplacement ou escalade fournisseur. Je finis par un test d'impression réel avec l'opérateur. »
-
-### Q2.5 - « Les étiquettes sortent blanches, illisibles ou décalées » ⭐⭐
-
-> **Réponse modèle** : « **Blanches / pâles** : type de média incompatible (thermique direct ou transfert thermique), ruban absent ou à l'envers, **intensité (darkness)** trop faible, vitesse trop élevée, **tête d'impression sale ou usée**. **Illisibles** : tête sale, rouleau d'impression usé, mauvaise résolution/format - c'est critique car un code-barres mal imprimé bloque le colis au scan. **Décalées** : capteur de média non calibré ou taille d'étiquette mal configurée. Mes actions : nettoyer la tête et le rouleau avec le produit adapté, contrôler média et ruban, ajuster intensité et vitesse, **recalibrer**, puis tester la lisibilité avec un scanner. Si la tête est usée : remplacement. »
-
-### Q2.6 - « Le scanner ne lit plus les codes-barres » ⭐⭐⭐
-
-> **Réponse modèle** : « Je vérifie d'abord s'il y a un **signe de vie** (voyant, bip, lumière de visée). Puis le **câble et le port USB** - le câble abîmé est la cause la plus fréquente. Je teste dans un éditeur de texte : un scanner se comporte comme un clavier, donc s'il « tape » le code, le matériel fonctionne et le problème vient de l'application. Je teste un **autre code-barres** (le code est peut-être abîmé), je nettoie la fenêtre de lecture, puis je teste le scanner sur **un autre poste / port**, et un autre scanner sur ce poste. Je contrôle la configuration (retour aux paramètres usine via les codes de programmation du constructeur, mode clavier USB) et la version de firmware. Si c'est le matériel : échange standard immédiat pour ne pas bloquer la station, et envoi de l'ancien en réparation/retour fournisseur. »
-
-### Q2.7 - « L'utilisateur est connecté mais l'application ne s'affiche pas / ne fonctionne pas » ⭐⭐
-
-> **Réponse modèle** : « Je cadre : tous les utilisateurs ou un seul ? toutes les applications ou une seule ? Je lis le **message d'erreur exact**. Puis je teste en couches : réseau (IP, `ping` passerelle, `nslookup` du nom de l'application), accès à l'URL / au service (`Test-NetConnection -Port 443`), navigateur (cache, certificat, **heure du poste**), compte et permissions (test avec un autre compte, un autre poste). Si l'application est indisponible pour tous, je vérifie le statut du service avec l'équipe concernée. J'escalade avec : message exact, heure, poste, compte, tests déjà faits. »
-
 ### Q2.8 - « Un même incident revient chaque semaine » ⭐⭐
 
 > **Réponse modèle** : « Un incident qui revient est un **problème** à traiter à la racine, pas à re-corriger à chaque fois. Je regroupe les tickets (même équipement, même zone, même créneau), je cherche ce qui est commun : câble tiré par le passage, chaleur/poussière, firmware obsolète, changement récent… J'applique la méthode des **5 pourquoi**, puis une **action corrective** (remplacement, protection du câblage, mise à jour, procédure) et je mesure le **avant/après** (nombre de tickets sur la période). 🧩 *[Exemple perso à ajouter : recâblage des 72 stations / remplacement des scanners 1900 → 1960 - quelle cause récurrente visais-tu ?]* »
-
-### Q2.9 - « Tu remplaces l'équipement ou tu continues à diagnostiquer ? » ⭐⭐
-
-> **Réponse modèle** : « En production, je privilégie la **remise en service rapide** : j'échange l'équipement pour relancer l'opérateur, puis je diagnostique l'équipement retiré à côté. Sauf si je soupçonne une cause commune - par exemple le même port de switch ou le même câble - car le nouvel équipement tomberait en panne aussi. Je garde toujours la trace des n° de série retirés/installés et je mets à jour l'inventaire. »
-
-### Q2.10 - « Qu'envoies-tu au support à distance quand tu escalades ? » ⭐⭐
-
-> **Réponse modèle** : « Un dossier complet pour éviter les allers-retours : **identifiant de l'équipement / de la station**, symptôme et **message d'erreur exact** (capture), heure de début, **périmètre** (combien de stations / d'utilisateurs), **ce que j'ai testé et le résultat**, changements récents, **impact** (opérateurs et colis concernés), priorité demandée et mon contact. »
-
----
 
 ## 2.2 Réseau
 
 ### Q2.11 - Différence entre adresse IP et adresse MAC ⭐⭐
 
 > **Réponse modèle** : « L'adresse **IP** est logique (couche 3) : elle est attribuée (DHCP ou statique), peut changer et sert à router les paquets entre réseaux. L'adresse **MAC** est physique (couche 2), sur 48 bits (AA:BB:CC:DD:EE:FF), liée à la carte réseau, et sert à la livraison locale entre équipements d'un même réseau ; les switchs raisonnent avec les MAC. **ARP** fait le lien : « qui a l'IP 192.168.1.1 ? » → réponse avec sa MAC. En pratique, j'utilise la MAC pour identifier un équipement sur un switch, faire une **réservation DHCP** ou l'enregistrer à l'inventaire. »
-
-### Q2.12 - IP statique ou DHCP : quand utiliser l'un ou l'autre ? ⭐⭐
-
-> **Réponse modèle** : « Le **DHCP** pour les postes et équipements utilisateurs : configuration centralisée, moins d'erreurs et pas de conflits. L'**adresse fixe** pour l'infrastructure (serveurs, switchs, imprimantes réseau) afin d'avoir une adresse prévisible. Mieux vaut une **réservation DHCP** qu'une IP saisie à la main sur l'équipement : l'adresse reste stable mais la gestion reste centralisée. Le risque de l'IP statique manuelle : doublons et oublis de mise à jour du masque, de la passerelle ou du DNS. »
-
-### Q2.13 - Switch, routeur, hub, point d'accès, pare-feu : quelles différences ? ⭐⭐
-
-| Équipement | Couche | Rôle |
-|---|---|---|
-| **Hub** (obsolète) | 1 | Répète le signal vers tous les ports |
-| **Switch** | 2 | Transmet les trames selon la **table d'adresses MAC** ; un domaine de collision par port |
-| **Routeur** | 3 | Relie des **réseaux différents** et route selon les adresses IP ; sépare les domaines de broadcast |
-| **Switch L3** | 2 + 3 | Commute **et** route (routage inter-VLAN) |
-| **Point d'accès Wi-Fi** | 1–2 | Relie les clients sans fil au réseau filaire |
-| **Pare-feu** | 3–7 | Filtre le trafic selon des règles (ports, IP, applications) |
 
 ### Q2.14 - Comment vérifier la configuration réseau d'un PC Windows ? ⭐⭐⭐
 
@@ -93,28 +51,6 @@
 
 Interface graphique : `ncpa.cpl` (cartes réseau), Paramètres > Réseau.
 
-### Q2.15 - Méthode du « ping en échelle » (très apprécié) ⭐⭐⭐
-
-> **Réponse modèle** : « Je teste du plus proche au plus lointain pour **localiser** où ça casse : »
-
-| Étape | Test | Si ça échoue… |
-|---|---|---|
-| 1 | `ping 127.0.0.1` | Pile TCP/IP du poste en cause |
-| 2 | `ping <IP du poste>` | Carte réseau / pilote |
-| 3 | `ping <passerelle>` | Réseau local : câble, port, **VLAN**, switch, DHCP |
-| 4 | `ping <IP distante interne>` | Routage / sortie du réseau / pare-feu |
-| 5 | `ping <nom>` | **DNS** |
-
-⚠️ Lecture : « *Délai d'attente de la demande dépassée* » = pas de réponse (hôte éteint **ou ICMP filtré**) · « *Hôte de destination inaccessible* » = un routeur (ou le poste lui-même) dit qu'il ne sait pas atteindre la cible.
-
-### Q2.16 - « Le PC joint une IP mais pas le nom » ⭐⭐⭐
-
-> **Réponse modèle** : « Ça pointe vers le **DNS**. Je vérifie avec `ipconfig /all` quel serveur DNS est configuré, puis `nslookup nom` pour voir si la résolution répond. Causes fréquentes : serveur DNS mal renseigné (DHCP, saisie manuelle), serveur DNS injoignable, cache à vider (`ipconfig /flushdns`), entrée erronée dans le fichier `hosts`, suffixe DNS manquant. Si le serveur DNS est en cause, j'escalade avec le résultat des tests. »
-
-### Q2.17 - « Le PC joint le réseau local mais pas les autres réseaux / Internet » ⭐⭐
-
-> **Réponse modèle** : « Je soupçonne la **passerelle par défaut** : absente, fausse, ou masque incorrect. Je vérifie avec `ipconfig /all`, je teste `ping passerelle`, puis `tracert` vers une IP distante pour voir où ça s'arrête, et `route print` pour la table de routage. Autres causes : VLAN sans routage inter-VLAN, règle de pare-feu, problème en amont (routeur / lien WAN) - dans ce cas j'escalade avec mes tests. »
-
 ### Q2.18 - « Un câble Ethernet est-il défectueux ? Comment le savoir ? » ⭐⭐
 
 > **Réponse modèle** : « Symptômes : lien qui tombe ou intermittent, **vitesse négociée à 100 Mbit/s au lieu de 1 Gbit/s** (une paire abîmée), pertes de paquets, erreurs CRC sur le port du switch. Je teste en **échangeant le câble** par un câble sain, en changeant de port, et avec un **testeur de câble** (continuité / ordre des paires). Je vérifie aussi les connecteurs RJ45 (broches, sertissage), la **longueur** (maximum 100 m en cuivre), les courbures serrées et le passage près de câbles d'alimentation. Un câble défectueux est remplacé, pas réparé « à la volée », et je note l'emplacement dans le ticket. »
@@ -126,24 +62,6 @@ Interface graphique : `ncpa.cpl` (cartes réseau), Paramètres > Réseau.
 ### Q2.20 - « Le Wi-Fi est connecté mais l'application interne est inaccessible » ⭐⭐
 
 > **Réponse modèle** : « « Connecté au Wi-Fi » signifie seulement que le lien radio est établi : ça ne garantit ni une IP valide ni l'accès à l'application. Je vérifie : le **bon SSID** (réseau corporate et non invité), l'IP obtenue (`ipconfig /all` : pas de 169.254), le **DNS** (`nslookup`), le **proxy / pare-feu / VPN**, l'authentification (802.1X / certificat / mot de passe expiré), un éventuel portail captif, et la qualité du signal. Je teste l'accès à une autre ressource interne pour savoir si c'est l'application ou tout le réseau. »
-
-### Q2.21 - « Avant d'activer un port de switch / un VLAN Access, que vérifies-tu ? » ⭐⭐
-
-*(Lien direct avec ta mission SoC Phase 2 - **où tu as participé aux MCM** : formule ta part exacte.)*
-
-> **Réponse modèle** : « J'ai besoin d'un **changement validé** (MCM / autorisation) et d'une fenêtre adaptée. Je confirme **l'équipement** (nom, MAC, emplacement, port) et le **VLAN cible** selon le type d'équipement. Je vérifie l'état du port (`shutdown`, erreurs), la vitesse/duplex et les protections éventuelles. J'ai un **plan de retour arrière**. Après activation, je teste : lien actif, **IP obtenue**, accès à l'application, et je documente. Pour les modifications plus larges (trunk, routage, DHCP), je passe par l'équipe réseau. »
-
-### Q2.22 - « Deux PC du même réseau ne se pingent pas » ⭐
-
-> **Réponse modèle** : « Je vérifie : le **pare-feu Windows** (l'écho ICMP est souvent bloqué par défaut - ce n'est pas forcément une panne), le **sous-réseau et le masque** (même réseau ? même VLAN ?), un **conflit d'IP**, le câble/port, et sur Wi-Fi l'**isolation des clients**. Je teste aussi dans l'autre sens et avec un autre protocole (port applicatif) pour ne pas conclure sur le seul ping. »
-
-### Q2.23 - « Je n'arrive pas à me connecter en RDP » ⭐
-
-> **Réponse modèle** : « Je vérifie : la machine est joignable (`ping`, mais le ping peut être filtré) ; le port **3389** répond (`Test-NetConnection -Port 3389`) ; le **Bureau à distance est activé** sur la cible ; la **règle de pare-feu** est active ; l'utilisateur est dans le groupe **Utilisateurs du Bureau à distance** ; le service `TermService` tourne ; **NLA** et identifiants ; pas de limite de sessions. »
-
-### Q2.24 - « Message de conflit d'adresse IP » ⭐
-
-> **Réponse modèle** : « Deux équipements ont la même IP : souvent une **IP statique** saisie dans la plage DHCP. Je regarde `ipconfig /all` et `arp -a` pour trouver l'**adresse MAC** de l'autre équipement, je l'identifie (switch, DHCP), puis je corrige : passage en DHCP, réservation, ou nouvelle IP statique **hors plage DHCP**. Je documente l'adresse attribuée pour éviter la récidive. »
 
 ### Q2.25 - « Les terminaux mobiles (MC33, COW) perdent le Wi-Fi ou sont lents » ⭐⭐
 
@@ -197,10 +115,6 @@ net start spooler
 
 > **Réponse modèle** : « Je teste d'abord en **mode sans échec** (`outlook.exe /safe`) pour écarter un complément défectueux ; je vérifie la **connexion réseau** et si Outlook n'est pas en mode hors connexion ; je contrôle le compte (mot de passe expiré, MFA, licence). Si ça persiste : **nouveau profil** Outlook, **réparation d'Office** (Applications installées > Modifier > Réparation), mises à jour, et vérification du fichier de données (OST/PST) - l'OST peut être recréé depuis le serveur. »
 
-### Q2.33 - Thin client vs PC classique ⭐⭐
-
-> **Réponse modèle** : « Un **thin client** est un poste léger, avec peu de stockage et de ressources, qui affiche une application ou une session exécutée sur un serveur. **Avantages** : gestion centralisée, peu de données locales (sécurité), pas de réinstallation complexe, **remplacement rapide** en cas de panne - donc moins d'arrêt de production. **Limites** : dépend du réseau et du serveur ; peu adapté aux applications lourdes en local. Le **PC classique** est autonome et plus puissant, mais plus lourd à gérer (image, correctifs, disque). Sur les stations, quand un thin client tombe en panne, je le remplace et la station repart. » *(🧩 Adapte à ce que tu connais réellement des TC640 / TC655.)*
-
 ### Q2.34 - « Le PC ne démarre plus / écran bleu » ⭐⭐
 
 > **Réponse modèle** : « J'observe : voyants, bips, message à l'écran ; sur un écran bleu je note le **code d'arrêt**. Je débranche les périphériques et je vérifie l'alimentation. Puis j'essaie le **mode sans échec** ou l'**environnement de récupération (WinRE)** : réparation du démarrage, restauration du système, désinstallation d'une mise à jour récente. Je teste le **disque** (SMART, `chkdsk`) et la **mémoire** (diagnostic mémoire Windows), je regarde les journaux et les **changements récents** (pilote, mise à jour). Si le disque est défaillant, je le remplace et je réinstalle après avoir tenté de sauvegarder les données. »
@@ -210,11 +124,6 @@ net start spooler
 ### Q2.35 - « Précautions avant de réinstaller / réimager un poste » ⭐⭐
 
 > **Réponse modèle** : « Je m'assure d'abord que le problème n'est pas matériel ou réseau. Je **sauvegarde les données** de l'utilisateur (ou je vérifie qu'elles sont sur un serveur / cloud), je note les licences et la configuration spécifique, j'obtiens l'accord de l'utilisateur ou du manager, et je choisis un moment qui limite l'impact. Je prends en compte le **chiffrement BitLocker** (clé de récupération). Après l'installation : mises à jour, GPO, antivirus, tests, puis **mise à jour de l'inventaire** et du ticket. »
-
-### Q2.36 - Outils de prise en main à distance ⭐
-
-- **Bureau à distance (RDP)**, port 3389 · **Assistance rapide** (Quick Assist) / Assistance à distance Windows · outils d'entreprise (SCCM / Configuration Manager, Intune, outils de gestion de parc) · pour les tablettes sous Fully Kiosk : **Remote Admin**.
-- **Règles** : demander le **consentement** de l'utilisateur, ne jamais lui demander son mot de passe, tracer l'intervention dans le ticket, respecter la confidentialité (RGPD).
 
 ### Q2.37 - « Les mises à jour Windows échouent » ⭐
 
@@ -228,28 +137,9 @@ net start spooler
 
 > **Réponse modèle** : « Le **firmware** est le logiciel embarqué dans le matériel (scanner, imprimante, switch, BIOS) qui gère son fonctionnement de base. Le **pilote** est un logiciel installé sur l'OS qui lui permet de communiquer avec un périphérique. Le **système d'exploitation** gère l'ensemble des ressources. Une mise à jour de firmware apporte des corrections, de la sécurité ou des fonctions, mais comporte un **risque** : si elle est interrompue (coupure, câble débranché), l'appareil peut devenir inutilisable. D'où les précautions : alimentation stable, version compatible, **test sur un appareil pilote** avant le déploiement. »
 
-### Q2.39 - « Comment vérifies-tu qu'un scanner fonctionne après une mise à jour de firmware ? » ⭐⭐⭐
-
-> **Réponse modèle** : « Je contrôle que la **version affichée est bien la version cible**, que la **configuration** n'a pas été réinitialisée, puis je fais des **tests de lecture** : plusieurs codes-barres, plusieurs types de codes, et dans l'application réelle. Je consigne le n° de série et la version dans l'inventaire. Si l'un des tests échoue, l'appareil n'est pas remis en production. »
-
 ### Q2.40 - « La mise à jour échoue sur un appareil : que fais-tu ? » ⭐⭐
 
 > **Réponse modèle** : « Je ne relance pas à l'aveugle. Je lis le **message d'erreur / le journal**, je vérifie la connexion (USB, câble, alimentation), la compatibilité de version et l'état de l'appareil. J'essaie **une fois** avec un autre port ou câble. Si ça échoue encore, **j'isole l'appareil** (marqué « ne pas utiliser »), je ne le remets pas en production avec une version incohérente, et j'escalade ou je l'envoie en retour fournisseur. Je documente le cas. »
-
-### Q2.41 - « Comment prépares-tu un déploiement sur beaucoup d'appareils sans perturber la production ? » ⭐⭐⭐
-
-> **Réponse modèle** : « Je planifie en trois temps. **Avant** : inventaire et liste des équipements, fenêtre horaire validée avec les managers (hors pic), préparation et étiquetage des appareils, stock tampon de câbles et d'appareils de rechange, test sur **un site ou une station pilote**, plan de retour arrière. **Pendant** : exécution **par lots**, avec une checklist, et validation avec l'opérateur à chaque station. **Après** : suivi des incidents (support renforcé), mise à jour de l'inventaire et de la documentation, retour d'expérience. Pour l'ouverture de **XLI4**, j'ai participé au déploiement des COWs, MC33, TC655, scanners RS5100, radios et imprimantes ZT/ZD, livrés à temps - 🧩 *[précise ta part : préparation, configuration, installation, tests]*. »
-
-| Avant | Pendant | Après |
-|---|---|---|
-| Inventaire, planning, fenêtre validée | Exécution par lots | Suivi renforcé des incidents |
-| Pilote (1–2 stations) | Checklist par station | Inventaire / documentation à jour |
-| Stock tampon, plan B | Validation avec l'opérateur | Retour d'expérience (REX) |
-| Communication aux managers / leads | Communication d'avancement | Communication de fin |
-
-### Q2.42 - « Quels tests avant de remettre une station en service ? » ⭐⭐
-
-> **Réponse modèle** : « Je teste **de bout en bout** : démarrage du poste, **réseau** (IP, accès à l'application), **authentification**, **scan** (plusieurs codes), **impression** (étiquette lisible), écran et périphériques, puis un **cycle complet du process** avec l'opérateur. Je fais valider par le lead ou l'opérateur, et je mets à jour le ticket et l'inventaire. »
 
 ### Q2.43 - Maintenance préventive : que fais-tu et pourquoi ? ⭐⭐⭐
 
@@ -265,10 +155,6 @@ net start spooler
 | Locaux techniques (IDF) | Température, poussière, ventilation, câblage propre, onduleur |
 | COW / terminaux mobiles | Batteries, chargeurs, câbles, roulettes, Wi-Fi |
 
-### Q2.44 - COW (ordinateurs sur roues) : que contrôles-tu ? ⭐
-
-> **Réponse modèle** : « Je contrôle l'**alimentation** (batterie du chariot, chargeur, câbles), l'**écran**, le **scanner** et ses câbles, la **connexion Wi-Fi** (signal, roaming), la **mécanique** (roulettes, fixations) et la **sécurité** (câbles qui traînent). Je teste la lecture d'un code, l'accès à l'application, et je consigne l'état. » 🧩 *[Ajoute ce que tu as fait sur la « refonte des COW » si tu y as participé.]*
-
 ### Q2.45 - Sondes de température et nettoyage des IDF ⭐⭐
 
 *(Ta mission : « Nous avons installé des sondes de température et nettoyé 26 IDF avant Q4 pour sécuriser le réseau ».)*
@@ -276,12 +162,6 @@ net start spooler
 > **Réponse modèle** : « Les **IDF** sont les locaux techniques (armoires de brassage intermédiaires) où se trouvent les switchs qui desservent les stations. La **chaleur et la poussière** sont des causes classiques de ralentissements et de pannes. Avant Q4, période de pic où une panne réseau coûte très cher, nous avons nettoyé **26 IDF** et installé des **sondes de température** pour être alertés **avant** la surchauffe. J'ai moi-même 🧩 *[ta part : nettoyage, pose des sondes, relevés, suivi]*. »
 
 **Pour les relances** : température recommandée en salle IT ≈ **18–27 °C** (recommandation ASHRAE) · nettoyage avec du matériel adapté (aspirateur antistatique, air comprimé avec précaution) **sans disperser la poussière dans les équipements**, en respectant les consignes de sécurité du site · contrôle ventilateurs et aérations, rangement du câblage, accès sécurisé · checklist par IDF et suivi des alertes.
-
-### Q2.46 - « Quelles informations notes-tu lors d'un remplacement d'équipement ? » ⭐⭐
-
-> **Réponse modèle** : « **N° de série ancien et nouveau**, emplacement / station, date, **motif** du remplacement, numéro de ticket, technicien, version de firmware / configuration appliquée, **état de l'ancien équipement** (HS → retour fournisseur ou mise au rebut, ou remis en stock après test). Puis je mets à jour l'**inventaire** : c'est ce qui permet de suivre le parc, les garanties et les pannes récurrentes. »
-
----
 
 ## 2.5 Parc, stocks et fournisseurs
 
@@ -296,40 +176,6 @@ net start spooler
 **Relances probables**
 - « L'inventaire ne correspond pas à la réalité : que fais-tu ? » → *Je fais un contrôle physique, je rapproche les deux listes, je cherche **pourquoi** il y a un écart (mouvement non enregistré ? équipement déplacé ?) et je corrige le **processus**, pas seulement la ligne.*
 - « Quel outil utilises-tu ? » → 🧩 *[ne cite que l'outil que tu as réellement vu ou utilisé ; sinon explique la logique et dis que tu t'adapteras vite à l'outil du site].*
-
-### Q2.48 - « Comment dimensionnes-tu le stock de pièces de rechange ? » ⭐⭐
-
-> **Réponse modèle** : « Je pars de la **consommation réelle** et du **délai de réapprovisionnement**. Formule simple : **point de commande = consommation moyenne par semaine × délai de livraison (en semaines) + stock de sécurité**. Par exemple, si on remplace en moyenne 4 câbles par semaine, que le fournisseur livre en 2 semaines et qu'on garde 4 câbles de sécurité : 4 × 2 + 4 = **12** → on recommande dès qu'on descend à 12. J'ajuste ensuite selon la **criticité** (une pièce peu chère mais qui arrête une station : on en garde plus), le **coût de stockage**, et les **pics** comme Q4. »
-
-*(L'exemple chiffré ci-dessus est purement pédagogique : ne le présente pas comme ton vécu.)*
-
-**À savoir** : suivre les **consommables à durée de conservation limitée** (étiquettes et rubans thermiques, batteries) et appliquer **FIFO** (premier entré, premier sorti) ; ranger et étiqueter les emplacements pour retrouver une pièce rapidement.
-
-### Q2.49 - « Réparer ou remplacer un équipement ? » ⭐⭐
-
-> **Réponse modèle** : « Je compare **coût et impact** : coût de la réparation (pièce + temps) contre coût du remplacement, **âge** et garantie, **fréquence des pannes** passées de cet équipement, et **criticité** (est-ce qu'il arrête la production ?). Quand c'est critique, je **remplace d'abord** par un équipement de stock pour redémarrer vite, puis je diagnostique l'ancien **hors production** : réparation, retour fournisseur sous garantie ou mise au rebut. Si un même équipement tombe en panne plusieurs fois, je remplace plutôt que de répéter la réparation. » *(Voir aussi Q2.9.)*
-
-### Q2.50 - « Comment travailles-tu avec un fournisseur ou un prestataire ? (garantie, RMA) » ⭐⭐⭐
-
-> **Réponse modèle** : « Je prépare un **dossier clair** pour que le fournisseur n'ait pas à me reposer des questions : modèle, n° de série, symptôme précis, **tests déjà faits**, fréquence de la panne, photos ou journaux, et le **n° de ticket**. Je vérifie la **garantie / le contrat** avant. Je demande un **numéro de retour (RMA)** si nécessaire, j'emballe et j'étiquette selon ses consignes, je suis l'expédition, et à la réception je **teste l'équipement de remplacement**, je mets à jour l'inventaire et je ferme la boucle dans le ticket. Je reste factuel et je rappelle les **normes du site** (sécurité, accès, procédures) quand un prestataire intervient. »
-
-| Étape RMA | Ce que je fais |
-|---|---|
-| 1. Qualifier | Panne confirmée, tests réalisés, garantie vérifiée |
-| 2. Demander | Ouvrir la demande (RMA) avec n° de série et description |
-| 3. Expédier | Emballage conforme, étiquette, suivi |
-| 4. Remplacer | Réception, test, configuration, mise en service |
-| 5. Clôturer | Inventaire, ticket, retour d'expérience |
-
-### Q2.51 - « Un fournisseur est en retard, ou la pièce livrée est défectueuse » ⭐⭐
-
-> **Réponse modèle** : « Je **mesure l'impact** (combien de stations ou quelle échéance sont menacées) et je **relance** avec le n° de commande et une date précise. Je cherche des **alternatives** : stock d'un autre site, pièce compatible, autre fournisseur validé. Je prépare un **plan B d'exploitation** (rotation d'équipements, stock tampon) et j'**informe mon manager tôt**, avec les options. Si la pièce est défectueuse : je la mets de côté, je la documente, je demande son remplacement, et j'ajuste mon stock de sécurité pour la suite. »
-
-### Q2.52 - « Que fais-tu d'un équipement en fin de vie ? » ⭐
-
-> **Réponse modèle** : « Avant tout retour ou mise au rebut, je m'assure que les **données sont effacées de façon sécurisée** (ou que le support est détruit) selon la procédure du site, je **retire** l'équipement de l'inventaire et des outils d'administration (domaine, gestion des appareils), et je **trace** l'opération. Les équipements électroniques suivent une **filière de recyclage dédiée (DEEE : déchets d'équipements électriques et électroniques)**, pas la poubelle classique. » 🧩 *[Remplace par la procédure réelle de ton site si tu la connais.]*
-
----
 
 ## 2.6 Tickets, priorités, sécurité et communication
 
@@ -375,65 +221,6 @@ net start spooler
 
 > **Réponse modèle** : « Le **SLA** est l'engagement, les **KPI** mesurent si on le tient : taux de respect du SLA, temps moyen de résolution, résolution au premier contact, backlog, taux de réouverture et disponibilité des équipements. Je m'en sers pour **agir** : si le backlog monte ou si un équipement a un MTBF faible, je cherche la cause (consommable, câble, modèle) et je propose une amélioration plutôt que de simplement corriger tickets après tickets. »
 
-### Q2.56 - « Deux incidents arrivent en même temps : lequel traites-tu en premier ? » ⭐⭐⭐
-
-> **Réponse modèle** : « **Sécurité d'abord** : s'il y a un danger, c'est la priorité absolue. Sinon, je priorise selon **l'impact × l'urgence**. L'**impact**, c'est le nombre de personnes ou de stations touchées et ce que ça bloque (expéditions, départ de camions). L'**urgence**, c'est le temps avant que ça s'aggrave (heure limite, pic). Par exemple, une ligne entière qui n'imprime plus d'étiquettes passe avant une station isolée qui a un écran qui scintille. Ensuite, je **communique** : je préviens l'autre utilisateur que je suis occupé sur un incident critique, je lui donne un délai réaliste, et si les deux sont critiques, je **demande de l'aide** à mon manager ou à un collègue plutôt que de laisser l'un attendre en silence. »
-
-| | Impact fort | Impact faible |
-|---|---|---|
-| **Urgence forte** | **P1** : traiter tout de suite | **P2** : planifier vite |
-| **Urgence faible** | **P2** : planifier vite | **P3** : planifier normalement |
-
-### Q2.57 - « Comment rédiges-tu un bon ticket ? » ⭐⭐
-
-> **Réponse modèle** : « Un bon ticket doit permettre à **quelqu'un qui n'était pas là** de comprendre et d'agir sans me rappeler : **titre précis**, **description factuelle**, **impact** (qui / combien / quoi est bloqué), **étapes déjà faites** avec leur résultat, **informations techniques** (n° de série, IP, version), **statut** et **prochaine action**. »
-
-```text
-Titre      : Station PS-xx - scanner ne lit plus les codes
-Impact     : 1 station arrêtée, opérateur redirigé, pas de retard d'expédition à ce stade
-Symptôme   : Le scanner s'allume mais ne lit aucun code (test sur 3 codes)
-Depuis     : Début de poste
-Déjà fait  : Fenêtre de lecture nettoyée (sans effet) ; scanner testé sur une autre station = OK, donc le scanner est bon
-Cause      : Câble défectueux (le test avec un câble neuf fonctionne)
-Action     : Câble remplacé, 10 codes lus avec succès, station remise en service à hh:mm
-Inventaire : Câble HS retiré et marqué, stock mis à jour
-```
-
-*(Exemple de forme, pas un cas réel.)*
-
-### Q2.58 - « Que vérifies-tu avant de clore un ticket ? » ⭐⭐
-
-> **Réponse modèle** : « Je ne clos pas parce que le message d'erreur a disparu, mais parce que le **service est réellement rétabli**, **confirmé avec l'utilisateur**. Je vérifie : les **tests** faits, la **cause** identifiée ou documentée, la **solution écrite** dans le ticket (pour les cas futurs), l'**inventaire** mis à jour si du matériel a changé, les **pièces consommées** enregistrées, et s'il faut **ouvrir un ticket « problème »** parce que l'incident est récurrent. »
-
-⚠️ **Intégrité** : ne jamais clore un ticket simplement pour **respecter le SLA** si le problème n'est pas résolu. Si tu dois attendre une pièce ou un fournisseur, utilise le **statut prévu** par le processus et explique pourquoi dans le ticket.
-
-### Q2.59 - « Un SLA est sur le point d'être dépassé : que fais-tu ? » ⭐⭐
-
-> **Réponse modèle** : « Je repère les tickets à risque **tôt**, en triant par temps restant. Je **prioritise**, je **demande de l'aide ou j'escalade avant** l'échéance (pas après), je **préviens l'utilisateur** avec une nouvelle estimation honnête, et je **documente le blocage** (attente de pièce, fournisseur, accès). Si c'est dû à un manque de pièces ou de ressources, je fais ensuite remonter la **cause** pour éviter que ça se reproduise. »
-
-### Q2.60 - « Comment prépares-tu l'intervention d'un prestataire sur le site ? » ⭐⭐
-
-*(Offre : « communiquer clairement les problèmes techniques ainsi que les normes Amazon ».)*
-
-> **Réponse modèle** : « **Avant** : je définis le périmètre précis, je partage les **règles du site** (sécurité, accès, équipements de protection, procédures), je réserve une **fenêtre** hors pic, j'organise l'accès (badge, IDF) et un **accompagnateur**. **Pendant** : je supervise, je vérifie le respect des **normes** (étiquetage des câbles, rangement, sécurité) et je réponds aux questions. **Après** : **tests de recette**, documentation à jour, inventaire, et retour sur la qualité du travail. »
-
-### Q2.61 - « Tu vois un câble endommagé qui traîne dans une allée » ⭐⭐⭐
-
-*(La santé et la sécurité sont citées en premier dans l'offre : questions de ce type probables.)*
-
-> **Réponse modèle** : « **La sécurité passe avant tout.** Je **sécurise la zone** (balisage, signalisation, je fais éviter le passage), je préviens le **responsable de zone** et la **sécurité** du site, et je ne manipule pas un câble de puissance ou un équipement sous tension sans en avoir le droit ni la formation. Ensuite je **remplace ou répare** le câble proprement, je vérifie que le service fonctionne, et je **déclare la situation** selon la procédure du site (presque-accident / danger). Enfin je cherche la **cause** (passage, fixation, longueur) pour proposer une amélioration durable (goulotte, fixation, câble adapté). »
-
-### Q2.62 - Sécurité informatique : les réflexes de base ⭐⭐
-
-| Situation | Bonne réponse |
-|---|---|
-| **E-mail suspect (phishing)** | Ne pas cliquer, ne pas transférer, **signaler** via le canal officiel ; si l'utilisateur a cliqué : isoler le poste, changer le mot de passe, prévenir la sécurité |
-| **Clé USB inconnue** | **Ne pas la brancher** ; la remettre à la sécurité (risque de logiciel malveillant) |
-| **Mot de passe partagé** | **Interdit** : un compte par personne pour la traçabilité ; proposer un accès individuel |
-| **Appareil perdu ou volé** | **Signaler immédiatement**, verrouiller ou effacer à distance si possible, changer les identifiants, ouvrir un ticket |
-| **Données personnelles (RGPD)** | N'accéder qu'à ce qui est **nécessaire**, ne pas copier sur un appareil personnel, ne pas partager d'écran contenant des données sensibles |
-| **Demande de droits ou d'accès** | Suivre la **procédure d'approbation**, appliquer le **moindre privilège** |
-
 ### Q2.63 - « Comment expliques-tu un problème technique à un utilisateur non technique ou à un manager ? » ⭐⭐
 
 *(L'offre : « Vous représenterez le visage de l'informatique ».)*
@@ -466,32 +253,6 @@ Inventaire : Câble HS retiré et marqué, stock mis à jour
 - « Comment sais-tu que la mise à jour a réussi ? » → *Relecture de la version et test de lecture (voir Q2.39).*
 - « Comment l'as-tu testé ? » → *Sur 1 appareil pilote, puis sur un petit lot, avant les 10 (voir Q2.66).*
 - « Comment l'améliorerais-tu ? » → *Paramètres (liste, version cible), meilleure gestion des erreurs, rapport automatique, exécution parallèle (`ForEach-Object -Parallel` sous PowerShell 7), versionnement du script (Git / GitLab).*
-
-### Q2.66 - « Comment vérifies-tu un script avant de le lancer à grande échelle ? » ⭐⭐⭐
-
-> **Réponse modèle** : « Je **relis et comprends** chaque étape. Je le teste sur **un appareil pilote**, jamais directement sur tout le parc. J'utilise `-WhatIf` ou un **mode simulation** quand c'est possible, je mets une **gestion d'erreurs** (`try / catch`) et un **journal** pour savoir exactement ce qui s'est passé. Je limite l'impact : **1 appareil, puis un petit lot, puis le reste**, en m'arrêtant au premier comportement inattendu. Je prévois un **retour arrière** et je fais relire le script par un collègue quand c'est possible. »
-
-### Q2.67 - « Comment identifies-tu les appareils où la mise à jour a échoué ? » ⭐⭐
-
-> **Réponse modèle** : « Je m'appuie sur le **journal** produit par le script : pour chaque appareil, la version **avant**, la version **après** et le statut. Je compare avec la **version cible** : tout appareil dont la version diffère est en échec, même si le script n'a pas signalé d'erreur. Je regarde la **cause** (appareil injoignable, câble, alimentation, version incompatible), je corrige, puis je **relance uniquement les appareils concernés**. À la fin, je **rapproche** le résultat de l'inventaire : 100 % des appareils doivent être à la version cible ou clairement justifiés. »
-
-### Q2.68 - « Comment réalises-tu un changement de façon contrôlée ? » ⭐⭐⭐
-
-*(Exemples : mise à jour firmware, activation d'un VLAN Access, migration SoC.)*
-
-> **Réponse modèle** : « Un changement sur un environnement de production, je le prépare : **objectif et périmètre** clairs, **évaluation des risques**, **accord** des personnes concernées, **fenêtre** adaptée (hors pic), **plan de test**, **communication** préalable, et surtout un **plan de retour arrière** : à partir de quel signal j'annule, et comment je reviens à l'état initial. Je fais d'abord un **pilote**, puis le reste par étapes. Après le changement, je **valide** (tests, retours des utilisateurs), je documente et je fais un point sur ce qui a bien ou mal fonctionné. »
-
-| Avant | Pendant | Après |
-|---|---|---|
-| Objectif, périmètre, risques | Exécution par étapes | Tests de validation |
-| Accord et fenêtre validés | Surveillance, critères d'arrêt | Retour des utilisateurs |
-| Plan de test et de retour arrière | Communication d'avancement | Documentation, retour d'expérience |
-
-### Q2.69 - « Quand impliques-tu l'équipe réseau ? Qu'est-ce que tu ne touches pas ? » ⭐⭐
-
-> **Réponse modèle** : « Je traite à mon niveau ce qui relève de mon **périmètre** : câbles, ports physiques, équipements des stations, vérifications de base. J'**implique l'équipe réseau** quand il faut modifier la **configuration d'un switch ou d'un VLAN**, quand le problème touche **plusieurs zones**, quand j'ai prouvé que le **câble, le port et le poste sont bons** mais que le problème reste, ou quand une modification peut avoir un impact large. Je ne fais pas de changement de configuration que je ne **maîtrise pas** ou qui n'est **pas approuvé**. Je transmets un ticket complet avec mes tests (voir Q2.10 et Q2.57). »
-
-⚠️ Rester dans son périmètre n'est **pas** un aveu de faiblesse : c'est de la **responsabilité**. Ajoute toujours : « et j'apprends en suivant l'intervention pour pouvoir traiter ce cas seul la prochaine fois ».
 
 ### Q2.70 - Commandes PowerShell utiles et mini-script ⭐⭐
 
@@ -548,51 +309,3 @@ $journal | Where-Object Statut -eq 'KO'
 
 ---
 
-## 2.8 Documentation, amélioration continue et tests
-
-*(Trois qualifications de l'offre : « Documentation technique », « Amélioration continue », « Réaliser des essais et des tests sur les équipements utilisateur ».)*
-
-### Q2.71 - « Comment rédiges-tu une procédure claire ? » ⭐⭐⭐
-
-> **Réponse modèle** : « Je pars de **la personne qui va l'utiliser** : quelqu'un qui n'a jamais fait la tâche. Je mets un **objectif**, le **périmètre**, les **prérequis** (outils, accès), puis des **étapes numérotées**, une action par étape, avec le résultat attendu et **que faire en cas d'erreur**. J'ajoute les **consignes de sécurité**, qui contacter, et la **version / date / auteur**. Surtout, je la **fais tester par un collègue** qui ne connaît pas le sujet : s'il bloque, la procédure est à corriger. J'utilise des **captures d'écran** et des **commandes exactes** à copier. »
-
-```text
-Titre       : Remplacement d'un scanner sur une station Pack
-Objectif    : Remettre la station en service en moins de 10 min
-Prérequis   : Scanner de stock testé, câble de rechange
-Sécurité    : Station hors tension, zone dégagée
-Étapes      : 1. Informer l'opérateur et le lead.  2. Débrancher l'ancien scanner.
-              3. Brancher le nouveau.  4. Tester 3 codes dans l'application.
-              5. Mettre à jour l'inventaire et le ticket.
-Si échec    : Tester sur une autre station ; si OK ailleurs → vérifier câble / port ; sinon escalader
-Contact     : Support IT à distance / lead de zone
-Version     : v1.0 - date - auteur
-```
-
-*(Exemple de structure, adapte-le à tes vraies procédures.)*
-
-### Q2.72 - « Donne un exemple d'amélioration continue que tu as menée » ⭐⭐⭐
-
-*(« Amélioration continue : expérience démontrée dans l'optimisation de processus et de procédures existants ».)*
-
-**Structure à utiliser (5 temps)** : 1. **Constat** d'un problème répété → 2. **Mesure** de la situation de départ → 3. **Analyse** de la cause (5 pourquoi, Pareto) → 4. **Solution** testée sur un petit périmètre → 5. **Mesure** du résultat puis **standardisation** (procédure).
-
-**Candidats dans ton parcours** *(choisis celui que tu peux défendre avec tes vrais chiffres)* :
-- Le **script PowerShell** de mise à jour firmware : avant = manuel, appareil par appareil ; après = synchronisé, journal, même version partout.
-- Les **sondes de température dans les IDF** : passage du **correctif au préventif** (alerte avant la surchauffe).
-- Le **suivi Remote Admin des tablettes** Fire HD 8 sous Fully Kiosk : supervision à distance plutôt qu'intervention physique.
-- 🧩 *[Ton expérience en tant qu'associé Pack : une amélioration de poste ou de process que tu as proposée.]*
-
-> **Modèle de réponse** : « J'ai constaté que 🧩 *[problème répété]*. Je l'ai mesuré : 🧩 *[chiffre avant]*. J'ai analysé la cause : 🧩 *[cause]*. J'ai proposé et testé 🧩 *[solution]* sur 🧩 *[petit périmètre]*. Résultat : 🧩 *[chiffre après]*. Ensuite je l'ai **documenté** pour que ça devienne le standard. »
-
-### Q2.73 - « Comment prouves-tu qu'une amélioration a un effet ? » ⭐⭐
-
-> **Réponse modèle** : « Je compare **avant / après** sur le **même périmètre et une période comparable**, avec un indicateur choisi **avant** de commencer (nombre d'incidents, temps de résolution, disponibilité, temps d'intervention). Je vérifie qu'aucun autre changement ne fausse la comparaison, et je suis le résultat **dans la durée** pour voir si le gain tient. Si je n'ai pas de chiffre, je le dis clairement et je mets en place un moyen de le mesurer. »
-
-⚠️ Évite les chiffres que tu ne peux pas justifier. Mieux vaut « environ », avec la méthode de calcul, qu'un chiffre précis inventé.
-
-### Q2.74 - « Comment réalises-tu des essais et des tests sur des équipements utilisateur ? » ⭐⭐
-
-*(Lien avec ta mission : remplacement des Honeywell 1900 par des 1960 ; scanners RS5100 ; TC640 → TC655.)*
-
-> **Réponse modèle** : « Je définis d'abord un **plan de test** : l'objectif, les équipements, les **scénarios** à vérifier et les **critères de réussite**. Pour un nouveau modèle de scanner, par exemple : lecture des **différents types de codes** utilisés sur le site, **codes abîmés ou mal imprimés**, vitesse de lecture, ergonomie, compatibilité avec l'**application** et les **câbles**. Je teste d'abord en **laboratoire**, puis sur **1 ou 2 stations pilotes** pendant un poste réel avec les opérateurs, je note les résultats et leur retour, et je décide **go / no-go**. Je garde une **solution de repli** (l'ancien modèle) pendant les essais. »

@@ -1,12 +1,9 @@
-
 ## Sommaire
 
 - [3.1 Comment utiliser cette partie](#31-comment-utiliser-cette-partie)
 - [3.2 Glossaire de tes termes (à pouvoir expliquer en une phrase)](#32-glossaire-de-tes-termes-à-pouvoir-expliquer-en-une-phrase)
 - [3.3 Les 8 relances à préparer pour CHAQUE mission](#33-les-8-relances-à-préparer-pour-chaque-mission)
 - [3.4 Tes fiches STAR](#34-tes-fiches-star)
-- [3.5 Autres missions que tu as citées (fiches à remplir)](#35-autres-missions-que-tu-as-citées-fiches-à-remplir)
-- [3.6 Tableau de synthèse (à relire la veille)](#36-tableau-de-synthèse-à-relire-la-veille)
 
 ## 3.1 Comment utiliser cette partie
 
@@ -257,42 +254,3 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 - « Pourquoi redémarrer les **thin clients** ? » → *Probablement pour qu'ils obtiennent une nouvelle adresse et rechargent leur configuration sur le nouveau réseau.* 🧩 *[confirme avec ce que tu as observé]*
 - « Un poste n'a plus de réseau après la migration : que fais-tu ? » → *Ping en échelle (Q2.15), vérifier l'adresse (169.254 = pas de DHCP, Q2.19), vérifier le VLAN du port (Q2.21), câble et port.*
 - « Plan de retour arrière ? » → Q2.68 · « Comment as-tu communiqué ? » → *Message court : quoi, quand, impact attendu, qui contacter.*
-
-### M12 - Ton parcours : du poste Pack au support IT
-
-**Questions probables** : « Pourquoi veux-tu passer de l'opérationnel à l'IT ? » · « Comment es-tu arrivé aux missions IT ? » · « Qu'est-ce que ton expérience Pack t'apporte ? »
-**LP** : Learn and Be Curious · Bias for Action · Ownership
-
-> **Trame** : « J'ai commencé sur les process **Pack Single (1 et 2), PCNS (1 et 2) et P2R**, en environnement à forte cadence, où chaque panne de scanner ou d'imprimante pénalise directement la performance. J'ai appris à **diagnostiquer, dépanner au premier niveau et remonter** les incidents. 🧩 *[Comment les missions IT sont arrivées : tu t'es proposé ? on t'a sollicité ?]* Puis j'ai été associé à des projets comme **l'ouverture de XLI4** et **la migration SoC**… J'ai compris que **c'est ce que je veux faire**, et mon expérience terrain me donne un avantage : **je comprends l'impact d'une panne côté opérateur**. »
-
-**Ce que ton expérience Pack t'apporte (à citer)**
-- Tu connais **le client interne** (l'opérateur) parce que tu as été à sa place.
-- Tu comprends la **cadence** et le coût d'un arrêt de poste → tu **priorises** correctement.
-- Tu connais **les process, les stations, les équipements** et le vocabulaire des équipes.
-- Tu es crédible auprès des opérateurs → meilleure **collaboration** (« le visage de l'informatique »).
-
----
-
-## 3.5 Autres missions que tu as citées (fiches à remplir)
-
-Tu as mentionné **GSLP, Secure IT, Kindle Kayak, la refonte des COW** et **le remplacement d'un SSD sur l'IPC d'une station AR**. Je ne connais pas leur contenu et je n'invente rien : copie cette fiche vide et remplis-la **seulement** pour celles que tu peux défendre en détail.
-
-```text
-Mission              :
-Contexte (S)         :
-Ma tâche (T)         :
-Mes actions (A)      : (utilise « je »)
-Résultat chiffré (R) :
-Difficulté rencontrée:
-Ce que j'ai appris   :
-LP associés          :
-Questions techniques possibles + réponses :
-```
-
-## 3.6 Tableau de synthèse (à relire la veille)
-
-| # | Mission | Chiffre-clé | Compétence montrée | LP principaux |
-|---|---|---|---|---|
-| M10 | Ouverture XLI4 | **Avant Q4** · à temps | Déploiement, délai | Deliver Results, Bias for Action |
-| M11 | Migration SoC Phase 2 | VLAN Access, OPS | Réseau, changement, communication | Earn Trust, Dive Deep |
-| M12 | Parcours Pack → IT | - | Apprentissage, motivation | Learn and Be Curious |

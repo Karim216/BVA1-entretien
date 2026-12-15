@@ -4,23 +4,23 @@
 
 ## Sommaire
 
-- [Q1.1 - Explique-moi le modèle OSI ⭐⭐⭐](#q11---explique-moi-le-modèle-osi-)
-- [Q1.2 - Modèle TCP/IP, TCP vs UDP ⭐⭐⭐](#q12---modèle-tcpip-tcp-vs-udp-)
-- [Q1.3 - C'est quoi DHCP ? Comment ça marche (DORA) ? ⭐⭐⭐](#q13---cest-quoi-dhcp--comment-ça-marche-dora--)
-- [Q1.4 - C'est quoi DNS ? Comment ça marche ? ⭐⭐⭐](#q14---cest-quoi-dns--comment-ça-marche--)
-- [Q1.5 - Cite des ports courants (TCP ou UDP ?) ⭐⭐⭐](#q15---cite-des-ports-courants-tcp-ou-udp--)
-- [Q1.6 - Adressage IP, masque, passerelle, sous-réseaux ⭐⭐⭐ (le « TCP/IP stuff » rapporté)](#q16---adressage-ip-masque-passerelle-sous-réseaux--le--tcpip-stuff--rapporté)
-- [Q1.7 - C'est quoi un VLAN ? Quels avantages ? ⭐⭐⭐](#q17---cest-quoi-un-vlan--quels-avantages--)
-- [Q1.8 - C'est quoi le Spanning Tree (STP) ? ⭐⭐](#q18---cest-quoi-le-spanning-tree-stp--)
-- [Q1.9 - Routage : statique, dynamique, OSPF / RIP / BGP ⭐](#q19---routage--statique-dynamique-ospf--rip--bgp-)
-- [Q1.10 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? » ⭐⭐⭐](#q110----un-utilisateur-ne-peut-pas-se-connecter--comment-tu-identifies-le-problème---)
-- [Q1.11 - Active Directory et GPO : c'est quoi ? ⭐⭐](#q111---active-directory-et-gpo--cest-quoi--)
-- [Q1.12 - Linux : quelques commandes de base ⭐⭐](#q112---linux--quelques-commandes-de-base-)
-- [Q1.13 - Excel : quel est ton niveau ? ⭐⭐](#q113---excel--quel-est-ton-niveau--)
-- [Q1.14 - SQL : les commandes de base ⭐⭐](#q114---sql--les-commandes-de-base-)
-- [Q1.15 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? » ⭐⭐](#q115----que-se-passe-t-il-quand-je-tape-amazonfr-dans-mon-navigateur---)
+- [Q1.1 - Explique-moi le modèle OSI](#q11---explique-moi-le-modèle-osi-)
+- [Q1.2 - Modèle TCP/IP, TCP vs UDP](#q12---modèle-tcpip-tcp-vs-udp-)
+- [Q1.3 - C'est quoi DHCP ? Comment ça marche (DORA) ?](#q13---cest-quoi-dhcp--comment-ça-marche-dora--)
+- [Q1.4 - C'est quoi DNS ? Comment ça marche ?](#q14---cest-quoi-dns--comment-ça-marche--)
+- [Q1.5 - Cite des ports courants (TCP ou UDP ?)](#q15---cite-des-ports-courants-tcp-ou-udp--)
+- [Q1.6 - Adressage IP, masque, passerelle, sous-réseaux (le « TCP/IP stuff » rapporté)](#q16---adressage-ip-masque-passerelle-sous-réseaux--le--tcpip-stuff--rapporté)
+- [Q1.7 - C'est quoi un VLAN ? Quels avantages ?](#q17---cest-quoi-un-vlan--quels-avantages--)
+- [Q1.8 - C'est quoi le Spanning Tree (STP) ?](#q18---cest-quoi-le-spanning-tree-stp--)
+- [Q1.9 - Routage : statique, dynamique, OSPF / RIP / BGP](#q19---routage--statique-dynamique-ospf--rip--bgp-)
+- [Q1.10 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »](#q110----un-utilisateur-ne-peut-pas-se-connecter--comment-tu-identifies-le-problème---)
+- [Q1.11 - Active Directory et GPO : c'est quoi ?](#q111---active-directory-et-gpo--cest-quoi--)
+- [Q1.12 - Linux : quelques commandes de base](#q112---linux--quelques-commandes-de-base-)
+- [Q1.13 - Excel : quel est ton niveau ?](#q113---excel--quel-est-ton-niveau--)
+- [Q1.14 - SQL : les commandes de base](#q114---sql--les-commandes-de-base-)
+- [Q1.15 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »](#q115----que-se-passe-t-il-quand-je-tape-amazonfr-dans-mon-navigateur---)
 
-## Q1.1 - Explique-moi le modèle OSI ⭐⭐⭐
+## Q1.1 - Explique-moi le modèle OSI
 
 > **Réponse modèle** : « Le modèle OSI décrit en 7 couches comment les données circulent d'une application à une autre à travers un réseau. De haut en bas : **7 Application** (HTTP, DNS, SMTP…), **6 Présentation** (format, chiffrement, compression), **5 Session** (ouverture et maintien du dialogue), **4 Transport** (TCP/UDP, ports, fiabilité), **3 Réseau** (adresses IP, routage), **2 Liaison de données** (adresses MAC, trames, switchs, VLAN) et **1 Physique** (câbles, signaux, prises). Chaque couche encapsule les données de la couche du dessus. Pour moi, il sert surtout à **dépanner** : je pars du bas. Le câble est-il branché et le voyant allumé (couche 1) ? Le port est-il dans le bon VLAN (couche 2) ? IP, masque et passerelle sont-ils corrects (couche 3) ? Le port n'est-il pas bloqué (couche 4) ? L'application répond-elle (couche 7) ? »
 
@@ -53,7 +53,7 @@
 
 ---
 
-## Q1.2 - Modèle TCP/IP, TCP vs UDP ⭐⭐⭐
+## Q1.2 - Modèle TCP/IP, TCP vs UDP
 
 > **Réponse modèle** : « Le modèle TCP/IP est la version pratique du modèle OSI, en 4 couches : **Accès réseau** (OSI 1–2), **Internet** (IP, OSI 3), **Transport** (TCP/UDP, OSI 4) et **Application** (OSI 5–7). Au niveau transport, **TCP** est orienté connexion et fiable : il établit la connexion par une poignée de main en 3 temps - SYN, SYN-ACK, ACK —, accuse réception, retransmet ce qui est perdu et remet les données dans l'ordre. On l'utilise pour le web, SSH, les mails, RDP. **UDP** est sans connexion et sans garantie, mais plus léger et plus rapide : DNS (requêtes classiques), DHCP, NTP, SNMP, voix/vidéo. Donc : fiabilité → TCP ; rapidité et faible latence → UDP. »
 
@@ -68,7 +68,7 @@
 
 ---
 
-## Q1.3 - C'est quoi DHCP ? Comment ça marche (DORA) ? ⭐⭐⭐
+## Q1.3 - C'est quoi DHCP ? Comment ça marche (DORA) ?
 
 > **Réponse modèle** : « DHCP (Dynamic Host Configuration Protocol) attribue automatiquement la configuration IP aux équipements : adresse IP, masque, passerelle par défaut, serveurs DNS, et une durée de bail. Il fonctionne en UDP, ports **67 côté serveur et 68 côté client**. Le processus s'appelle **DORA** : 1) **Discover** - le client, qui n'a pas d'IP, diffuse en broadcast « y a-t-il un serveur DHCP ? » ; 2) **Offer** - un serveur propose une adresse et des paramètres ; 3) **Request** - le client demande officiellement cette offre, toujours en broadcast ; 4) **Acknowledge** - le serveur confirme le bail et le client configure son interface. Le bail est renouvelé automatiquement à environ 50 % de sa durée. Si le serveur est dans un autre sous-réseau ou VLAN, un **relais DHCP** (`ip helper-address` sur le routeur / switch L3) transmet la requête, car le broadcast ne traverse pas les routeurs. »
 
@@ -90,7 +90,7 @@
 
 ---
 
-## Q1.4 - C'est quoi DNS ? Comment ça marche ? ⭐⭐⭐
+## Q1.4 - C'est quoi DNS ? Comment ça marche ?
 
 > **Réponse modèle** : « Le DNS est l'annuaire du réseau : il traduit un nom (www.amazon.fr) en adresse IP. Quand un poste a besoin d'un nom, il regarde d'abord son cache local et le fichier hosts, sinon il interroge son **serveur DNS** (fourni par le DHCP). Si ce serveur ne connaît pas la réponse, il interroge de proche en proche les **serveurs racine**, puis ceux du **TLD** (.fr), puis le **serveur faisant autorité** pour le domaine, et met la réponse en cache pendant la durée du **TTL**. Le DNS utilise le port **53**, en **UDP** pour les requêtes classiques et en **TCP** pour les réponses volumineuses et les transferts de zone. En entreprise, il est aussi essentiel pour **Active Directory** : les postes localisent les contrôleurs de domaine grâce à des enregistrements DNS. Si un poste joint une IP mais pas un nom, je pense tout de suite au DNS. »
 
@@ -113,7 +113,7 @@
 
 ---
 
-## Q1.5 - Cite des ports courants (TCP ou UDP ?) ⭐⭐⭐
+## Q1.5 - Cite des ports courants (TCP ou UDP ?)
 
 > **Réponse modèle** : « Un port identifie un service sur une machine, de 0 à 65535 : 0–1023 sont les ports « well-known », 1024–49151 les ports enregistrés, au-delà ce sont des ports dynamiques/éphémères. Les plus courants : **80** HTTP et **443** HTTPS (TCP), **22** SSH (TCP), **53** DNS (UDP et TCP), **67/68** DHCP (UDP), **25** SMTP (TCP), **3389** RDP (TCP), **445** SMB / partages Windows (TCP), **389** LDAP et **636** LDAPS, **123** NTP (UDP), **161** SNMP (UDP). Pour tester un port : `Test-NetConnection serveur -Port 443` ; pour voir ce qui écoute sur ma machine : `netstat -ano`. »
 
@@ -148,7 +148,7 @@
 
 ---
 
-## Q1.6 - Adressage IP, masque, passerelle, sous-réseaux ⭐⭐⭐ *(le « TCP/IP stuff » rapporté)*
+## Q1.6 - Adressage IP, masque, passerelle, sous-réseaux *(le « TCP/IP stuff » rapporté)*
 
 > **Réponse modèle** : « Une adresse IPv4 fait 32 bits, écrite en 4 octets (192.168.1.25). Le **masque de sous-réseau** (255.255.255.0, ou /24) indique quelle partie est le réseau et quelle partie est l'hôte. Quand un poste veut joindre une adresse, il la compare avec son masque : si elle est dans le même réseau, il l'envoie directement (via ARP pour trouver la MAC) ; sinon il l'envoie à la **passerelle par défaut**, c'est-à-dire le routeur qui mène aux autres réseaux. Les plages **privées** (RFC 1918) sont 10.0.0.0/8, 172.16.0.0/12 et 192.168.0.0/16 : elles ne sont pas routées sur Internet, il faut du NAT. »
 
@@ -177,7 +177,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.7 - C'est quoi un VLAN ? Quels avantages ? ⭐⭐⭐
+## Q1.7 - C'est quoi un VLAN ? Quels avantages ?
 
 > **Réponse modèle** : « Un VLAN est un réseau local virtuel : il permet de découper logiquement un même réseau physique en plusieurs réseaux de niveau 2 indépendants, chacun avec son propre domaine de broadcast. Les avantages : la **sécurité** (j'isole par exemple les équipements de production, les imprimantes et le Wi-Fi invité), la **performance** (moins de broadcast), la **flexibilité** (je regroupe les équipements par fonction plutôt que par emplacement physique) et une **administration** plus simple. Concrètement, sur un switch, un port **access** appartient à un seul VLAN - c'est ce qu'on utilise pour un poste, une imprimante ou un scanner - alors qu'un port **trunk** transporte plusieurs VLAN entre switchs ou vers un routeur, en ajoutant un tag **802.1Q** à la trame (VLAN ID de 1 à 4094). Pour que deux VLAN communiquent, il faut du **routage inter-VLAN** (routeur ou switch L3). Pendant la migration SoC Phase 2, j'ai participé à l'activation de ports en VLAN Access : un port dans le mauvais VLAN, c'est un équipement qui n'obtient pas d'IP ou qui n'accède pas aux bonnes ressources. »
 
@@ -193,7 +193,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.8 - C'est quoi le Spanning Tree (STP) ? ⭐⭐
+## Q1.8 - C'est quoi le Spanning Tree (STP) ?
 
 > **Réponse modèle** : « Le Spanning Tree Protocol (802.1D) évite les **boucles** dans un réseau de switchs qui ont des liens redondants. Une trame Ethernet n'a pas de durée de vie (pas de TTL) : sans STP, une boucle crée une **tempête de broadcast** qui sature le réseau et peut le paralyser. Les switchs échangent des **BPDU**, élisent un **root bridge** (celui qui a le plus petit Bridge ID : priorité + adresse MAC), calculent le meilleur chemin vers lui et **bloquent** logiquement les liens redondants. Si un lien tombe, un port bloqué repasse en forwarding. **RSTP (802.1w)** converge beaucoup plus vite. Sur le terrain, on active **PortFast** sur les ports d'accès (postes, imprimantes) et **BPDU Guard** pour couper un port si quelqu'un branche un switch non autorisé. Cas typique : quelqu'un relie deux prises avec un petit switch ou un câble → boucle → toutes les stations de la zone perdent le réseau. »
 
@@ -201,7 +201,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.9 - Routage : statique, dynamique, OSPF / RIP / BGP ⭐
+## Q1.9 - Routage : statique, dynamique, OSPF / RIP / BGP
 
 > **Réponse modèle** : « Un routeur choisit le chemin des paquets IP d'après sa **table de routage**. Le routage peut être **statique** (routes saisies à la main : simple, adapté aux petits réseaux) ou **dynamique** (les routeurs échangent leurs informations avec un protocole). **RIP** est à vecteur de distance, il compte les sauts (15 maximum) ; **OSPF** est à état de liens, il calcule le meilleur chemin selon un coût (lié à la bande passante) et s'organise en zones - c'est le protocole interne le plus répandu en entreprise ; **BGP** relie des systèmes autonomes entre eux et fait fonctionner Internet. Je ne configure pas de routage au quotidien, mais je sais le lire : `route print` sur Windows, `tracert` pour suivre le chemin, et je sais dire si un problème vient de la passerelle ou d'un routage en amont. »
 
@@ -215,7 +215,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.10 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? » ⭐⭐⭐
+## Q1.10 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »
 
 *(Question rapportée explicitement dans des témoignages « IT Support Technician ».)*
 
@@ -235,7 +235,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.11 - Active Directory et GPO : c'est quoi ? ⭐⭐
+## Q1.11 - Active Directory et GPO : c'est quoi ?
 
 > **Réponse modèle** : « Active Directory est l'annuaire centralisé de Microsoft : il stocke les **objets** (utilisateurs, ordinateurs, groupes, imprimantes) et gère l'**authentification** (Kerberos / NTLM) et l'**autorisation**. Il s'organise en **forêt > domaines > unités d'organisation (OU)**, il est hébergé par des **contrôleurs de domaine** qui se répliquent entre eux, et il s'appuie sur le **DNS**. Les **GPO** (stratégies de groupe) appliquent des paramètres de façon centralisée - sécurité, mots de passe, imprimantes, lecteurs réseau… Elles s'appliquent dans l'ordre **Local → Site → Domaine → OU** (LSDOU) : la dernière appliquée l'emporte, sauf si une stratégie est forcée (« Enforced »). Pour diagnostiquer l'application des GPO, on utilise `gpupdate /force` et `gpresult /r` (ou `gpresult /h rapport.html`). »
 
@@ -249,7 +249,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.12 - Linux : quelques commandes de base ⭐⭐
+## Q1.12 - Linux : quelques commandes de base
 
 *(Rapporté : « some Linux commands », surtout pour des postes d'ingénieur support ; reste honnête si tu es plus à l'aise sous Windows.)*
 
@@ -277,7 +277,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.13 - Excel : quel est ton niveau ? ⭐⭐
+## Q1.13 - Excel : quel est ton niveau ?
 
 *(Rapporté : « Excel capabilities ». ⚠️ Ne te surestime pas : on peut te demander de décrire une formule.)*
 
@@ -301,7 +301,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.14 - SQL : les commandes de base ⭐⭐
+## Q1.14 - SQL : les commandes de base
 
 *(Rapporté : « SQL commands ». **Atout pour toi** : ton parcours de développeur web - optimisation de requêtes SQL sous Doctrine ORM.)*
 
@@ -326,7 +326,7 @@ WHERE t.statut = 'Ouvert';
 
 ---
 
-## Q1.15 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? » ⭐⭐
+## Q1.15 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »
 
 *(Question classique de culture réseau, rapportée dans des témoignages pour un poste Amazon **plus avancé que le tien** (ingénieur support cloud) : à connaître dans les grandes lignes, pas dans les moindres détails.)*
 

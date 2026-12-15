@@ -201,21 +201,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.9 - Routage : statique, dynamique, OSPF / RIP / BGP
-
-> **Réponse modèle** : « Un routeur choisit le chemin des paquets IP d'après sa **table de routage**. Le routage peut être **statique** (routes saisies à la main : simple, adapté aux petits réseaux) ou **dynamique** (les routeurs échangent leurs informations avec un protocole). **RIP** est à vecteur de distance, il compte les sauts (15 maximum) ; **OSPF** est à état de liens, il calcule le meilleur chemin selon un coût (lié à la bande passante) et s'organise en zones - c'est le protocole interne le plus répandu en entreprise ; **BGP** relie des systèmes autonomes entre eux et fait fonctionner Internet. Je ne configure pas de routage au quotidien, mais je sais le lire : `route print` sur Windows, `tracert` pour suivre le chemin, et je sais dire si un problème vient de la passerelle ou d'un routage en amont. »
-
-| Protocole | Type | Métrique | À retenir |
-|---|---|---|---|
-| **RIP** | Vecteur de distance | Nombre de sauts (max 15) | Simple, lent à converger, UDP 520 |
-| **OSPF** | État de liens | Coût (bande passante) | Zones (zone 0 = backbone), converge vite, standard en entreprise |
-| **BGP** | Vecteur de chemins | Politiques / attributs | Entre systèmes autonomes (Internet), TCP 179 |
-
-⚠️ Reste honnête sur ton niveau : si tu n'as jamais configuré de routage, dis-le et montre que tu comprends les principes (c'est suffisant pour un poste de technicien).
-
----
-
-## Q1.10 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »
+## Q1.9 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »
 
 *(Question rapportée explicitement dans des témoignages « IT Support Technician ».)*
 
@@ -235,21 +221,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.11 - Active Directory et GPO : c'est quoi ?
-
-> **Réponse modèle** : « Active Directory est l'annuaire centralisé de Microsoft : il stocke les **objets** (utilisateurs, ordinateurs, groupes, imprimantes) et gère l'**authentification** (Kerberos / NTLM) et l'**autorisation**. Il s'organise en **forêt > domaines > unités d'organisation (OU)**, il est hébergé par des **contrôleurs de domaine** qui se répliquent entre eux, et il s'appuie sur le **DNS**. Les **GPO** (stratégies de groupe) appliquent des paramètres de façon centralisée - sécurité, mots de passe, imprimantes, lecteurs réseau… Elles s'appliquent dans l'ordre **Local → Site → Domaine → OU** (LSDOU) : la dernière appliquée l'emporte, sauf si une stratégie est forcée (« Enforced »). Pour diagnostiquer l'application des GPO, on utilise `gpupdate /force` et `gpresult /r` (ou `gpresult /h rapport.html`). »
-
-🧩 *[À adapter : dis ce que tu fais réellement dans AD, par exemple vérifier un compte ou un groupe dans le cadre des droits qui te sont délégués. Si tu n'y touches pas, dis-le simplement et explique ce que tu sais.]*
-
-**À retenir**
-- Ports : **LDAP 389** (LDAPS 636), **Kerberos 88**, DNS 53, SMB 445.
-- **Authentification** = prouver qui on est · **Autorisation** = ce qu'on a le droit de faire.
-- Outils : *Utilisateurs et ordinateurs AD* (`dsa.msc`), *Gestion des stratégies de groupe* (`gpmc.msc`), PowerShell (module AD/RSAT) : `Get-ADUser -Identity jdupont -Properties LockedOut` · `Unlock-ADAccount -Identity jdupont` · `Get-ADGroupMember "NomGroupe"`.
-- **Bonus** : 5 rôles **FSMO** - Schema Master et Domain Naming Master (au niveau forêt) ; RID Master, PDC Emulator et Infrastructure Master (au niveau domaine).
-
----
-
-## Q1.12 - Linux : quelques commandes de base
+## Q1.10 - Linux : quelques commandes de base
 
 *(Rapporté : « some Linux commands », surtout pour des postes d'ingénieur support ; reste honnête si tu es plus à l'aise sous Windows.)*
 
@@ -277,7 +249,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.13 - Excel : quel est ton niveau ?
+## Q1.11 - Excel : quel est ton niveau ?
 
 *(Rapporté : « Excel capabilities ». ⚠️ Ne te surestime pas : on peut te demander de décrire une formule.)*
 
@@ -301,7 +273,7 @@ Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la pr
 
 ---
 
-## Q1.14 - SQL : les commandes de base
+## Q1.12 - SQL : les commandes de base
 
 *(Rapporté : « SQL commands ». **Atout pour toi** : ton parcours de développeur web - optimisation de requêtes SQL sous Doctrine ORM.)*
 
@@ -326,7 +298,7 @@ WHERE t.statut = 'Ouvert';
 
 ---
 
-## Q1.15 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »
+## Q1.13 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »
 
 *(Question classique de culture réseau, rapportée dans des témoignages pour un poste Amazon **plus avancé que le tien** (ingénieur support cloud) : à connaître dans les grandes lignes, pas dans les moindres détails.)*
 

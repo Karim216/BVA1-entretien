@@ -119,25 +119,12 @@
 |---|---|---|
 | 20 / 21 | TCP | FTP (données / contrôle) |
 | 22 | TCP | SSH / SFTP |
-| 23 | TCP | Telnet (non chiffré ⚠️) |
 | 25 | TCP | SMTP |
 | 53 | UDP + TCP | DNS |
 | 67 / 68 | UDP | DHCP (serveur / client) |
-| 69 | UDP | TFTP (démarrage réseau PXE, firmwares) |
 | 80 | TCP | HTTP |
-| 88 | TCP / UDP | Kerberos |
-| 110 / 143 | TCP | POP3 / IMAP |
-| 123 | UDP | NTP (synchronisation de l'heure) |
-| 135 | TCP | RPC Windows |
-| 137–139 | UDP / TCP | NetBIOS |
-| 161 / 162 | UDP | SNMP / traps SNMP |
-| 389 / 636 | TCP (389 aussi UDP) | LDAP / LDAPS |
 | 443 | TCP | HTTPS |
-| 445 | TCP | SMB |
-| 514 | UDP | Syslog |
 | 587 | TCP | SMTP (soumission) |
-| 3389 | TCP | RDP (Bureau à distance) |
-| 5985 / 5986 | TCP | WinRM / PowerShell remoting (HTTP / HTTPS) |
 | 9100 | TCP | Impression réseau brute (RAW/JetDirect), utilisée par de nombreuses imprimantes d'étiquettes (ex. Zebra) |
 
 **Tester un port** : `Test-NetConnection srv -Port 443` (PowerShell) · `telnet srv 443` (si le client Telnet est installé) · `nc -zv srv 443` (Linux) · `netstat -ano | findstr :443` (qui écoute localement, avec le PID).

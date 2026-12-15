@@ -12,9 +12,9 @@
 
 **Structure (60 à 90 secondes)** : **Présent** (qui tu es, ce que tu fais) → **Passé** (le parcours qui te mène ici, avec 3 chiffres) → **Futur** (pourquoi ce poste).
 
-> « Je m'appelle 🧩 *[prénom]*. Depuis 🧩 *[date de début]*, je travaille sur **BVA1** en logistique Outbound, formé aux process **Pack Single 1 et 2, PCNS 1 et 2 et P2R**, dans un environnement à forte cadence.
-> Sur le terrain, j'ai pris en charge la **maintenance de premier niveau** et le diagnostic des incidents (scanners, imprimantes, équipements). Cela m'a conduit à des missions IT : **+250 incidents traités**, **250 scanners Honeywell remplacés**, **72 stations recâblées**, la participation à l'**ouverture de XLI4** dans les délais, la **migration SoC**, et un **script PowerShell** pour synchroniser des mises à jour firmware. 🧩 *[J'ai aussi un parcours en développement web (alternance) : SQL, API, GitLab.]*
-> Aujourd'hui, je veux mettre **mon expérience du terrain et mes compétences techniques** au service de l'équipe IT de mon site : je connais les équipements, les process et les équipes, et je suis prêt à monter en compétences sur les systèmes et le réseau. »
+> « Je m'appelle Karim. Depuis 16 février 2026, je travaille sur **BVA1** en tant que warehouse associate en Outbound Process, j'ai été formé au **Pack Single 1 et 2, PCNS 1 et 2 et P2R**, dans un environnement à forte cadence.
+> Sur le terrain, j'ai régulièrement pris en charge les **maintenances de premier niveau** et le diagnostic des incidents (scanners, imprimantes, équipements). Cela m'a donc conduit à la missions IT Helper où j'ai : **traité plus 350 tickets**, **Finalisé le projet lifecycle qui consistait à remplacer 100% des scanner zerbra 1900 par des nouveaux models zebra 1960**, **recablé 100% soit 72 stations au pack single**, participé à l'**ouverture de XLI4** dans les délais, à la **migration SoC**. J'ai aussi un parcours en développement web avec plus deux années d'alternance effectués chez ERGOSUL à Paris où j'ai travaillé sur la refonte complète d'une app de gestion de projet et développement + mise en production d'une app de gestion de risque en entreprise*
+> Aujourd'hui, je veux mettre **mon expérience du terrain et mes compétences techniques** au service de l'équipe IT Amazon Logistique : je connais les équipements, les process et les équipes, et je suis prêt à monter en compétences sur les systèmes et le réseau. »
 
 ⚠️ Reste factuel : n'ajoute pas de chiffre que tu ne peux pas défendre. Chaque élément du pitch peut devenir une question de relance.
 
@@ -22,7 +22,7 @@
 
 ### Q5.2 - « Pourquoi ce poste ? »
 
-> « Parce que **c'est ce que je fais déjà avec le plus de plaisir** : résoudre des problèmes concrets et voir **l'effet immédiat** sur la production. L'offre décrit l'installation et la maintenance du matériel, la gestion du parc et des stocks, la liaison avec les fournisseurs, la **maintenance préventive**, et la contribution aux projets : **j'ai déjà pratiqué une grande partie de ces missions** (remplacement de 250 scanners, recâblage de 72 stations, sondes dans 26 IDF, ouverture de XLI4). Je veux le faire **à plein temps**, avec la responsabilité qui va avec, et **progresser en réseau et en systèmes**. »
+> « Parce que **c'est ce que je fais déjà avec le plus de plaisir** : résoudre des problèmes concrets et voir **l'effet immédiat** sur la prod. L'offre décrit l'installation et la maintenance du matériel, la gestion du parc et des stocks, la liaison avec les fournisseurs, la **maintenance préventive**, et la contribution aux projets : **j'ai déjà pratiqué une grande partie de ces missions** (remplacement de 250 scanners, recâblage de 72 stations, clening des 26 IDF, ouverture de XLI4). Je veux le faire **à plein temps**, avec la responsabilité qui va avec, et **progresser en réseau et en systèmes**. »
 
 🧩 *[Reformule avec ta vraie motivation ; garde les faits de l'offre et tes réalisations réelles.]*
 
@@ -32,13 +32,13 @@
 
 ### Q5.4 - « Où te vois-tu dans 3 à 5 ans ? »
 
-> « Je me vois **référent technique** sur mon site : autonome en diagnostic réseau et systèmes, capable de **mener des projets** de déploiement et d'**automatiser** les tâches répétitives. Pour cela, je prévois 🧩 *[par exemple une certification réseau comme CompTIA Network+ ou CCNA, et une pratique régulière de PowerShell]*. Ensuite, évoluer vers 🧩 *[un rôle plus senior ou plus projet dans l'IT]*. »
+> « Je me vois **référent technique** sur mon site : autonome en diagnostic réseau et systèmes, capable de **mener des projets** de déploiement et d'**automatiser** les tâches répétitives. Pour cela, je prévois passer une certification en réseaux comme le CCNA, mais également pratiquer régulièrement PowerShell et python aussi si possible. Ensuite, évoluer vers rôle plus senior. »
 
 ⚠️ Choisis un objectif **crédible et lié au poste** ; l'interviewer vérifie ton **engagement**.
 
 ### Q5.5 - « Qu'est-ce qui fait un bon technicien IT ? »
 
-> « **Orienté client** (l'opérateur doit repartir vite), **méthodique** (je ne devine pas, je teste), **calme sous pression**, **clair** dans la communication, **rigoureux** sur la documentation et l'inventaire, et **proactif** : je ne me contente pas de réparer, je cherche à **éviter** la panne suivante. »
+> « **Orienté client** (customer obsession : l'opérateur doit repartir vite et satisfait), **méthodique** (je ne devine pas, je teste), **calme sous pression**, **clair** dans la communication, **rigoureux** sur la documentation et l'inventaire, et **proactif** : je ne me contente pas de réparer, je cherche à **éviter** la panne suivante. »
 
 ## 5.3 Les 16 Leadership Principles et tes missions
 

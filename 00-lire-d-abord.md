@@ -11,7 +11,7 @@
 ## 0.1 Mode d'emploi
 
 - Chaque question a une **réponse modèle** (en citation) formulée comme tu pourrais la dire à l'oral : **30 à 90 secondes**. Ne l'apprends pas par cœur : comprends la logique, puis reformule avec tes mots.
-- **Priorité** : ⭐⭐⭐ = à maîtriser absolument · ⭐⭐ = probable · ⭐ = bonus si tu as le temps. (C'est mon estimation à partir de l'offre et des témoignages trouvés, pas une statistique officielle.)
+- **Priorité** : à maîtriser absolument · probable · bonus si tu as le temps. (C'est mon estimation à partir de l'offre et des témoignages trouvés, pas une statistique officielle.)
 - 🧩 **[À COMPLÉTER]** = un chiffre ou un détail personnel que je ne connais pas : mets le vrai ou supprime la phrase. **N'invente jamais** : les interviewers Amazon creusent chaque réponse (« Dive Deep »).
 - ⚠️ = piège ou point d'honnêteté.
 - Les réponses sont à la **première personne (« je »)** : Amazon veut savoir ce que *toi* tu as fait.

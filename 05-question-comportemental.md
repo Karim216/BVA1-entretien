@@ -2,13 +2,13 @@
 
 ## Sommaire
 
-- [5.1 Ton pitch : « Parle-moi de toi » ⭐⭐⭐ (Q5.1)](#51-ton-pitch---parle-moi-de-toi---q51)
+- [5.1 Ton pitch : « Parle-moi de toi » (Q5.1)](#51-ton-pitch---parle-moi-de-toi---q51)
 - [5.2 Motivation](#52-motivation)
 - [5.3 Les 16 Leadership Principles et tes missions](#53-les-16-leadership-principles-et-tes-missions)
 - [5.4 Questions comportementales classiques (trames, sans histoire inventée)](#54-questions-comportementales-classiques-trames-sans-histoire-inventée)
 - [5.5 Anglais : vocabulaire et phrases clés](#55-anglais--vocabulaire-et-phrases-clés)
 
-## 5.1 Ton pitch : « Parle-moi de toi » ⭐⭐⭐ (Q5.1)
+## 5.1 Ton pitch : « Parle-moi de toi » (Q5.1)
 
 **Structure (60 à 90 secondes)** : **Présent** (qui tu es, ce que tu fais) → **Passé** (le parcours qui te mène ici, avec 3 chiffres) → **Futur** (pourquoi ce poste).
 
@@ -20,23 +20,23 @@
 
 ## 5.2 Motivation
 
-### Q5.2 - « Pourquoi ce poste ? » ⭐⭐⭐
+### Q5.2 - « Pourquoi ce poste ? »
 
 > « Parce que **c'est ce que je fais déjà avec le plus de plaisir** : résoudre des problèmes concrets et voir **l'effet immédiat** sur la production. L'offre décrit l'installation et la maintenance du matériel, la gestion du parc et des stocks, la liaison avec les fournisseurs, la **maintenance préventive**, et la contribution aux projets : **j'ai déjà pratiqué une grande partie de ces missions** (remplacement de 250 scanners, recâblage de 72 stations, sondes dans 26 IDF, ouverture de XLI4). Je veux le faire **à plein temps**, avec la responsabilité qui va avec, et **progresser en réseau et en systèmes**. »
 
 🧩 *[Reformule avec ta vraie motivation ; garde les faits de l'offre et tes réalisations réelles.]*
 
-### Q5.3 - « Pourquoi Amazon, et pourquoi rester chez Amazon ? » ⭐⭐
+### Q5.3 - « Pourquoi Amazon, et pourquoi rester chez Amazon ? »
 
 > 🧩 Une réponse **sincère** avec 2 raisons précises. Pistes : l'**échelle et la cadence** (un incident a un impact immédiat), la **culture d'ownership** (« on te confie un problème, tu le portes jusqu'au bout »), la **mobilité interne** que tu vis déjà, les **projets** sur les sites. Évite « pour le salaire » et les formules vagues.
 
-### Q5.4 - « Où te vois-tu dans 3 à 5 ans ? » ⭐⭐
+### Q5.4 - « Où te vois-tu dans 3 à 5 ans ? »
 
 > « Je me vois **référent technique** sur mon site : autonome en diagnostic réseau et systèmes, capable de **mener des projets** de déploiement et d'**automatiser** les tâches répétitives. Pour cela, je prévois 🧩 *[par exemple une certification réseau comme CompTIA Network+ ou CCNA, et une pratique régulière de PowerShell]*. Ensuite, évoluer vers 🧩 *[un rôle plus senior ou plus projet dans l'IT]*. »
 
 ⚠️ Choisis un objectif **crédible et lié au poste** ; l'interviewer vérifie ton **engagement**.
 
-### Q5.5 - « Qu'est-ce qui fait un bon technicien IT ? » ⭐⭐
+### Q5.5 - « Qu'est-ce qui fait un bon technicien IT ? »
 
 > « **Orienté client** (l'opérateur doit repartir vite), **méthodique** (je ne devine pas, je teste), **calme sous pression**, **clair** dans la communication, **rigoureux** sur la documentation et l'inventaire, et **proactif** : je ne me contente pas de réparer, je cherche à **éviter** la panne suivante. »
 
@@ -57,51 +57,51 @@
 
 > Pour chaque question : **choisis une vraie histoire** (tes missions M1–M9) et applique **STAR**. Je ne fournis que la **trame** ; les faits sont les tiens.
 
-### Q5.6 - « Un utilisateur est énervé ou agressif » ⭐⭐⭐ *(Customer Obsession, Earn Trust)*
+### Q5.6 - « Un utilisateur est énervé ou agressif » *(Customer Obsession, Earn Trust)*
 
 **Trame** : 1. **Écouter** sans interrompre → 2. **Reconnaître l'impact** (« je comprends que ça vous bloque ») → 3. **Qualifier** le problème → 4. **Agir** et donner un **délai réaliste** → 5. **Tenir parole** et faire le suivi. S'il y a des **insultes**, je reste poli, je pose une limite et j'**escalade** à mon manager. **Histoire possible** : un incident en période de pic où l'opérateur était sous pression (M1). 🧩
 
-### Q5.7 - « Tu as corrigé quelque chose qui n'était pas ta responsabilité » ⭐⭐⭐ *(Ownership)*
+### Q5.7 - « Tu as corrigé quelque chose qui n'était pas ta responsabilité » *(Ownership)*
 
 **Trame** : j'ai **remarqué** un problème (câble abîmé, équipement non étiqueté, procédure incomplète) → je n'ai pas dit « ce n'est pas mon rôle » → je l'ai **corrigé** ou **transmis au bon responsable avec un compte rendu précis** → j'ai **vérifié** et **suivi**. **Histoire possible** : M3, M7. 🧩
 
-### Q5.8 - « Plusieurs priorités en même temps » ⭐⭐⭐ *(Deliver Results, Bias for Action)*
+### Q5.8 - « Plusieurs priorités en même temps » *(Deliver Results, Bias for Action)*
 
 **Trame** : **sécurité d'abord** → **impact × urgence** (Q2.56) → **communiquer** avec les personnes qui attendent → **demander de l'aide** si tout est critique → **tout noter** dans les tickets. **Histoire possible** : un incident traité pendant un déploiement (M4). 🧩
 
-### Q5.9 - « Un délai très serré » ⭐⭐⭐ *(Deliver Results)*
+### Q5.9 - « Un délai très serré » *(Deliver Results)*
 
 **Trame** : définir le **chemin critique** → **prioriser** (ce qui bloque l'ouverture d'abord) → **demander de l'aide tôt** → **signaler les risques** avant qu'ils ne deviennent des retards → **livrer** et vérifier. **Histoire** : **ouverture de XLI4 avant Q4** (M4).
 
-### Q5.10 - « Un désaccord avec un manager ou un collègue » ⭐⭐ *(Have Backbone; Disagree and Commit)*
+### Q5.10 - « Un désaccord avec un manager ou un collègue » *(Have Backbone; Disagree and Commit)*
 
 **Trame** : j'expose mon point de vue **avec des faits**, j'**écoute**, je propose une **alternative** ; si la décision est prise autrement, je **m'engage pleinement** (*disagree and commit*) et je **fais le point sur le résultat** ensuite. **Histoire** : 🧩 *[une vraie ; ne pas en inventer]*. Évite l'histoire « j'avais raison, il avait tort ».
 
-### Q5.11 - « Tu as dû apprendre vite un nouvel outil ou une nouvelle technologie » ⭐⭐⭐ *(Learn and Be Curious)*
+### Q5.11 - « Tu as dû apprendre vite un nouvel outil ou une nouvelle technologie » *(Learn and Be Curious)*
 
 **Trame** : j'ai **cherché la documentation officielle** → **testé sur un seul appareil** → **fait un petit lot** → **demandé conseil** à quelqu'un d'expérimenté → **noté** ce que j'ai appris → **appliqué à grande échelle**. **Histoires** : **Fully Kiosk / Remote Admin** (M5), **PowerShell** (M2).
 
-### Q5.12 - « Une amélioration de processus que tu as menée » ⭐⭐⭐ *(Invent and Simplify)*
+### Q5.12 - « Une amélioration de processus que tu as menée » *(Invent and Simplify)*
 
 **Trame** : voir **Q2.72** (constat → mesure → analyse → test → résultat → standardisation). **Histoires** : script PowerShell (M2), sondes de température (M7).
 
-### Q5.13 - « Un moment où tu es allé au-delà de ce qu'on attendait » ⭐⭐ *(Ownership, Deliver Results)*
+### Q5.13 - « Un moment où tu es allé au-delà de ce qu'on attendait » *(Ownership, Deliver Results)*
 
 **Idée** : lors de la mise à jour des 116 écrans (M8), tu ne t'es pas limité au firmware : tu as aussi **remplacé 4 écrans HS et les câbles défectueux**, et **vérifié 100 %** des postes. 🧩 *[Ajoute ta propre intention : pourquoi tu es allé plus loin.]*
 
-### Q5.14 - « Une décision avec peu d'informations » ⭐⭐ *(Bias for Action, Are Right A Lot)*
+### Q5.14 - « Une décision avec peu d'informations » *(Bias for Action, Are Right A Lot)*
 
 **Trame** : j'évalue le **risque** et surtout la **réversibilité**. Si l'action est **réversible** (échanger un équipement, redémarrer un service), j'**agis vite** pour rétablir. Si elle est **difficile à annuler** (firmware, changement réseau), je **vérifie davantage** et je valide. **Histoire** : 🧩 *[un vrai exemple]*.
 
-### Q5.15 - « Une fois où tu as formé ou aidé un collègue » ⭐⭐ *(Hire and Develop the Best)*
+### Q5.15 - « Une fois où tu as formé ou aidé un collègue » *(Hire and Develop the Best)*
 
 **Trame** : j'ai **expliqué** 🧩 *[quoi]* à 🧩 *[qui]*, en **montrant puis en le laissant faire**, j'ai **documenté** la méthode. Résultat : 🧩 *[le collègue est devenu autonome]*. Si tu n'as pas d'histoire pour le support IT, utilise une **formation d'un nouvel arrivant sur un poste Pack**. Ne rien inventer.
 
-### Q5.16 - « Faire plus avec moins » ⭐ *(Frugality)*
+### Q5.16 - « Faire plus avec moins » *(Frugality)*
 
 **Trame** : j'ai **réparé ou réutilisé** (câble, rouleau, équipement testé) plutôt que remplacer, ou **optimisé le stock** (Q2.48–Q2.49). 🧩 *[Une vraie situation chiffrée si tu en as une.]*
 
-### Q5.17 - « Ta meilleure réalisation » ⭐⭐
+### Q5.17 - « Ta meilleure réalisation »
 
 Choisis la mission où tu as **le plus de détails et de chiffres** : probablement **M2** (250 scanners + script) ou **M4** (XLI4). Raconte-la en **STAR** avec une difficulté et une leçon.
 

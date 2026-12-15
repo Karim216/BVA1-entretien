@@ -183,7 +183,25 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : relie chaque action au besoin des opérations et distingue **prévention d'un risque** et **incident réellement évité**. Ne promets pas zéro interruption si tu ne peux pas le démontrer.
 
-### M8 - En anglais : gérer plusieurs demandes sous pression après la migration SoC
+### M8 - Demande d'aide pour un problème que tu n'as pas pu résoudre seul
+
+**Question** : « Racontez-moi une situation où quelqu'un est venu vous demander de l'aide pour un problème que vous n'avez pas réussi à résoudre vous-même. Comment avez-vous pris la situation en charge et assuré le suivi ? »
+
+**Leadership Principle principal : Ownership** — rester responsable du suivi même lorsqu'on ne peut pas résoudre le problème seul. **Aussi : Earn Trust** et **Learn and Be Curious**.
+
+**Réponse à préparer à l'oral**
+
+> **S** — « 🧩 *[Explique qui est venu te voir, quel était le problème et quel impact il avait sur son travail.]*
+>
+> **T** — Je devais comprendre le besoin, aider dans les limites de mes compétences et m'assurer que la personne ne soit pas laissée sans réponse.
+>
+> **A** — J'ai 🧩 *[questions posées et vérifications ou solutions tentées]*. Quand j'ai compris que je ne pouvais pas résoudre le problème seul, j'ai 🧩 *[personne ou équipe consultée, informations transmises et raison de l'escalade]*. J'ai tenu la personne informée en 🧩 *[communication réelle]* et j'ai assuré le suivi en 🧩 *[actions réellement effectuées]*.
+>
+> **R** — 🧩 *[Indique honnêtement si le problème a ensuite été résolu, par qui, ou s'il est resté en attente, et quel a été l'impact pour la personne.]* J'en ai retenu 🧩 *[ton apprentissage réel]*. »
+
+**Pour bien répondre** : montre que tu as d'abord essayé de comprendre et d'aider, puis que tu as demandé le bon soutien au bon moment. Insiste sur ce que tu as fait après l'escalade et sur le résultat réel ; ne laisse pas entendre que tu as résolu le problème si quelqu'un d'autre l'a fait.
+
+### M9 - En anglais : gérer plusieurs demandes sous pression après la migration SoC
 
 **Question** : “Tell me about a time when you had to handle several IT support requests at the same time under pressure. How did you decide what to tackle first?”
 
@@ -201,7 +219,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : explique ton **ordre réel** et ton critère : impact sur l'activité, nombre de personnes touchées ou urgence, selon ce que tu as effectivement évalué. Cinq COW peuvent suggérer un problème commun, mais ne dis pas que c'était la même cause ou que tu les as traités en premier sans le confirmer. 🧩 *[Prépare aussi ce que tu as fait si une demande ne pouvait pas attendre.]*
 
-### M9 - En anglais : résoudre un problème récurrent d'imprimante au PCNS 2
+### M10 - En anglais : résoudre un problème récurrent d'imprimante au PCNS 2
 
 **Question** : “Describe a situation where you noticed a recurring IT issue and put a long-term fix in place.”
 
@@ -219,7 +237,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : tu peux dire que le remplacement a **supprimé la récurrence observée**, mais ne prétends pas avoir identifié la pièce ou la cause exacte de la panne si tu ne l'as pas fait. Prépare 🧩 *[le symptôme d'impression, le nombre de retours et la façon dont tu as vérifié la nouvelle imprimante]*.
 
-### M10 - Ouverture de XLI4 avant Q4
+### M11 - Ouverture de XLI4 avant Q4
 
 **Ta ligne** : « Pour l'ouverture de XLI4 avant Q4, j'ai participé au déploiement des COWs, MC33, TC655, scanners RS5100, radios et imprimantes ZT/ZD, livrés à temps »
 **Questions probables** : « Parle-moi d'une fois où tu as travaillé sous une échéance serrée » · « Comment gères-tu un déploiement multi-équipements ? »
@@ -234,7 +252,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Relances probables** : « Combien de personnes ? » · « Comment as-tu priorisé ? » · « Qu'est-ce qui a failli mal tourner ? » · « Tu as dû te déplacer ? » 🧩 *(si oui, c'est un atout : l'offre mentionne les « sites distants soutenus par vous et votre équipe »)* · « Comment testais-tu chaque type d'équipement ? » (Q2.42).
 
-### M11 - Migration SoC Phase 2
+### M12 - Migration SoC Phase 2
 
 **Ta ligne** : « J'ai participé à la migration SoC Phase 2 : communication (managers, lead, PG, RH), exécution des MCM (VLAN Access), mise à jour des User URL, redémarrage des Thin Clients aux Dock Doors et suivi post-migration OPS »
 **Questions probables** : « Parle-moi d'un changement réseau auquel tu as participé » · « Comment as-tu limité l'impact sur la production ? » · « Qu'est-ce qui pouvait mal tourner ? »

@@ -9,7 +9,7 @@
 - [Q1.3 - C'est quoi DHCP ? Comment ça marche (DORA) ?](#q13---cest-quoi-dhcp--comment-ça-marche-dora--)
 - [Q1.4 - C'est quoi DNS ? Comment ça marche ?](#q14---cest-quoi-dns--comment-ça-marche--)
 - [Q1.5 - Cite des ports courants (TCP ou UDP ?)](#q15---cite-des-ports-courants-tcp-ou-udp--)
-- [Q1.6 - Adressage IP, masque, passerelle, sous-réseaux (le « TCP/IP stuff » rapporté)](#q16---adressage-ip-masque-passerelle-sous-réseaux--le--tcpip-stuff--rapporté)
+- [Q1.6 - IPv4 vs IPv6 : tableau comparatif](#q16---ipv4-vs-ipv6--tableau-comparatif)
 - [Q1.7 - C'est quoi un VLAN ? Quels avantages ?](#q17---cest-quoi-un-vlan--quels-avantages--)
 - [Q1.8 - C'est quoi le Spanning Tree (STP) ?](#q18---cest-quoi-le-spanning-tree-stp--)
 - [Q1.9 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »](#q110----un-utilisateur-ne-peut-pas-se-connecter--comment-tu-identifies-le-problème---)
@@ -130,32 +130,30 @@
 
 ---
 
-## Q1.6 - Adressage IP, masque, passerelle, sous-réseaux *(le « TCP/IP stuff » rapporté)*
+## Q1.6 - IPv4 vs IPv6 : tableau comparatif
 
-> **Réponse modèle** : « Une adresse IPv4 fait 32 bits, écrite en 4 octets (192.168.1.25). Le **masque de sous-réseau** (255.255.255.0, ou /24) indique quelle partie est le réseau et quelle partie est l'hôte. Quand un poste veut joindre une adresse, il la compare avec son masque : si elle est dans le même réseau, il l'envoie directement (via ARP pour trouver la MAC) ; sinon il l'envoie à la **passerelle par défaut**, c'est-à-dire le routeur qui mène aux autres réseaux. Les plages **privées** (RFC 1918) sont 10.0.0.0/8, 172.16.0.0/12 et 192.168.0.0/16 : elles ne sont pas routées sur Internet, il faut du NAT. »
+> **Réponse modèle** : « IPv4 et IPv6 sont deux versions du protocole IP qui permettent d'adresser les équipements et d'acheminer les paquets entre réseaux. IPv4 utilise des adresses de 32 bits, comme `192.168.10.25`, tandis qu'IPv6 utilise 128 bits et une écriture hexadécimale, comme `2001:db8:1::25`. IPv6 offre un espace d'adressage beaucoup plus vaste. Dans les deux cas, le préfixe CIDR (par exemple `/24` ou `/64`) sépare la partie réseau de la partie hôte ; si la destination n'est pas sur le réseau local, le poste envoie le paquet à sa passerelle. Les principales différences pratiques sont la notation, la découverte des voisins, l'attribution des adresses et la gestion du broadcast : IPv6 n'utilise pas de broadcast. »
 
-| CIDR | Masque | Adresses | Hôtes utilisables |
-|---|---|---|---|
-| /30 | 255.255.255.252 | 4 | 2 |
-| /29 | 255.255.255.248 | 8 | 6 |
-| /28 | 255.255.255.240 | 16 | 14 |
-| /27 | 255.255.255.224 | 32 | 30 |
-| /26 | 255.255.255.192 | 64 | 62 |
-| /25 | 255.255.255.128 | 128 | 126 |
-| /24 | 255.255.255.0 | 256 | 254 |
-| /16 | 255.255.0.0 | 65 536 | 65 534 |
+| Caractéristique | IPv4 | IPv6 |
+|---|---|---|
+| Taille | 32 bits | 128 bits |
+| Écriture | Décimale, 4 octets séparés par des points : `192.168.10.25` | Hexadécimale, 8 groupes séparés par `:` : `2001:0db8:0001:0000:0000:0000:0000:0025` |
+| Forme abrégée | Pas de compression | Les zéros en tête peuvent être omis et une suite de groupes nuls peut être remplacée une fois par `::` : `2001:db8:1::25` |
+| Sous-réseau | Préfixe CIDR, ex. `/24` (masque `255.255.255.0`) | Préfixe CIDR, ex. `/64` ; pas de masque en notation décimale pointée |
+| Adresses privées / locales | RFC 1918 : `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16` | Adresses locales uniques : `fc00::/7` ; link-local automatiquement présentes : `fe80::/10` |
+| Attribution courante | Configuration statique ou DHCPv4 | SLAAC, DHCPv6 ou configuration statique |
+| Voisins sur le réseau local | ARP associe une IPv4 à une adresse MAC | Neighbor Discovery (NDP, via ICMPv6) |
+| Diffusion | Broadcast possible, par exemple `255.255.255.255` | Pas de broadcast ; multicast et anycast sont utilisés |
+| NAT | Courant pour partager une IPv4 publique entre plusieurs équipements, notamment à cause du manque d'adresses | Généralement pas nécessaire pour économiser les adresses ; les règles de pare-feu restent indispensables |
 
-Règle : hôtes utilisables = 2ⁿ − 2 (on retire l'adresse **réseau**, la première, et l'adresse de **broadcast**, la dernière).
+**Exemples d'adresses et de passerelles** :
+- IPv4 : `192.168.10.25/24`, réseau `192.168.10.0/24`, passerelle `192.168.10.1`.
+- IPv6 : `2001:db8:1::25/64`, passerelle possible `fe80::1` (adresse link-local du routeur). `2001:db8::/32` est réservé aux exemples et à la documentation, pas à un usage réel sur Internet.
+- En IPv4 comme en IPv6, si la destination n'appartient pas au préfixe local, l'ordinateur transmet le paquet à sa passerelle par défaut, qui le route vers un autre réseau.
 
-**Exemples à savoir faire** :
-- `192.168.10.77/27` → masque 255.255.255.224 → taille de bloc 32 → blocs 0, 32, 64, 96… → 77 est dans le bloc 64 → **réseau 192.168.10.64**, **broadcast 192.168.10.95**, hôtes **.65 à .94** (30 hôtes).
-- `192.168.1.130/26` → bloc de 64 → réseau **.128**, broadcast **.191**, hôtes .129 à .190 (62 hôtes).
+**À retenir** : le `/24` IPv4 et le `/64` IPv6 décrivent la longueur du préfixe réseau, pas le nombre d'adresses utilisables. Il ne faut pas chercher d'adresse de broadcast en IPv6. IPv6 ne signifie pas non plus « sans sécurité » : le filtrage par pare-feu reste nécessaire. Pour dépanner, vérifier l'adresse, le préfixe, la passerelle et la connectivité avec `ipconfig /all` (Windows) ou `ip addr` (Linux) ; `ping` et `ping -6` permettent de tester la connectivité IPv4 et IPv6.
 
-**Adresses spéciales** : `127.0.0.1` (loopback, « moi-même ») · `169.254.0.0/16` (APIPA) · `255.255.255.255` (broadcast limité) · `0.0.0.0` (« inconnue » / route par défaut).
-
-**Notions liées** : **NAT** (traduit les IP privées en IP publique) · **ARP** (IP → MAC sur le réseau local, commande `arp -a`) · **IPv6** (128 bits, hexadécimal, adresses link-local `fe80::/10`) · **MTU** (taille maximale d'une trame : 1500 octets en Ethernet) · **unicast / multicast / broadcast** (un vers un / un vers un groupe / un vers tous).
-
-**Relance** : « Pourquoi deux postes dans des sous-réseaux différents ne se parlent pas sans routeur ? » → ils sont dans des domaines de broadcast distincts ; il faut une passerelle / un routeur (ou un switch L3) pour passer d'un réseau à l'autre.
+**Relances probables** : « Une adresse IPv6 peut-elle être abrégée ? » → oui, les zéros en tête des groupes sont omis et une suite de groupes nuls peut être remplacée par `::` une seule fois. « IPv6 a-t-il du broadcast ? » → non, il utilise notamment le multicast. « Le NAT est-il obligatoire en IPv6 ? » → non ; les adresses sont suffisamment nombreuses, mais le pare-feu reste important.
 
 ---
 

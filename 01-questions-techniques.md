@@ -117,9 +117,7 @@
 
 | Port | Protocole | Service |
 |---|---|---|
-| 20 / 21 | TCP | FTP (données / contrôle) |
 | 22 | TCP | SSH / SFTP |
-| 25 | TCP | SMTP |
 | 53 | UDP + TCP | DNS |
 | 67 / 68 | UDP | DHCP (serveur / client) |
 | 80 | TCP | HTTP |

@@ -53,7 +53,7 @@
 
 ## Q1.2 - Modèle TCP/IP, TCP vs UDP
 
-> **Réponse modèle** : « Le modèle TCP/IP est la version pratique du modèle OSI, en 4 couches : **Accès réseau** (OSI 1–2), **Internet** (IP, OSI 3), **Transport** (TCP/UDP, OSI 4) et **Application** (OSI 5–7). Au niveau transport, **TCP** est orienté connexion et fiable : il établit la connexion par une poignée de main en 3 temps - SYN, SYN-ACK, ACK —, accuse réception, retransmet ce qui est perdu et remet les données dans l'ordre. On l'utilise pour le web, SSH, les mails, RDP. **UDP** est sans connexion et sans garantie, mais plus léger et plus rapide : DNS (requêtes classiques), DHCP, NTP, SNMP, voix/vidéo. Donc : fiabilité → TCP ; rapidité et faible latence → UDP. »
+> **Réponse modèle** : « Le modèle TCP/IP est la version pratique du modèle OSI, en 4 couches : **Accès réseau** (OSI 1–2), **Internet** (IP, OSI 3), **Transport** (TCP/UDP, OSI 4) et **Application** (OSI 5–7). Au niveau transport, **TCP** est orienté connexion et fiable. On l'utilise pour le web, SSH, les mails, RDP. **UDP** est sans connexion et sans garantie, mais plus léger et plus rapide : DNS (requêtes classiques), DHCP, NTP, SNMP, voix/vidéo. »
 
 | | TCP | UDP |
 |---|---|---|

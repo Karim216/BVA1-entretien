@@ -181,27 +181,7 @@
 
 ---
 
-## Q1.9 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »
-
-*(Question rapportée explicitement dans des témoignages « IT Support Technician ».)*
-
-> **Réponse modèle** : « Je commence par **préciser de quelle connexion on parle** : session Windows, application, Wi-Fi/réseau ou VPN, et quel est le **message d'erreur exact**. Puis je cadre : un seul utilisateur ou plusieurs ? un seul poste ou tous ? Ça marchait avant, et qu'est-ce qui a changé (mot de passe, mise à jour, nouveau poste) ? Ensuite je teste les causes les plus fréquentes : mot de passe erroné ou expiré, majuscules/clavier (AZERTY/QWERTY), **compte verrouillé ou désactivé**, poste hors réseau ou contrôleur de domaine injoignable, **heure du poste décalée** (Kerberos tolère environ 5 minutes d'écart), relation de confiance poste-domaine rompue, profil corrompu, ou groupes/permissions manquants - auquel cas l'authentification réussit mais l'accès est refusé. Je vérifie le statut du compte avec les outils et droits qui me sont délégués, je teste avec un autre poste ou un autre compte pour isoler, et je regarde les journaux (Observateur d'événements : 4625 = échec de connexion, 4740 = compte verrouillé). **Avant toute réinitialisation de mot de passe, je vérifie l'identité** de la personne selon la procédure. Si je suis bloqué, j'escalade avec : compte, poste, message exact, heure, tests réalisés. Enfin je **fais confirmer** par l'utilisateur et je documente dans le ticket. »
-
-| Symptôme / message | Cause probable | Action |
-|---|---|---|
-| « Nom d'utilisateur ou mot de passe incorrect » | Saisie, Verr. Maj., clavier, mot de passe changé | Ressaisir, vérifier la disposition du clavier, réinitialiser **après vérification d'identité** |
-| « Ce compte est verrouillé » | Trop de tentatives (lockout) | Déverrouiller **et** chercher la source (ancien mot de passe sur un mobile, session ouverte ailleurs) |
-| « Le mot de passe a expiré » | Politique d'expiration | Faire changer le mot de passe |
-| « Impossible de contacter le contrôleur de domaine » | Réseau / DNS / VPN | `ipconfig /all`, `ping`, `nslookup`, `nltest /sc_query:domaine` |
-| « La relation d'approbation entre cette station de travail et le domaine principal a échoué » | Mot de passe machine désynchronisé | Réparer le canal sécurisé (`Test-ComputerSecureChannel -Repair`) ou rejoindre à nouveau le domaine (droits requis) |
-| Erreurs Kerberos / authentification aléatoire | Heure décalée | Resynchroniser (`w32tm /resync`) |
-| Connexion réussie mais « Accès refusé » | **Autorisation** (groupes / permissions) | `whoami /groups`, demander l'accès via la procédure |
-
-**Événements Windows utiles** : **4624** connexion réussie · **4625** échec de connexion · **4740** compte verrouillé · **4768 / 4771** Kerberos.
-
----
-
-## Q1.10 - Linux : quelques commandes de base
+## Q1.9 - Linux : quelques commandes de base
 
 *(Rapporté : « some Linux commands », surtout pour des postes d'ingénieur support ; reste honnête si tu es plus à l'aise sous Windows.)*
 
@@ -229,7 +209,7 @@
 
 ---
 
-## Q1.11 - Excel : quel est ton niveau ?
+## Q1.10 - Excel : quel est ton niveau ?
 
 *(Rapporté : « Excel capabilities ». ⚠️ Ne te surestime pas : on peut te demander de décrire une formule.)*
 
@@ -253,7 +233,7 @@
 
 ---
 
-## Q1.12 - SQL : les commandes de base
+## Q1.11 - SQL : les commandes de base
 
 *(Rapporté : « SQL commands ». **Atout pour toi** : ton parcours de développeur web - optimisation de requêtes SQL sous Doctrine ORM.)*
 
@@ -275,11 +255,3 @@ WHERE t.statut = 'Ouvert';
 ```
 
 **À retenir** : `INNER JOIN` = seulement les lignes présentes des deux côtés · `LEFT JOIN` = toutes les lignes de gauche, même sans correspondance (NULL à droite) · clé primaire (identifiant unique) / clé étrangère (lien vers une autre table) · un **index** accélère les lectures · `HAVING` filtre **après** `GROUP BY` · familles : DML (`SELECT/INSERT/UPDATE/DELETE`), DDL (`CREATE/ALTER/DROP`), DCL (`GRANT/REVOKE`).
-
----
-
-## Q1.13 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »
-
-*(Question classique de culture réseau, rapportée dans des témoignages pour un poste Amazon **plus avancé que le tien** (ingénieur support cloud) : à connaître dans les grandes lignes, pas dans les moindres détails.)*
-
-> **Réponse modèle** : « Le navigateur vérifie d'abord ses caches et le fichier hosts, puis le poste fait une **requête DNS** (UDP 53) vers son serveur DNS pour obtenir l'IP. Le serveur n'étant pas dans mon réseau, le poste envoie les paquets à sa **passerelle par défaut** (il trouve sa MAC par ARP) ; les routeurs acheminent ensuite les paquets jusqu'au serveur. Le navigateur ouvre une **connexion TCP** sur le port 443 (SYN, SYN-ACK, ACK), puis une **négociation TLS** (certificat, clés de session) pour chiffrer l'échange. Il envoie ensuite la requête **HTTP GET**, le serveur répond et le navigateur affiche la page. En entreprise, un proxy ou un pare-feu peut s'intercaler. Si ça ne marche pas, je vérifie chaque étape : DNS (`nslookup`), passerelle (`ping`), port 443 (`Test-NetConnection -Port 443`), certificat/heure du poste. »

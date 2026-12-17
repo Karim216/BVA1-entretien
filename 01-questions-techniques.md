@@ -122,7 +122,6 @@
 | 67 / 68 | UDP | DHCP (serveur / client) |
 | 80 | TCP | HTTP |
 | 443 | TCP | HTTPS |
-| 587 | TCP | SMTP (soumission) |
 | 9100 | TCP | Impression réseau brute (RAW/JetDirect), utilisée par de nombreuses imprimantes d'étiquettes (ex. Zebra) |
 
 **Tester un port** : `Test-NetConnection srv -Port 443` (PowerShell) · `telnet srv 443` (si le client Telnet est installé) · `nc -zv srv 443` (Linux) · `netstat -ano | findstr :443` (qui écoute localement, avec le PID).

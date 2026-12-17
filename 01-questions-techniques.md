@@ -12,11 +12,9 @@
 - [Q1.6 - IPv4 vs IPv6 : tableau comparatif](#q16---ipv4-vs-ipv6--tableau-comparatif)
 - [Q1.7 - C'est quoi un VLAN ? Quels avantages ?](#q17---cest-quoi-un-vlan--quels-avantages--)
 - [Q1.8 - C'est quoi le Spanning Tree (STP) ?](#q18---cest-quoi-le-spanning-tree-stp--)
-- [Q1.9 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »](#q110----un-utilisateur-ne-peut-pas-se-connecter--comment-tu-identifies-le-problème---)
-- [Q1.10 - Linux : quelques commandes de base](#q112---linux--quelques-commandes-de-base-)
-- [Q1.11 - Excel : quel est ton niveau ?](#q113---excel--quel-est-ton-niveau--)
-- [Q1.12 - SQL : les commandes de base](#q114---sql--les-commandes-de-base-)
-- [Q1.13 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »](#q115----que-se-passe-t-il-quand-je-tape-amazonfr-dans-mon-navigateur---)
+- [Q1.9 - Linux : quelques commandes de base](#q112---linux--quelques-commandes-de-base-)
+- [Q1.10 - Excel : quel est ton niveau ?](#q113---excel--quel-est-ton-niveau--)
+- [Q1.11 - SQL : les commandes de base](#q114---sql--les-commandes-de-base-)
 
 ## Q1.1 - Explique-moi le modèle OSI
 

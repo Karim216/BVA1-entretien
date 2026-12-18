@@ -12,9 +12,9 @@
 - [Q1.6 - IPv4 vs IPv6 : tableau comparatif](#q16---ipv4-vs-ipv6--tableau-comparatif)
 - [Q1.7 - C'est quoi un VLAN ? Quels avantages ?](#q17---cest-quoi-un-vlan--quels-avantages--)
 - [Q1.8 - C'est quoi le Spanning Tree (STP) ?](#q18---cest-quoi-le-spanning-tree-stp--)
-- [Q1.9 - Linux : quelques commandes de base](#q112---linux--quelques-commandes-de-base-)
-- [Q1.10 - Excel : quel est ton niveau ?](#q113---excel--quel-est-ton-niveau--)
-- [Q1.11 - SQL : les commandes de base](#q114---sql--les-commandes-de-base-)
+- [Q1.9 - Linux : quelques commandes de base](#q19----linux--quelques-commandes-de-base-)
+- [Q1.10 - Excel : quel est ton niveau ?](#q110---excel--quel-est-ton-niveau--)
+- [Q1.11 - SQL : les commandes de base](#q111---sql--les-commandes-de-base-)
 
 ## Q1.1 - Explique-moi le modèle OSI
 

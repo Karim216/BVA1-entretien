@@ -165,7 +165,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : prépare **la raison réelle du dépassement de SLA**, sa durée et ce que tu as dit à l'équipe. Distingue clairement ton redémarrage initial, la résolution spontanée du deuxième épisode et le travail de Networking ; ne devine pas la cause réseau ni la personne qui a fermé le ticket.
 
-### M7 - Contribution importante à l'équipe : imprimantes PCNS avant Q4
+### M7 - Contribution importante à l'équipe : Migration SoC phase 2
 
 **Question** : « Parle-moi de quelque chose d'important que tu as fait et explique en quoi cela a aidé ton équipe. »
 
@@ -173,13 +173,13 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Réponse à préparer à l'oral**
 
-> **S** — « Avant Q4, nous avons étudié comment éviter les interruptions des opérations au PCNS pendant la période de pic.
+> **S** — « J'ai participé à la migration SoC phase 2 qui est une migration de sécurité visant à améliorer la sécurité su site et que le site soit compliant avec le standard international des sites logistiques d'amazon.
 >
-> **T** — Pour aider l'équipe à se préparer, je me suis occupé de contrôler l'état des imprimantes et du stock disponible.
+> **T** — Le but de l'equipe etait d'arriver a assuré proprement la migration sans déclancher un problème critique et pour cela les taches ont été reparties a chaque membre de l'equipe. moi personnellement je devais m'occuper des tc du dock doors (la zone ou les camions son chatge depuis l'interieur du site), arrurer la communication des nouvelles manip. du lendemain de la migration et j'ai également assiste un tech sur l'execution d'un MCM pour l'activacation d'un port access 
 >
-> **A** — J'ai contrôlé les ZT411 au PCNS 1 et 2. J'ai remplacé les ZT411 défectueuses et les ZT410 en place par des ZT411. J'ai aussi testé toutes les ZT411 en stock, réparé celles qui pouvaient l'être et désossé les ZT410 ainsi que deux ZT411 impossibles à réparer. 🧩 *[Précise les tests, les réparations et la procédure suivie pour les pièces, selon ce que tu as réellement fait.]*
+> **A** — Pour reussir mes taches, j'ai d'abord commencé par la com. que j'ai faite sur l'ensemble du site avant meme que la migration soit faite (doc) regrouper tous les elements dont j'avais besoin pour le dock door (l'heure a l'aquelle je devais mettre a jour le taka des TC du dock door et reboot les tc juste apres. une fois la migration faite, j'ai ..., 
 >
-> **R** — Les imprimantes défectueuses identifiées ont été traitées et le stock de ZT411 a été vérifié en préparation de Q4. Cela aidait l'équipe à disposer de matériel contrôlé pour les opérations et les remplacements. 🧩 *[Ajoute le nombre d'imprimantes contrôlées ou remplacées et l'impact observé si tu les connais.]* »
+> **R** — La migration SoC était un vrai success, toutes les taches ont ete faite dans le delais. les TC du dock door avec leur config, la com. a été parfaitement assurée, les mcm ont été parfaitement exécuté dans le temps, aucune sev 2/3 n'a été déclanché au lendemain de la migration.»
 
 **Pour bien répondre** : relie chaque action au besoin des opérations et distingue **prévention d'un risque** et **incident réellement évité**. Ne promets pas zéro interruption si tu ne peux pas le démontrer.
 

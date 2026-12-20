@@ -72,21 +72,15 @@ Interface graphique : `ncpa.cpl` (cartes réseau), Paramètres > Réseau.
 
 > **Réponse modèle** : « Je vérifie la compatibilité de **norme PoE** (802.3af ≈ 15,4 W · 802.3at / PoE+ ≈ 30 W · 802.3bt jusqu'à 60–90 W), le **budget PoE** restant du switch, que le port PoE est activé, la **qualité et la longueur du câble** (≤ 100 m), puis je teste un autre port et un autre câble. Si besoin, injecteur PoE ou alimentation locale en dépannage. »
 
-### Q2.12 - « Que se passe-t-il quand je tape amazon.fr dans mon navigateur ? »
-
-*(Question classique de culture réseau, rapportée dans des témoignages pour un poste Amazon **plus avancé que le tien** (ingénieur support cloud) : à connaître dans les grandes lignes, pas dans les moindres détails.)*
-
-> **Réponse modèle** : « Le navigateur vérifie ses caches et le poste consulte sa configuration de résolution, notamment le fichier hosts. Si nécessaire, il fait une **requête DNS** vers son serveur DNS, généralement en UDP sur le port 53, pour obtenir une adresse IP. Si la destination est hors de son réseau, le poste envoie les paquets à sa **passerelle par défaut** : il trouve sa MAC par ARP en IPv4 ou par découverte des voisins en IPv6. Les routeurs acheminent ensuite les paquets jusqu'au serveur. Pour une connexion HTTPS classique, le navigateur ouvre une **connexion TCP** sur le port 443 (SYN, SYN-ACK, ACK), puis une **négociation TLS** (certificat, clés de session) pour chiffrer l'échange. Il envoie ensuite une requête **HTTP GET**, le serveur répond et le navigateur affiche la page. HTTP/3 peut aussi utiliser QUIC sur UDP au lieu de TCP. En entreprise, un proxy ou un pare-feu peut s'intercaler. Si ça ne marche pas, je vérifie chaque étape : DNS (`nslookup`), passerelle (`ping`), port TCP 443 (`Test-NetConnection -Port 443`), certificat et heure du poste. »
-
 ---
 
 ## 2.3 Windows, comptes et applications
 
-### Q2.13 - « Un PC est lent : comment tu diagnostiques ? »
+### Q2.12 - « Un PC est lent : comment tu diagnostiques ? »
 
 > **Réponse modèle** : « Je commence par **qualifier** : depuis quand, tout est lent ou une seule application, après quel changement (mise à jour, nouveau logiciel) ? J'ouvre le **Gestionnaire des tâches** : CPU, mémoire, disque, réseau - pour voir ce qui est saturé et quel processus en est la cause. Je regarde aussi l'**espace disque libre**, les programmes au **démarrage**, les mises à jour ou scans antivirus en cours, l'état du disque (un vieux HDD est un classique) et la **température** (ventilateur, poussière). J'agis du plus simple au plus lourd : fermer ou désactiver les programmes inutiles, libérer de l'espace, installer les mises à jour, réparer le système (`DISM` puis `sfc /scannow`), changer un disque ou ajouter de la RAM, et en dernier recours **réinstaller après sauvegarde**. »
 
-### Q2.14 - « Comment identifier ce qui consomme CPU / RAM / disque / réseau ? »
+### Q2.13 - « Comment identifier ce qui consomme CPU / RAM / disque / réseau ? »
 
 | Outil | Usage |
 |---|---|
@@ -98,11 +92,11 @@ Interface graphique : `ncpa.cpl` (cartes réseau), Paramètres > Réseau.
 
 PowerShell : `Get-Process | Sort-Object CPU -Descending | Select-Object -First 5` (5 processus les plus gourmands en CPU).
 
-### Q2.15 - Authentification vs autorisation
+### Q2.14 - Authentification vs autorisation
 
 > **Réponse modèle** : « L'**authentification** consiste à prouver **qui on est** (mot de passe, MFA, certificat, badge). L'**autorisation** détermine **ce qu'on a le droit de faire** une fois identifié (permissions, groupes). Exemple : je me connecte à un partage réseau avec succès (authentification OK) mais j'obtiens « Accès refusé » (autorisation manquante). Je m'appuie aussi sur le principe du **moindre privilège** : n'accorder que les droits nécessaires. »
 
-### Q2.16 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »
+### Q2.15 - « Un utilisateur ne peut pas se connecter : comment tu identifies le problème ? »
 
 *(Question rapportée explicitement dans des témoignages « IT Support Technician ».)*
 
@@ -120,11 +114,11 @@ PowerShell : `Get-Process | Sort-Object CPU -Descending | Select-Object -First 5
 
 **Événements Windows utiles** : **4624** connexion réussie · **4625** échec de connexion · **4740** compte verrouillé · **4768 / 4771** Kerberos.
 
-### Q2.17 - Services Windows
+### Q2.16 - Services Windows
 
 > **Réponse modèle** : « Un service est un programme qui tourne en arrière-plan, sans session ouverte (spooler d'impression, mises à jour…). Je les gère avec `services.msc` : je vois l'**état** (en cours / arrêté), le **type de démarrage** (automatique, automatique différé, manuel, désactivé), les **dépendances** et le compte utilisé. En ligne de commande : `Get-Service`, `Restart-Service nom`, `net stop / net start`, `sc query`. Si un service ne démarre pas, je regarde l'**Observateur d'événements** (journal Système), ses dépendances et ses droits. »
 
-### Q2.18 - « L'impression est bloquée / la file d'attente ne se vide pas »
+### Q2.17 - « L'impression est bloquée / la file d'attente ne se vide pas »
 
 > **Réponse modèle** : « Je vérifie d'abord que l'imprimante n'est pas en pause / hors connexion et que la bonne imprimante est sélectionnée. Si la file est bloquée, j'annule les travaux ; s'ils restent coincés, je **redémarre le spooler** et je vide son dossier, depuis une invite de commandes en administrateur : »
 
@@ -136,21 +130,21 @@ net start spooler
 
 > « Ensuite je vérifie le pilote, le port (IP / USB), je fais une page de test et je confirme avec l'utilisateur. »
 
-### Q2.19 - « Outlook / Office ne s'ouvre pas ou ne se connecte pas »
+### Q2.18 - « Outlook / Office ne s'ouvre pas ou ne se connecte pas »
 
 > **Réponse modèle** : « Je teste d'abord en **mode sans échec** (`outlook.exe /safe`) pour écarter un complément défectueux ; je vérifie la **connexion réseau** et si Outlook n'est pas en mode hors connexion ; je contrôle le compte (mot de passe expiré, MFA, licence). Si ça persiste : **nouveau profil** Outlook, **réparation d'Office** (Applications installées > Modifier > Réparation), mises à jour, et vérification du fichier de données (OST/PST) - l'OST peut être recréé depuis le serveur. »
 
-### Q2.20 - « Le PC ne démarre plus / écran bleu »
+### Q2.19 - « Le PC ne démarre plus / écran bleu »
 
 > **Réponse modèle** : « J'observe : voyants, bips, message à l'écran ; sur un écran bleu je note le **code d'arrêt**. Je débranche les périphériques et je vérifie l'alimentation. Puis j'essaie le **mode sans échec** ou l'**environnement de récupération (WinRE)** : réparation du démarrage, restauration du système, désinstallation d'une mise à jour récente. Je teste le **disque** (SMART, `chkdsk`) et la **mémoire** (diagnostic mémoire Windows), je regarde les journaux et les **changements récents** (pilote, mise à jour). Si le disque est défaillant, je le remplace et je réinstalle après avoir tenté de sauvegarder les données. »
 
 À savoir - **démarrage de Windows** : POST (matériel) → UEFI/BIOS → Gestionnaire de démarrage Windows → chargeur du système → noyau → services → ouverture de session.
 
-### Q2.21 - « Précautions avant de réinstaller / réimager un poste »
+### Q2.20 - « Précautions avant de réinstaller / réimager un poste »
 
 > **Réponse modèle** : « Je m'assure d'abord que le problème n'est pas matériel ou réseau. Je **sauvegarde les données** de l'utilisateur (ou je vérifie qu'elles sont sur un serveur / cloud), je note les licences et la configuration spécifique, j'obtiens l'accord de l'utilisateur ou du manager, et je choisis un moment qui limite l'impact. Je prends en compte le **chiffrement BitLocker** (clé de récupération). Après l'installation : mises à jour, GPO, antivirus, tests, puis **mise à jour de l'inventaire** et du ticket. »
 
-### Q2.22 - « Les mises à jour Windows échouent »
+### Q2.21 - « Les mises à jour Windows échouent »
 
 > **Réponse modèle** : « Je lis le **code d'erreur**, je vérifie l'**espace disque**, la connexion (et le serveur de mises à jour d'entreprise), l'état des services `wuauserv` et `bits`, j'utilise l'**utilitaire de résolution des problèmes** Windows Update, puis `DISM /Online /Cleanup-Image /RestoreHealth` suivi de `sfc /scannow`. En dernier recours, installation manuelle du correctif (KB). »
 
@@ -158,15 +152,15 @@ net start spooler
 
 ## 2.4 Matériel, maintenance préventive et déploiement
 
-### Q2.23 - Firmware, pilote (driver), système d'exploitation : quelle différence ?
+### Q2.22 - Firmware, pilote (driver), système d'exploitation : quelle différence ?
 
 > **Réponse modèle** : « Le **firmware** est le logiciel embarqué dans le matériel (scanner, imprimante, switch, BIOS) qui gère son fonctionnement de base. Le **pilote** est un logiciel installé sur l'OS qui lui permet de communiquer avec un périphérique. Le **système d'exploitation** gère l'ensemble des ressources. Une mise à jour de firmware apporte des corrections, de la sécurité ou des fonctions, mais comporte un **risque** : si elle est interrompue (coupure, câble débranché), l'appareil peut devenir inutilisable. D'où les précautions : alimentation stable, version compatible, **test sur un appareil pilote** avant le déploiement. »
 
-### Q2.24 - « La mise à jour échoue sur un appareil : que fais-tu ? »
+### Q2.23 - « La mise à jour échoue sur un appareil : que fais-tu ? »
 
 > **Réponse modèle** : « Je ne relance pas à l'aveugle. Je lis le **message d'erreur / le journal**, je vérifie la connexion (USB, câble, alimentation), la compatibilité de version et l'état de l'appareil. J'essaie **une fois** avec un autre port ou câble. Si ça échoue encore, **j'isole l'appareil** (marqué « ne pas utiliser »), je ne le remets pas en production avec une version incohérente, et j'escalade ou je l'envoie en retour fournisseur. Je documente le cas. »
 
-### Q2.25 - Maintenance préventive : que fais-tu et pourquoi ?
+### Q2.24 - Maintenance préventive : que fais-tu et pourquoi ?
 
 *(Mot-clé de l'offre : « maintenance proactive et préventive », « optimiser la disponibilité ».)*
 
@@ -180,7 +174,7 @@ net start spooler
 | Locaux techniques (IDF) | Température, poussière, ventilation, câblage propre, onduleur |
 | COW / terminaux mobiles | Batteries, chargeurs, câbles, roulettes, Wi-Fi |
 
-### Q2.26 - Sondes de température et nettoyage des IDF
+### Q2.25 - Sondes de température et nettoyage des IDF
 
 *(Ta mission : « Nous avons installé des sondes de température et nettoyé 26 IDF avant Q4 pour sécuriser le réseau ».)*
 
@@ -192,7 +186,7 @@ net start spooler
 
 *(Trois lignes de l'offre : « Gestion du parc informatique et des stocks », « Assurer la liaison avec des fournisseurs et des prestataires tiers », « Gestion des actifs : inventaire du matériel et des pièces de rechange ».)*
 
-### Q2.27 - « Comment gères-tu un parc informatique et un inventaire ? »
+### Q2.26 - « Comment gères-tu un parc informatique et un inventaire ? »
 
 > **Réponse modèle** : « Gérer un parc, c'est savoir **à tout moment ce qu'on possède, où c'est, dans quel état, et qui l'utilise**, de l'achat jusqu'à la mise au rebut. Pour chaque équipement, je garde : un **identifiant unique** (étiquette / code-barres / n° de série), le modèle, l'**emplacement** (station, zone), le **statut** (en stock, déployé, en réparation, retiré), la version de firmware, la date d'achat et de **garantie**, et l'**historique des interventions**. Je mets l'inventaire à jour **à chaque mouvement** (installation, remplacement, retour) et je le **vérifie physiquement** par des contrôles réguliers pour corriger les écarts. Cela sert à anticiper les renouvellements, justifier les achats, suivre les garanties et repérer les équipements qui tombent souvent en panne. »
 
@@ -204,7 +198,7 @@ net start spooler
 
 ## 2.6 Tickets, priorités, sécurité et communication
 
-### Q2.28 - Incident, demande de service, problème, changement : quelle différence ?
+### Q2.27 - Incident, demande de service, problème, changement : quelle différence ?
 
 *(Vocabulaire ITIL, très souvent attendu.)*
 
@@ -217,7 +211,7 @@ net start spooler
 
 > **Réponse modèle** : « Un incident, je le **répare** pour rétablir le service ; un problème, j'en cherche la **cause** pour qu'il ne revienne pas ; un changement doit être **évalué, approuvé, planifié et réversible**. Par exemple, une imprimante qui se bloque chaque semaine : chaque panne est un incident, la cause (mauvais pilote, câble, consommable) est le problème, et le correctif déployé sur toutes les imprimantes est un changement. »
 
-### Q2.29 - Niveaux de support N1 / N2 / N3
+### Q2.28 - Niveaux de support N1 / N2 / N3
 
 | Niveau | Rôle |
 |---|---|
@@ -227,7 +221,7 @@ net start spooler
 
 > **Réponse modèle** : « Sur site, le technicien est la **main sur le terrain** : il traite les incidents courants et les interventions physiques, et il escalade vers le support à distance ou les ingénieurs quand il faut une expertise ou un accès qu'il n'a pas. Ce qui compte, c'est d'**escalader avec un ticket complet**, pas de transmettre un problème brut. » 🧩 *[Vérifie l'organisation réelle de ton site avant l'entretien.]*
 
-### Q2.30 - SLA et KPI : lesquels connais-tu ?
+### Q2.29 - SLA et KPI : lesquels connais-tu ?
 
 *(L'offre cite : « tous les indicateurs clés de performance (KPI) et les accords de niveau de service (SLA) du service sont respectés ».)*
 
@@ -246,7 +240,7 @@ net start spooler
 
 > **Réponse modèle** : « Le **SLA** est l'engagement, les **KPI** mesurent si on le tient : taux de respect du SLA, temps moyen de résolution, résolution au premier contact, backlog, taux de réouverture et disponibilité des équipements. Je m'en sers pour **agir** : si le backlog monte ou si un équipement a un MTBF faible, je cherche la cause (consommable, câble, modèle) et je propose une amélioration plutôt que de simplement corriger tickets après tickets. »
 
-### Q2.31 - « Comment expliques-tu un problème technique à un utilisateur non technique ou à un manager ? »
+### Q2.30 - « Comment expliques-tu un problème technique à un utilisateur non technique ou à un manager ? »
 
 *(L'offre : « Vous représenterez le visage de l'informatique ».)*
 
@@ -260,13 +254,13 @@ net start spooler
 
 *(Tu as écrit dans ton expérience : « Nous avons créé un script PowerShell pour synchroniser la mise à jour firmware de 10 scanners ». **Attends-toi à ce qu'on te demande de l'expliquer en détail.**)*
 
-### Q2.32 - PowerShell : c'est quoi, et quelle différence avec CMD ?
+### Q2.31 - PowerShell : c'est quoi, et quelle différence avec CMD ?
 
 > **Réponse modèle** : « PowerShell est un **interpréteur de commandes et un langage de script** basé sur .NET. Ses commandes, les **cmdlets**, suivent la forme *Verbe-Nom* (`Get-Service`, `Restart-Service`). La grande différence avec CMD : le **pipeline transmet des objets**, pas du texte, donc je peux filtrer et trier sur des propriétés (`Get-Service | Where-Object Status -eq 'Stopped'`). Il permet d'**automatiser** des tâches répétitives, de les exécuter sur **plusieurs machines à distance** et de produire des **rapports** (CSV). Pour apprendre une commande : `Get-Help`, `Get-Command`, `Get-Member`. »
 
 **À savoir** : *Windows PowerShell 5.1* est intégré à Windows ; *PowerShell 7* est une version multiplateforme à installer séparément. L'« execution policy » est une **protection contre les erreurs**, pas une vraie barrière de sécurité.
 
-### Q2.33 - « Explique-moi ton script PowerShell de mise à jour firmware »
+### Q2.32 - « Explique-moi ton script PowerShell de mise à jour firmware »
 
 > **Réponse modèle** (à adapter à ton vrai script) : « Le **besoin** : mettre à jour le firmware de 10 scanners de façon **synchronisée** plutôt qu'un par un à la main, pour gagner du temps, avoir **la même version partout** et éviter les erreurs de manipulation. Le **principe** : le script lit la liste des appareils, vérifie qu'ils sont **joignables** et relève leur **version actuelle**, lance la mise à jour via 🧩 *[l'outil ou la commande du constructeur]*, attend la fin, **relit la version** pour valider, et écrit un **journal** (appareil, version avant / après, OK ou KO, message d'erreur). Les appareils en échec sont traités à part. **Résultat** : 🧩 *[ex. 10 scanners sur 10 à jour en x minutes au lieu de y ; 0 appareil bloqué]*. »
 
@@ -279,7 +273,7 @@ net start spooler
 - « Comment l'as-tu testé ? » → *Sur 1 appareil pilote, puis sur un petit lot, avant les 10.*
 - « Comment l'améliorerais-tu ? » → *Paramètres (liste, version cible), meilleure gestion des erreurs, rapport automatique, exécution parallèle (`ForEach-Object -Parallel` sous PowerShell 7), versionnement du script (Git / GitLab).*
 
-### Q2.34 - Commandes PowerShell utiles et mini-script
+### Q2.33 - Commandes PowerShell utiles et mini-script
 
 | Besoin | Commande |
 |---|---|

@@ -65,7 +65,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Réponse à préparer à l'oral**
 
-> **S** — « Au Pack Single 2, côté pair, j'ai pris en charge un ticket concernant 🧩 *[symptôme précis]*, qui affectait 🧩 *[nombre réel de stations ou périmètre exact]*. Cela avait un impact sur 🧩 *[ce que les opérateurs ne pouvaient plus faire]*.
+> **S** — « Au Pack Single 2, côté pair, j'ai pris en charge un ticket concernant la sortie du scotch qui pennait plus de 5s à sortir après le scan de l'article ou de la spoo, ce problème affectait 13 stations. Cela avait un impact majeur sur la prod.
 >
 > **T** — Mon objectif était de comprendre l'origine du problème et de rétablir les stations pour aider l'équipe à retrouver sa productivité.
 >

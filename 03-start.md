@@ -211,15 +211,25 @@ Un lead m'a demandé de debugger un programme python pour lui
 
 **Réponse à préparer à l'oral**
 
-> **S** — “On the Monday after the SoC migration, I arrived at the IT cage and found eight people waiting for support. Five had XLI4 COWs they could not log in to. One had a printer issue, another had a VPN issue, and one had been sent by a manager because they could not configure a YubiKey.
+> **S — Situation:**
 >
-> **T** — I needed to understand the impact of each request and decide how to help everyone as efficiently as possible.
+> *"On a Monday morning after the migration, 8 people came to the IT cage. 3 people had small issues: a YubiKey, a VPN, and a printer. 5 operators could not log in to their COWs in the XLI4 area."*
 >
-> **A** — I first 🧩 *[say how you actually assessed the requests and communicated with the people waiting]*. I chose to handle 🧩 *[actual first request or group]* first because 🧩 *[actual business impact or urgency]*. Then I 🧩 *[describe what you personally did for the other requests, including any help or escalation]*. I kept people informed by 🧩 *[what you actually told them]*.
+> **T — Task:**
 >
-> **R** — 🧩 *[state what was actually resolved, what was escalated, and any known waiting time or outcome]*. I learned 🧩 *[your real lesson about prioritization and communication]*.”
-
-**Pour bien répondre** : explique ton **ordre réel** et ton critère : impact sur l'activité, nombre de personnes touchées ou urgence, selon ce que tu as effectivement évalué. Cinq COW peuvent suggérer un problème commun, mais ne dis pas que c'était la même cause ou que tu les as traités en premier sans le confirmer. 🧩 *[Prépare aussi ce que tu as fait si une demande ne pouvait pas attendre.]*
+> *"I had to organize the work quickly to help everyone."*
+>
+> **A — Action:**
+>
+> *"First, I solved the 3 small issues in 10 minutes to help them right away. Then, I checked the 5 COWs. I tested a local admin account, but the problem was still there. My colleague arrived, and we decided to re-image the 5 PCs at the same time. I asked the 5 operators to come back in 1 hour and a half, after their 9:15 AM break."*
+>
+> **R — Result:**
+>
+> *"After their 9:15 AM break, the 5 PCs were ready. We tested the COWs together with the operators. Everything worked, and they went back to work."*
+>
+> **L — Lesson:**
+>
+> *"I learned to solve quick problems first, and use fast solutions like re-imaging to help production."*
 
 ### M10 - En anglais : résoudre un problème récurrent d'imprimante au PCNS 2
 

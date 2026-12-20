@@ -29,7 +29,7 @@ Dépannage: Quantifier -> Impact -> vérification -> action (OSI) -> documentati
 
 ### Q2.4 - « Un même incident revient chaque semaine »
 
-> **Réponse modèle** : « Un incident qui revient est un **problème** à traiter à la racine, pas à re-corriger à chaque fois. Je regroupe les tickets (même équipement, même zone, même créneau), je cherche ce qui est commun : câble tiré par le passage, chaleur/poussière, firmware obsolète, changement récent… J'applique la méthode des **5 pourquoi**, puis une **action corrective** (remplacement, protection du câblage, mise à jour, procédure) et je mesure le **avant/après** (nombre de tickets sur la période). 🧩 *[Exemple perso à ajouter : recâblage des 72 stations / remplacement des scanners 1900 → 1960 - quelle cause récurrente visais-tu ?]* »
+> **Réponse modèle** : « Un incident qui revient est un **problème** à traiter à la racine, pas à re-corriger à chaque fois. Je regroupe les tickets (même équipement, même zone, même créneau), je cherche ce qui est commun : câble tiré par le passage, chaleur/poussière, firmware obsolète, changement récent… J'applique la méthode des **5 pourquoi**, puis une **action corrective** (remplacement, protection du câblage, mise à jour, procédure) et je mesure le **avant/après** (nombre de tickets sur la période).  Exemple: j'avais décidé de remplacer une ZT411 après que 7 tickets pour le meme problème (l'imprimante arrête d'imprimer) sur la même station sont arrivés en en 2 jours. 🧩 *[Exemple perso à ajouter : recâblage des 72 stations / remplacement des scanners 1900 → 1960 - quelle cause récurrente visais-tu ?]* »
 
 ## 2.2 Réseau
 

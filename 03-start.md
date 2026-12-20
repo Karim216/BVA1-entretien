@@ -239,15 +239,25 @@ Un lead m'a demandé de debugger un programme python pour lui
 
 **Réponse à préparer à l'oral**
 
-> **S** — “At the beginning of my IT Helper assignment, an issue with a printer at PCNS 2 kept coming back over three days.
+> **S — Situation:**
 >
-> **T** — I needed to restore printing and find a more lasting solution instead of repeating the same temporary fix.
+> *"At PCNS 2, a Zebra ZT411 printer failed 7 times in 2 days. Each time, people just restarted it as a temporary fix, but the problem kept coming back."*
 >
-> **A** — Each time, restarting the printer restored service, but the ticket came back several times. I noticed the pattern and decided to replace the printer rather than rely on another restart. 🧩 *[Add any checks, approval and replacement steps you actually performed.]*
+> **T — Task:**
 >
-> **R** — After I replaced the printer, the problem did not come back, as far as I know. 🧩 *[Say for how long you observed it, if known.]* I learned to look for recurring issues and not confuse a temporary workaround with a lasting fix.”
-
-**Pour bien répondre** : tu peux dire que le remplacement a **supprimé la récurrence observée**, mais ne prétends pas avoir identifié la pièce ou la cause exacte de la panne si tu ne l'as pas fait. Prépare 🧩 *[le symptôme d'impression, le nombre de retours et la façon dont tu as vérifié la nouvelle imprimante]*.
+> *"I decided to find the real cause and fix it for good instead of just restarting it."*
+>
+> **A — Action:**
+>
+> *"I brought the printer to the IT cage to inspect it. I opened it and saw that the pulley system was very dusty and the belt was broken. I cleaned the dusty system and replaced the broken belt with a new one."*
+>
+> **R — Result:**
+>
+> *"After I replaced the belt, the printer worked perfectly and the issue never came back. It saved a lot of time for the warehouse operators."*
+>
+> **L — Lesson:**
+>
+> *"I learned to look for the root cause and not confuse a quick restart with a long-term fix."*
 
 ### M11 - Ouverture de XLI4 avant Q4
 

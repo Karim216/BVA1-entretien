@@ -183,7 +183,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : relie chaque action au besoin des opérations et distingue **prévention d'un risque** et **incident réellement évité**. Ne promets pas zéro interruption si tu ne peux pas le démontrer.
 
-### M8 - Demande d'aide pour un problème que tu n'as pas pu résoudre seul
+### M8 - Demande d'aide pour un problème que tu n'as pas pu résoudre seul, Amar XLI4 pour la ZT411 branché directement sur son PC en USB
 
 **Question** : « Racontez-moi une situation où quelqu'un est venu vous demander de l'aide pour un problème que vous n'avez pas réussi à résoudre vous-même. Comment avez-vous pris la situation en charge et assuré le suivi ? »
 
@@ -193,7 +193,7 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 > **S** — « 🧩 *[Explique qui est venu te voir, quel était le problème et quel impact il avait sur son travail.]*
 >
-> **T** — Je devais comprendre le besoin, aider dans les limites de mes compétences et m'assurer que la personne ne soit pas laissée sans réponse.
+> **T** — ce n'était pas vraiment un impact sur la prod (sev5 normalement) Je devais comprendre le besoin, aider dans les limites de mes compétences et m'assurer que la personne ne soit pas laissée sans réponse.
 >
 > **A** — J'ai 🧩 *[questions posées et vérifications ou solutions tentées]*. Quand j'ai compris que je ne pouvais pas résoudre le problème seul, j'ai 🧩 *[personne ou équipe consultée, informations transmises et raison de l'escalade]*. J'ai tenu la personne informée en 🧩 *[communication réelle]* et j'ai assuré le suivi en 🧩 *[actions réellement effectuées]*.
 >

@@ -25,7 +25,17 @@
 
 ### P4 - « Un manager vient vous voir parce qu’il n’arrive pas à se connecter au Wi-Fi du site. Que faites-vous ? »
 
-> **Bonne réponse** : « Je commence par clarifier la situation : quel appareil et quel SSID, dans quelle zone, depuis quand, quel message d’erreur, et est-ce que d’autres personnes sont touchées ? Je vérifie que l’appareil est autorisé, que le Wi-Fi est activé, qu’il s’agit du bon réseau et que le signal est suffisant. Je ne demande pas au manager de me communiquer son mot de passe et je ne contourne pas les règles d’accès. Selon mes droits, je vérifie ensuite l’authentification (compte ou certificat), puis l’adresse IP, la passerelle et le DNS si l’appareil est connecté mais n’accède pas au réseau. Je compare avec un autre appareil autorisé au même endroit pour isoler un problème d’appareil, de compte ou de couverture. Si plusieurs personnes sont touchées ou si je soupçonne un problème d’infrastructure, je transmets un ticket à l’équipe réseau avec l’heure, la zone, le SSID, le message d’erreur et les tests effectués. Je ne modifie pas le point d’accès sans autorisation. Enfin, je vérifie avec le manager qu’il peut accéder au service attendu et je documente l’intervention. »
+> **Réponse modèle** : « Je procède méthodiquement, du cadrage jusqu’à la vérification du service.
+>
+> **1. Je qualifie l’impact** : quel appareil, quelle zone, quel SSID, depuis quand et quel message d’erreur ? Est-ce une seule personne ou plusieurs ?
+>
+> **2. Je vérifie la connexion Wi-Fi** : Wi-Fi activé, bon SSID d’entreprise (et non le réseau invité), signal suffisant et état de connexion. Si le réseau utilise 802.1X, je vérifie l’état de l’authentification et du certificat ou du compte avec les outils autorisés. Je ne demande jamais le mot de passe de l’utilisateur. Je compare, si possible, avec un autre appareil autorisé au même endroit.
+>
+> **3. Je contrôle la configuration IP** avec `ipconfig /all` : adresse IP, masque, passerelle et DNS. Une adresse `169.254.x.x` indique généralement que le poste n’a pas obtenu de bail DHCP. Je vérifie les éléments accessibles dans mon périmètre et, si c’est approprié et autorisé, je renouvelle le bail avec `ipconfig /release`, puis `ipconfig /renew`.
+>
+> **4. Je teste progressivement la connectivité** : `ping 127.0.0.1` pour la pile TCP/IP locale, puis l’adresse IP du poste, la passerelle et une cible interne connue. Je garde en tête qu’un ping peut être filtré : son échec, à lui seul, ne prouve pas une panne. Je vérifie aussi la résolution DNS avec `nslookup` sur un nom interne connu, puis l’accès au service attendu.
+>
+> **5. Je résous ou j’escalade** selon les résultats, sans modifier le point d’accès ni contourner les règles. Si plusieurs personnes sont touchées ou si le problème semble venir de l’infrastructure, je transmets à l’équipe réseau l’heure, la zone, le SSID, le message d’erreur et les tests effectués. Je confirme le rétablissement avec le manager et je documente l’intervention. »
 
 ### P5 - « Le Wi-Fi est connecté, donc l'application devrait marcher ? »
 

@@ -93,6 +93,8 @@ Chaque réponse ci-dessous est une **trame orale**, pas un texte à réciter mot
 
 **Pour bien répondre** : assume l'oubli sans accuser l'employé, puis insiste sur les **actions concrètes** que tu as prises après son retour. Si tu n'as pas redéployé la tablette toi-même, dis qui l'a fait ou où le suivi s'est arrêté ; n'invente pas sa satisfaction.
 
+Un lead m'a demandé de debugger un programme python pour lui
+
 ### M3 - Tâche que tu n'as pas pu réaliser : SSD de la station AR 1136
 
 **Question** : « Raconte une tâche que tu n'as pas pu faire et explique comment tu as géré la situation. »

@@ -13,43 +13,29 @@
 
 ### P1 - « Le ping échoue : le réseau est donc en panne ? »
 
-❌ *« Oui, pas de réponse donc pas de réseau. »*
-
 > **Bonne réponse** : « Pas forcément. Un ping utilise **ICMP**, qui peut être **filtré** par un pare-feu ou désactivé sur la cible : l'absence de réponse prouve seulement que je n'ai pas reçu de réponse ICMP. Je regarde le message : *« Délai d'attente dépassé »* (aucune réponse) n'est pas la même chose que *« Hôte de destination inaccessible »* (souvent un problème de route ou de résolution ARP). Je **recoupe** avec un test sur **le port de l'application** (`Test-NetConnection -Port`), un ping vers **d'autres cibles** (passerelle, autre poste), et je regarde l'ARP et l'adressage. Inversement, un ping qui **réussit** prouve la connectivité IP, **pas** que l'application fonctionne. » *(voir Q2.15)*
 
 ### P2 - « Un poste est en 169.254.x.x : c'est la carte réseau qui est cassée ? »
-
-❌ *« Oui, carte réseau défectueuse. »*
 
 > **Bonne réponse** : « Non, c'est le signe que le poste **n'a pas obtenu d'adresse DHCP** et s'est attribué une adresse **APIPA** (169.254.0.0/16). La carte fonctionne probablement : je cherche **pourquoi la réponse DHCP n'arrive pas** : câble ou port, **mauvais VLAN**, serveur DHCP ou plage saturée, relais DHCP. » *(voir Q2.19)*
 
 ### P3 - « DNS utilise UDP ou TCP ? »
 
-❌ *« UDP uniquement. »*
-
 > **Bonne réponse** : « Les **deux**, sur le **port 53**. **UDP** pour les requêtes classiques (rapide, léger) ; **TCP** quand la réponse est **trop grande** (réponse tronquée), pour les **transferts de zone** et dans certaines configurations. » *(voir Q1.4)*
 
 ### P4 - « Un manager vient vous voir parce qu’il n’arrive pas à se connecter au Wi-Fi du site. Que faites-vous ? »
-
-❌ *« Je lui donne un autre mot de passe »* ou *« je redémarre le point d’accès »* sans avoir diagnostiqué le problème.
 
 > **Bonne réponse** : « Je commence par clarifier la situation : quel appareil et quel SSID, dans quelle zone, depuis quand, quel message d’erreur, et est-ce que d’autres personnes sont touchées ? Je vérifie que l’appareil est autorisé, que le Wi-Fi est activé, qu’il s’agit du bon réseau et que le signal est suffisant. Je ne demande pas au manager de me communiquer son mot de passe et je ne contourne pas les règles d’accès. Selon mes droits, je vérifie ensuite l’authentification (compte ou certificat), puis l’adresse IP, la passerelle et le DNS si l’appareil est connecté mais n’accède pas au réseau. Je compare avec un autre appareil autorisé au même endroit pour isoler un problème d’appareil, de compte ou de couverture. Si plusieurs personnes sont touchées ou si je soupçonne un problème d’infrastructure, je transmets un ticket à l’équipe réseau avec l’heure, la zone, le SSID, le message d’erreur et les tests effectués. Je ne modifie pas le point d’accès sans autorisation. Enfin, je vérifie avec le manager qu’il peut accéder au service attendu et je documente l’intervention. »
 
 ### P5 - « Le Wi-Fi est connecté, donc l'application devrait marcher ? »
 
-❌ *« Oui, il est connecté. »*
-
 > **Bonne réponse** : « Être associé au Wi-Fi ne prouve que la **couche liaison**. Il faut ensuite une **adresse IP valide**, une **passerelle**, un **DNS**, une **authentification**, parfois un **proxy** ou un **portail captif**, et une règle de pare-feu qui autorise l'application. Je vérifie **étape par étape**, en commençant par l'IP. » *(voir Q2.20)*
 
 ### P6 - « Les VLAN, c'est de la sécurité ? »
 
-❌ *« Oui, ça isole les réseaux. »*
-
 > **Bonne réponse** : « Un VLAN est d'abord une **segmentation** : il sépare les **domaines de diffusion** et organise le réseau. Ça **réduit** l'exposition, mais **ce n'est pas à lui seul une protection** : il faut des **règles de filtrage** (ACL, pare-feu) entre VLAN, et une **bonne configuration des ports** (ports access explicites, pas de négociation automatique de trunk) pour éviter des attaques comme le *VLAN hopping*. » *(voir Q1.7)*
 
 ### P7 - « J'ai redémarré et ça remarche : problème résolu ? »
-
-❌ *« Oui, c'est réparé. »*
 
 > **Bonne réponse** : « Le **service est rétabli**, mais la **cause** n'est pas connue. Je note l'incident, ce que j'ai observé **avant** de redémarrer (journaux, message), et si l'incident **revient**, j'ouvre un **ticket « problème »** pour chercher la cause racine. Redémarrer sans rien noter, c'est **perdre les indices**. » *(voir Q2.8, Q2.53)*
 
@@ -58,8 +44,6 @@
 > **Bonne réponse** : « Je **pose des questions** pour qualifier : tous les sites ou un seul ? en Wi-Fi ou câble ? depuis quand ? d'autres personnes sont touchées ? Puis je **mesure** : latence et pertes (`ping`), temps de résolution DNS, test de débit, signal Wi-Fi, charge du poste. Je **compare** avec un autre poste. Si c'est général, j'**escalade** à l'équipe réseau avec mes mesures. Je ne me contente pas de « redémarrer la box ». »
 
 ### P9 - « Le disque est plein à 100 % : tu supprimes quoi ? »
-
-❌ *« Je supprime des fichiers au hasard. »*
 
 > **Bonne réponse** : « Je **regarde d'abord ce qui occupe la place** (outil d'analyse de l'espace, nettoyage de disque), puis je nettoie ce qui est **sans risque** : fichiers temporaires, corbeille, caches de mises à jour, anciens journaux. Je ne supprime **jamais** des **documents de l'utilisateur** ni des fichiers système à la main sans son accord ; je propose l'archivage. Si le disque est trop petit pour l'usage, je propose un remplacement. »
 
@@ -72,8 +56,6 @@
 ## 4.2 Pièges d'intégrité et de procédure
 
 ### P11 - « Un manager te demande d'activer un accès / un droit sans passer par la procédure, c'est urgent »
-
-❌ *« Pas de problème, je le fais tout de suite. »* ❌ *« Non, c'est la procédure. »* (sec)
 
 > **Bonne réponse** : « Je comprends l'**urgence** et je cherche la voie **la plus rapide dans le cadre de la procédure** : accès temporaire, approbation accélérée, appel direct à l'approbateur. Je ne contourne pas la procédure, car elle protège le **site, les données** et moi-même (traçabilité). Je propose une **solution de contournement légitime** en attendant, et si je suis bloqué, j'**escalade à mon manager** pour qu'il arbitre. »
 

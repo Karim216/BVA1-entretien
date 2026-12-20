@@ -2,6 +2,7 @@
 
 > ⚠️ La plupart de ces questions sont **formulées par moi** à partir de l'offre (installation / maintenance / support matériel, parc et stocks, fournisseurs, maintenance préventive, KPI/SLA, tests, documentation) et de ton parcours. Elles sont *probables*, pas confirmées ; les questions rapportées sont signalées. Pour chaque scénario, applique la **méthode 0.6**.
 
+Dépannage: Quantifier -> Impact -> vérification -> action (OSI) -> documentation
 ## Sommaire
 
 - [2.1 Dépannage terrain en entrepôt](#21-dépannage-terrain-en-entrepôt)

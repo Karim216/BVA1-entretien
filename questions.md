@@ -167,10 +167,15 @@ R - Result:
 Démarche troubleshooting : qualifier → vérifier → tester → résoudre/escalader → confirmer
 
 
+5 -> 3
+1 -> 2 -> 4
+6 -> 7
+
+
 # Les chiffres
-- canners : 250 scanners honewell 1900 -> 1960
+- scanners : 250 scanners honewell 1900 -> 1960
 - ecablage : 72 stations recablées
-- ingle 2 (27 stations) : 14 stations paires et 13 sations impaires
+- single 2 (27 stations) : 14 stations paires et 13 sations impaires
 - XLI4 : 40 MC33, 8COWs, 2 badgeuses, 3 ZT411, 27 TC reimagé
 - Dock door : 3 TC reimagés
 - DF : 26 IDF clean
